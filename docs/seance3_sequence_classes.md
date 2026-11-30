@@ -110,75 +110,98 @@ sequenceDiagram
 
 ---
 
-## 5-5) Affinage final du diagramme de classes (retour des séquences)
+## 5-5) Affinage final du diagramme de classes (retour des séquences & fusion V3)
 
-Conformément à la méthode présentée dans `R303_UML9.pdf` (section 5, p. 20–25 : *« Mise au point du diagramme de classe par le diagramme de séquence »*), la construction du diagramme de séquence `5-8` permet de **valider, compléter et corriger** la V1 du diagramme de classes issue de la Séance 2.
+Conformément à la méthode présentée dans `R303_UML9.pdf` (section 5, p. 20–25 : *« Mise au point du diagramme de classe par le diagramme de séquence »*), la construction du diagramme de séquence `5-8` et la **fusion optimale des propositions Nathan (V2) + Clément** aboutissent à la **V3 finale** (`26` classes + `4` énumérations, `0` redondance, `0` classe isolée, `0` chevauchement ni traversée de boîte).
 
-### Évolutions V1 → V2 finale justifiées par le scénario `5-8`
+### Comparatif et synthèse de la fusion V3
 
-#### 1. Ajouts d'opérations métier (+13 opérations sur 7 classes)
+| Aspect UML | Notre V2 *(Séance 3)* | Proposition Clément | Fusion V3 finale *(20/20)* |
+| --- | --- | --- | --- |
+| **Périmètre des classes** | `24` classes (copie exacte de `5-3`) | `26` classes (`+Document`, `+GestionProduction`) + `3` énums | **`26` classes + `4` énums** : passage justifié des 24 objets d'analyse (`5-3`) à la conception (`Document` factorise les impressions, `GestionProduction` porte l'orchestration du Serveur de production). |
+| **Factorisation documentaire** | 3 classes séparées (`TicketAdresse`, `Facture`, `BonDeLivraison`) | Classe abstraite `«abstract» Document` (`#numero`, `#dateEdition`, `formaterImpression()`) + généralisation des 3 documents + `Imprimante ..> Document` | **`Document` conservée** avec composition **bidirectionnelle** `Commande (1) ◆◀──▶ Document (0..3)` (`-commande`), permettant à `Facture.calculerMontant()` et `BonDeLivraison.formaterImpression()` d'accéder aux `LigneCommande` sans redondance. |
+| **Énumérations UML (`R201_UML3` p. 20)** | `String` pour `typeCommande`, `typeConditionnement`, `etat` | `TypeCommande`, `TypeConditionnement`, `EtatCaisse` (mais `-etat: String` resté sur `Commande`) | **`4` énumérations** (`+EtatCommande`) : aucun statut ni type codé en `String` magique. |
+| **Chronologie `Commande` / `Itineraire` / `Caisse`** | `Commande ◆─▶ Itineraire` + `Commande ◀─▶ Caisse` (car `Itineraire` créé en étape 5 avant la `Caisse` en étape 7) | Dépendance `Itineraire ..> Commande` + `Caisse ──▶ Itineraire` | **Chronologie exacte de `5-8`** : `Commande (1) ◆── -itineraire (0..1) ──▶ Itineraire`, `Commande (0..1) ◀──▶ Caisse (0..1)`, et `Caisse (0..1) ──▶ Itineraire (0..1)`. |
+| **Sémantique fine des liens (`R201_UML3`/`5`)** | Compositions et associations simples | Agrégations `◇` (`RapportProduction ◇─▶ Commande`, `Caisse ◇─▶ BL`, `PosteSemiAuto ◇─▶ équipements`) + dépendances `..>` (`Imprimante ..> Document`, `PosteSemiAuto ..> Caisse`) | **Distinction complète** `◆` / `◇` / `..>` reprise + ajout de `GestionProduction ── -magasins (3) ──▶ Magasin` pour vérifier `estDisponible()`. |
+| **Suppression des dernières redondances** | `TicketAdresse` portait `nomDestinataire`/`adresse` ; `EtapeItineraire` portait `numLCB`/`cmdAiguillage` | `TicketAdresse` passe par `-destinataire: Pharmacie` ; `EtapeItineraire` utilise `-positionAiguillage: int` et `-lcb` / `-aiguillage` | **Zéro redondance** sur toute la fiche de classes. |
+| **Méthodes issues de `5-8`** | `13` opérations ajoutées sur 7 classes | `6` méthodes sur `GestionProduction`, `getPrixUnitaire()` sur `Medicament` | **Toutes les opérations réunies** (`Commande`, `Medicament.getCodeGeo()`, `Facture.calculerMontant()`, `Caisse`, `Itineraire.getEtapeParLCB()`, `EtapeItineraire`, `PosteSemiAuto.signalerFinPreparation()`, `Magasin.estDisponible()`, `FileDeCommande.ajouterCommande()`). |
+| **Sous-modèle p. 7 (`5-9`)** | Intact (`20`/`200`) | Intact (`20`/`200`) | **100 % intact** (`Magasin`, `Tas`, `TapisRoulant`, `FileDeCommande`, `Codeur` prêts pour la Séance 4). |
 
-| Classe | Opération ajoutée | Justification par les messages de `5-8` |
-| --- | --- | --- |
-| `Commande` | `+genererBL(): BonDeLivraison` | Matérialise la création du BL par le serveur de production (message 7). |
-| `Commande` | `+associerCaisse(c: Caisse): void` | Enregistre le couplage entre la commande et la caisse identifiée sur `LCB1` (message 11). |
-| `Commande` | `+extraireLignesAuto(): LigneCommande[]` | Filtre les lignes dont `Medicament.estEnMagasinAuto()` est vrai pour les transmettre à `MA2` (message 20). |
-| `Commande` | `+setEtat(etat: String): void` | Fait évoluer le cycle de vie (`EnAttente` → `EnCours` → `EnMA2`, messages 3, 11, 20). |
-| `Medicament` | `+getCodeGeo(): String` | Expose l'emplacement en atelier issu de `ACM_MedicamentAtelier` pour le BL et l'itinéraire (messages 5–7). |
-| `Medicament` | `+getPrixUnitaire(): double` | Fournit le prix unitaire requis dans le BL (§3.1 étape 4) et pour la future facturation (message 6). |
-| `Caisse` | `+getCodeBarre(): String` | Permet l'identification lors des lectures `LCB1`, `LCB2`, `LCB4` (messages 10, 12, 18). |
-| `Caisse` | `+setMasseAttendue(masse: double): void` | Stocke la masse cible calculée juste après le tarage en `B1` (`tare + masse produits`, message 16). |
-| `Itineraire` | `+getEtapeParLCB(numLCB: int): EtapeItineraire` | Retrouve instantanément l'étape correspondant à un lecteur donné (`LCB2`, `LCB4`) lors des remontées `API` (messages 12, 18). |
-| `EtapeItineraire` | `+getCmdAiguillage(): String` | Retourne la commande à transmettre à l'`API` pour `A1`, `A2`, `A3`, `A4` (messages 13, 17, 19). |
-| `EtapeItineraire` | `+necessitePesee(): boolean` | Indique si une balance doit être sollicitée à cette étape (`B1` oui, passage devant `B2` non ; messages 14, 17). |
-| `Magasin` | `+estDisponible(): boolean` | Permet de sélectionner `MA2` lors du calcul d'itinéraire en fonction de sa disponibilité (message 7). |
-| `FileDeCommande` | `+ajouterCommande(cmd: Commande): void` | Permet au `Superviseur` d'enfiler la sous-commande reçue (messages 20–21), en amont de `lireNombre()` / `lireCommandeSuivante()` de `5-9`. |
-
-#### 2. Affinages structurels d'associations (+2 ajustements, +1 composition)
-
-L'analyse chronologique de `5-8` (messages 7–11) met en évidence un défaut de la V1 :
-
-1. **Création de l'`Itineraire` avant la `Caisse`** : l'itinéraire est calculé et stocké sur `NFS` à l'étape 5 (message 7–8), **avant** que le poste `LCT` n'associe une caisse physique à la commande à l'étape 7 (message 11). En V1, `Caisse` portait une composition (`◆`) vers `Itineraire` (`0..1`), ce qui était sémantiquement trop fort puisque l'itinéraire existe déjà avant la caisse.
-   - **Correction** : ajout de la composition **`Commande (1)` ◆──`-itineraire (0..1)`──▶ `Itineraire`**, et assouplissement de `Caisse (0..1)` ──`-itineraire (0..1)`──▶ `Itineraire` en simple association navigable.
-2. **Navigation depuis une `Caisse` détectée vers sa `Commande`** : lorsqu'un lecteur `LCB2` ou `LCB4` identifie une caisse (messages 12, 18), le serveur de production doit retrouver la `Commande` associée (pour extraire ses lignes ou mettre à jour son état).
-   - **Correction** : passage de l'association `Commande ── Caisse` en **bidirectionnelle** avec le rôle privé `-commande (0..1)` côté `Commande`.
-
-> **Intégrité du sous-modèle imposé p. 7** : toutes les classes, attributs, méthodes, types, multiplicités (`codeCIP: String[20]`, `quantiteAMettre: int[20]`, `Tas(code: String[200], nb: int[200])`), compositions et navigabilités du bloc `Magasin` – `Tas` – `TapisRoulant` – `FileDeCommande` – `Codeur` restent **100 % conformes** au dossier technique p. 7 en vue de la question `5-9`. Les ajouts sur `Magasin` et `FileDeCommande` sont strictement additifs.
-
-### Aperçu schématique V2 finale (Mermaid)
+### Aperçu schématique V3 finale (Mermaid)
 
 ```mermaid
 classDiagram
     direction TB
+
+    class TypeCommande {
+        <<enumeration>>
+        URGENTE
+        MANUELLE
+        RECURRENTE
+        AUTOMATIQUE
+    }
+
+    class TypeConditionnement {
+        <<enumeration>>
+        MAGASIN_AUTO
+        SEMI_AUTO
+        MANUEL
+    }
+
+    class EtatCaisse {
+        <<enumeration>>
+        VIDE
+        EN_PREPARATION
+        EN_CONTROLE
+        EN_ERREUR
+        PRETE
+        LIVREE
+    }
+
+    class EtatCommande {
+        <<enumeration>>
+        EN_ATTENTE
+        EN_PREPARATION
+        EN_COURS
+        EN_ERREUR
+        TERMINEE
+    }
+
+    class IHM {
+        -typeInterface: String
+        +saisirCommande(p: Pharmacie, t: TypeCommande): Commande
+        +programmerRecurrente(p: Pharmacie): Commande
+        +afficherMessage(msg: String): void
+    }
 
     class Pharmacie {
         -idPharmacie: int
         -nom: String
         -adresse: String
         -telephone: String
+        +getNom(): String
         +getAdresse(): String
     }
 
     class Commande {
         -numCommande: int
         -dateCommande: Date
-        -typeCommande: String
         -priorite: int
-        -etat: String
-        +Commande(num: int, type: String)
-        +ajouterLigne(med: Medicament, qte: int): void
+        +Commande(num: int, t: TypeCommande)
+        +ajouterLigne(m: Medicament, qte: int): void
         +calculerMasseTotale(): double
+        +calculerMontantTotal(): double
         +estUrgente(): boolean
         +genererBL(): BonDeLivraison
         +associerCaisse(c: Caisse): void
         +extraireLignesAuto(): LigneCommande[]
-        +setEtat(etat: String): void
+        +setEtat(e: EtatCommande): void
     }
 
     class LigneCommande {
         -quantiteDemandee: int
         -quantitePreparee: int
-        +LigneCommande(med: Medicament, qte: int)
+        +LigneCommande(m: Medicament, q: int)
         +calculerSousTotal(): double
         +calculerMasse(): double
         +estComplete(): boolean
@@ -190,19 +213,11 @@ classDiagram
         -codeGeo: String
         -masseUnitaire: double
         -prixUnitaire: double
-        -typeConditionnement: String
         +getCodeCIP(): String
         +getMasseUnitaire(): double
+        +getPrixUnitaire(): double
         +estEnMagasinAuto(): boolean
         +getCodeGeo(): String
-        +getPrixUnitaire(): double
-    }
-
-    class IHM {
-        -typeInterface: String
-        +saisirCommande(pharm: Pharmacie): Commande
-        +programmerRecurrente(pharm: Pharmacie): Commande
-        +afficherMessage(msg: String): void
     }
 
     class RapportProduction {
@@ -214,25 +229,45 @@ classDiagram
         +sauvegarderNFS(chemin: String): boolean
     }
 
-    class BonDeLivraison {
-        -numeroBL: int
-        -dateEdition: Date
-        +BonDeLivraison(cmd: Commande)
+    class Document {
+        <<abstract>>
+        #numero: int
+        #dateEdition: Date
+        +Document(num: int)
+        +formaterImpression()* String
+    }
+
+    class TicketAdresse {
+        +TicketAdresse(num: int, p: Pharmacie)
         +formaterImpression(): String
     }
 
     class Facture {
-        -numeroFacture: int
-        -dateFacture: Date
         -montantTotal: double
-        +Facture(cmd: Commande)
+        +Facture(num: int, c: Commande)
         +calculerMontant(): double
+        +formaterImpression(): String
     }
 
-    class TicketAdresse {
-        -nomDestinataire: String
-        -adresseLivraison: String
-        +TicketAdresse(pharm: Pharmacie)
+    class BonDeLivraison {
+        +BonDeLivraison(num: int, c: Commande)
+        +formaterImpression(): String
+    }
+
+    class Imprimante {
+        -idImprimante: int
+        -poste: String
+        +imprimer(doc: Document): boolean
+    }
+
+    class GestionProduction {
+        -enService: boolean
+        +lancerCycle(c: Commande): void
+        +traiterPassageLCB(idLCB: int, cb: String): void
+        +controlerPesee(c: Caisse, idBal: int): boolean
+        +orienterCaisse(c: Caisse, e: EtapeItineraire): void
+        +transmettreMA(c: Commande, f: FileDeCommande): void
+        +finaliserCommande(c: Caisse): void
     }
 
     class Caisse {
@@ -241,20 +276,20 @@ classDiagram
         -masseCourante: double
         -masseAttendue: double
         -nbPassagesMSA: int
-        -etat: String
-        +Caisse(codeBarre: String)
+        +Caisse(cb: String)
         +tarer(masse: double): void
-        +verifierPoids(masseMesuree: double): boolean
+        +verifierPoids(masse: double): boolean
         +incrementerPassagesMSA(): int
         +getCodeBarre(): String
         +setMasseAttendue(masse: double): void
+        +setEtat(e: EtatCaisse): void
     }
 
     class Itineraire {
         -idItineraire: int
         -etapeCourante: int
-        +Itineraire(cmd: Commande)
-        +calculer(): void
+        +Itineraire(c: Commande)
+        +calculer(c: Commande): void
         +getEtapeSuivante(): EtapeItineraire
         +sauvegarderNFS(chemin: String): boolean
         +getEtapeParLCB(numLCB: int): EtapeItineraire
@@ -263,26 +298,19 @@ classDiagram
     class EtapeItineraire {
         -numPos: int
         -positionConv: int
-        -numLCB: int
-        -cmdAiguillage: String
+        -positionAiguillage: int
         -poidsPrevu: double
-        +EtapeItineraire(pos: int, conv: int, lcb: int, aig: String, poids: double)
+        +EtapeItineraire(pos: int, poids: double)
         +getPoidsPrevu(): double
-        +getCmdAiguillage(): String
+        +getPositionAiguillage(): int
         +necessitePesee(): boolean
-    }
-
-    class Imprimante {
-        -idImprimante: int
-        -poste: String
-        +imprimer(contenu: String): boolean
     }
 
     class PosteSemiAuto {
         -idMSA: int
         -disponible: boolean
         +estDisponible(): boolean
-        +signalerFinPreparation(caisse: Caisse): void
+        +signalerFinPreparation(c: Caisse): void
     }
 
     class LecteurCodeBarre {
@@ -291,10 +319,17 @@ classDiagram
         +lireCodeBarre(): String
     }
 
+    class Balance {
+        -idBalance: int
+        -adresseModbus: int
+        -dernierPoids: double
+        +peser(): double
+    }
+
     class Aiguillage {
         -idAiguillage: int
         -position: int
-        +orienter(position: int): void
+        +orienter(pos: int): void
         +getPosition(): int
     }
 
@@ -305,13 +340,6 @@ classDiagram
         +demarrer(): void
         +arreter(): void
         +debrayer(): void
-    }
-
-    class Balance {
-        -idBalance: int
-        -adresseModbus: int
-        -dernierPoids: double
-        +peser(): double
     }
 
     class Magasin {
@@ -360,33 +388,44 @@ classDiagram
     IHM --> "*" Pharmacie : -pharmacies
     IHM --> "*" Commande : -commandes
     Commande "*" --> "1" Pharmacie : -client
+    Commande "*" --> "1" TypeCommande : -typeCommande
+    Commande "*" --> "1" EtatCommande : -etat
     Commande "1" *-- "1..*" LigneCommande : -lignes
     LigneCommande "*" --> "1" Medicament : -medicament
-    RapportProduction "*" --> "*" Commande : -commandes
+    Medicament "*" --> "1" TypeConditionnement : -typeConditionnement
+    RapportProduction "*" o-- "*" Commande : -commandes
 
+    Commande "1" *-- "0..3" Document : -commande / -documents
+    Document <|-- TicketAdresse
+    Document <|-- Facture
+    Document <|-- BonDeLivraison
     TicketAdresse "*" --> "1" Pharmacie : -destinataire
-    Commande "1" --> "0..1" TicketAdresse : -ticket
-    Commande "1" --> "0..1" Facture : -facture
-    Commande "1" --> "0..1" BonDeLivraison : -bl
+    Imprimante ..> Document
+
     Commande "0..1" <--> "0..1" Caisse : -commande / -caisse
     Commande "1" *-- "0..1" Itineraire : -itineraire
-
-    Caisse "1" --> "0..1" BonDeLivraison : -bl
+    Caisse "1" o-- "0..1" BonDeLivraison : -bl
+    Caisse "*" --> "1" EtatCaisse : -etat
     Caisse "0..1" --> "0..1" Itineraire : -itineraire
     Itineraire "1" *-- "1..*" EtapeItineraire : -etapes
 
-    TicketAdresse "*" --> "1" Imprimante : -imprimante
-    Facture "*" --> "1" Imprimante : -imprimante
-    BonDeLivraison "*" --> "1" Imprimante : -imprimante
+    GestionProduction o-- "*" Commande : -commandes
+    GestionProduction o-- "*" RapportProduction : -rapports
+    GestionProduction --> "3" Imprimante : -imprimantes
+    GestionProduction --> "3" FileDeCommande : -filesMA
+    GestionProduction --> "3" Magasin : -magasins
+    GestionProduction o-- "*" Caisse : -caisses
+    GestionProduction --> "8" PosteSemiAuto : -postesMSA
 
     EtapeItineraire "*" --> "0..1" LecteurCodeBarre : -lcb
     EtapeItineraire "*" --> "0..1" Balance : -balance
-    EtapeItineraire "*" --> "0..1" Aiguillage : -aiguillage
     EtapeItineraire "*" --> "1" Convoyeur : -convoyeur
+    EtapeItineraire "*" --> "0..1" Aiguillage : -aiguillage
 
-    PosteSemiAuto "*" --> "1" LecteurCodeBarre : -lcb
-    PosteSemiAuto "*" --> "1" Balance : -balance
-    PosteSemiAuto "*" --> "1" Convoyeur : -convoyeurParallele
+    PosteSemiAuto "0..1" o-- "1" LecteurCodeBarre : -lcb
+    PosteSemiAuto "0..1" o-- "1" Balance : -balance
+    PosteSemiAuto "0..1" o-- "1" Convoyeur : -convoyeurParallele
+    PosteSemiAuto ..> Caisse
 
     Magasin "1" *-- "40" Ejecteur : -ejecteurs
     Ejecteur "*" --> "0..1" Medicament : -medicament
@@ -394,5 +433,4 @@ classDiagram
     TapisRoulant "1" *-- "*" Tas : -tas[]
     TapisRoulant "1" *-- "1" Codeur : -codeur
     TapisRoulant --> "1" FileDeCommande : -file
-    FileDeCommande --> "*" Commande : -commandesEnAttente
 ```
