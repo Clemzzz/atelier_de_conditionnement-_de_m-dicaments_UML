@@ -24327,13 +24327,81 @@
 											"height": 13,
 											"text": "+estUrgente(): boolean",
 											"horizontalAlignment": 0
+										},
+										{
+											"_type": "UMLOperationView",
+											"_id": "R303-OVW-0003-7f690c13",
+											"_parent": {
+												"$ref": "F2UjMwMy1DT0MtMDgzMC1m="
+											},
+											"model": {
+												"$ref": "R303-OP-0001-6627d1b7"
+											},
+											"font": "Arial;12;0",
+											"left": 680,
+											"top": 210,
+											"width": 335,
+											"height": 13,
+											"text": "+genererBL(): BonDeLivraison",
+											"horizontalAlignment": 0
+										},
+										{
+											"_type": "UMLOperationView",
+											"_id": "R303-OVW-0007-d093c83b",
+											"_parent": {
+												"$ref": "F2UjMwMy1DT0MtMDgzMC1m="
+											},
+											"model": {
+												"$ref": "R303-OP-0004-4775686f"
+											},
+											"font": "Arial;12;0",
+											"left": 680,
+											"top": 225,
+											"width": 335,
+											"height": 13,
+											"text": "+associerCaisse(c: Caisse): void",
+											"horizontalAlignment": 0
+										},
+										{
+											"_type": "UMLOperationView",
+											"_id": "R303-OVW-0010-e1828b56",
+											"_parent": {
+												"$ref": "F2UjMwMy1DT0MtMDgzMC1m="
+											},
+											"model": {
+												"$ref": "R303-OP-0008-6fd4fe05"
+											},
+											"font": "Arial;12;0",
+											"left": 680,
+											"top": 240,
+											"width": 335,
+											"height": 13,
+											"text": "+extraireLignesAuto(): LigneCommande[]",
+											"horizontalAlignment": 0
+										},
+										{
+											"_type": "UMLOperationView",
+											"_id": "R303-OVW-0014-7b68cb8f",
+											"_parent": {
+												"$ref": "F2UjMwMy1DT0MtMDgzMC1m="
+											},
+											"model": {
+												"$ref": "R303-OP-0011-f0516025"
+											},
+											"font": "Arial;12;0",
+											"left": 680,
+											"top": 255,
+											"width": 335,
+											"height": 13,
+											"text": "+setEtat(etat: String): void",
+											"horizontalAlignment": 0
 										}
 									],
 									"font": "Arial;12;0",
 									"left": 675,
 									"top": 145,
 									"width": 332,
-									"height": 70
+									"height": 130
 								},
 								{
 									"_type": "UMLReceptionCompartmentView",
@@ -24372,8 +24440,8 @@
 							"containerChangeable": true,
 							"left": 675,
 							"top": 35,
-							"width": 332,
-							"height": 180,
+							"width": 345,
+							"height": 240,
 							"showProperty": false,
 							"nameCompartment": {
 								"$ref": "F2UjMwMy1DTkMtMDgyNC1j="
@@ -24944,13 +25012,47 @@
 											"height": 13,
 											"text": "+estEnMagasinAuto(): boolean",
 											"horizontalAlignment": 0
+										},
+										{
+											"_type": "UMLOperationView",
+											"_id": "R303-OVW-0017-cb07db56",
+											"_parent": {
+												"$ref": "F2UjMwMy1DT0MtMDg5MC1l="
+											},
+											"model": {
+												"$ref": "R303-OP-0015-d5a7396a"
+											},
+											"font": "Arial;12;0",
+											"left": 1400,
+											"top": 210,
+											"width": 202,
+											"height": 13,
+											"text": "+getCodeGeo(): String",
+											"horizontalAlignment": 0
+										},
+										{
+											"_type": "UMLOperationView",
+											"_id": "R303-OVW-0020-ead2a6a0",
+											"_parent": {
+												"$ref": "F2UjMwMy1DT0MtMDg5MC1l="
+											},
+											"model": {
+												"$ref": "R303-OP-0018-4ba366b0"
+											},
+											"font": "Arial;12;0",
+											"left": 1400,
+											"top": 225,
+											"width": 202,
+											"height": 13,
+											"text": "+getPrixUnitaire(): double",
+											"horizontalAlignment": 0
 										}
 									],
 									"font": "Arial;12;0",
 									"left": 1395,
 									"top": 160,
 									"width": 212,
-									"height": 55
+									"height": 85
 								},
 								{
 									"_type": "UMLReceptionCompartmentView",
@@ -24990,7 +25092,7 @@
 							"left": 1395,
 							"top": 35,
 							"width": 212,
-							"height": 180,
+							"height": 210,
 							"showProperty": false,
 							"nameCompartment": {
 								"$ref": "F2UjMwMy1DTkMtMDg4NC1h="
@@ -26325,13 +26427,47 @@
 											"height": 13,
 											"text": "+incrementerPassagesMSA(): int",
 											"horizontalAlignment": 0
+										},
+										{
+											"_type": "UMLOperationView",
+											"_id": "R303-OVW-0023-204ac155",
+											"_parent": {
+												"$ref": "F2UjMwMy1DT0MtMTAxNC0w="
+											},
+											"model": {
+												"$ref": "R303-OP-0021-c2e23baf"
+											},
+											"font": "Arial;12;0",
+											"left": 860,
+											"top": 565,
+											"width": 316,
+											"height": 13,
+											"text": "+getCodeBarre(): String",
+											"horizontalAlignment": 0
+										},
+										{
+											"_type": "UMLOperationView",
+											"_id": "R303-OVW-0027-df0355f8",
+											"_parent": {
+												"$ref": "F2UjMwMy1DT0MtMTAxNC0w="
+											},
+											"model": {
+												"$ref": "R303-OP-0024-183d9db5"
+											},
+											"font": "Arial;12;0",
+											"left": 860,
+											"top": 580,
+											"width": 316,
+											"height": 13,
+											"text": "+setMasseAttendue(masse: double): void",
+											"horizontalAlignment": 0
 										}
 									],
 									"font": "Arial;12;0",
 									"left": 855,
 									"top": 500,
 									"width": 326,
-									"height": 70
+									"height": 100
 								},
 								{
 									"_type": "UMLReceptionCompartmentView",
@@ -26371,7 +26507,7 @@
 							"left": 855,
 							"top": 375,
 							"width": 326,
-							"height": 195,
+							"height": 225,
 							"showProperty": false,
 							"nameCompartment": {
 								"$ref": "F2UjMwMy1DTkMtMTAwOC01="
@@ -26608,13 +26744,30 @@
 											"height": 13,
 											"text": "+sauvegarderNFS(chemin: String): boolean",
 											"horizontalAlignment": 0
+										},
+										{
+											"_type": "UMLOperationView",
+											"_id": "R303-OVW-0031-1b012157",
+											"_parent": {
+												"$ref": "F2UjMwMy1DT0MtMTA0Ni0y="
+											},
+											"model": {
+												"$ref": "R303-OP-0028-7cfe03f5"
+											},
+											"font": "Arial;12;0",
+											"left": 1240,
+											"top": 505,
+											"width": 325,
+											"height": 13,
+											"text": "+getEtapeParLCB(numLCB: int): EtapeItineraire",
+											"horizontalAlignment": 0
 										}
 									],
 									"font": "Arial;12;0",
 									"left": 1235,
 									"top": 440,
 									"width": 292,
-									"height": 70
+									"height": 85
 								},
 								{
 									"_type": "UMLReceptionCompartmentView",
@@ -26653,8 +26806,8 @@
 							"containerChangeable": true,
 							"left": 1235,
 							"top": 375,
-							"width": 292,
-							"height": 135,
+							"width": 335,
+							"height": 150,
 							"showProperty": false,
 							"nameCompartment": {
 								"$ref": "F2UjMwMy1DTkMtMTA0MC0x="
@@ -26908,13 +27061,47 @@
 											"height": 13,
 											"text": "+getPoidsPrevu(): double",
 											"horizontalAlignment": 0
+										},
+										{
+											"_type": "UMLOperationView",
+											"_id": "R303-OVW-0034-5b831fed",
+											"_parent": {
+												"$ref": "F2UjMwMy1DT0MtMTA3Ni0w="
+											},
+											"model": {
+												"$ref": "R303-OP-0032-613e3d6f"
+											},
+											"font": "Arial;12;0",
+											"left": 1600,
+											"top": 520,
+											"width": 516,
+											"height": 13,
+											"text": "+getCmdAiguillage(): String",
+											"horizontalAlignment": 0
+										},
+										{
+											"_type": "UMLOperationView",
+											"_id": "R303-OVW-0037-646bb393",
+											"_parent": {
+												"$ref": "F2UjMwMy1DT0MtMTA3Ni0w="
+											},
+											"model": {
+												"$ref": "R303-OP-0035-28bb942f"
+											},
+											"font": "Arial;12;0",
+											"left": 1600,
+											"top": 535,
+											"width": 516,
+											"height": 13,
+											"text": "+necessitePesee(): boolean",
+											"horizontalAlignment": 0
 										}
 									],
 									"font": "Arial;12;0",
 									"left": 1595,
 									"top": 485,
 									"width": 526,
-									"height": 40
+									"height": 70
 								},
 								{
 									"_type": "UMLReceptionCompartmentView",
@@ -26954,7 +27141,7 @@
 							"left": 1595,
 							"top": 375,
 							"width": 526,
-							"height": 150,
+							"height": 180,
 							"showProperty": false,
 							"nameCompartment": {
 								"$ref": "F2UjMwMy1DTkMtMTA3MC04="
@@ -28917,13 +29104,30 @@
 											"height": 13,
 											"text": "+ejecterMedicament(pos: int, nb: int): int",
 											"horizontalAlignment": 0
+										},
+										{
+											"_type": "UMLOperationView",
+											"_id": "R303-OVW-0040-53e239d4",
+											"_parent": {
+												"$ref": "F2UjMwMy1DT0MtMTI1NC1l="
+											},
+											"model": {
+												"$ref": "R303-OP-0038-e6299d4c"
+											},
+											"font": "Arial;12;0",
+											"left": 360,
+											"top": 995,
+											"width": 295,
+											"height": 13,
+											"text": "+estDisponible(): boolean",
+											"horizontalAlignment": 0
 										}
 									],
 									"font": "Arial;12;0",
 									"left": 355,
 									"top": 960,
 									"width": 305,
-									"height": 40
+									"height": 55
 								},
 								{
 									"_type": "UMLReceptionCompartmentView",
@@ -28963,7 +29167,7 @@
 							"left": 355,
 							"top": 895,
 							"width": 305,
-							"height": 105,
+							"height": 120,
 							"showProperty": false,
 							"nameCompartment": {
 								"$ref": "F2UjMwMy1DTkMtMTI0OC04="
@@ -29645,13 +29849,30 @@
 											"height": 13,
 											"text": "+lireCommandeSuivante(): json",
 											"horizontalAlignment": 0
+										},
+										{
+											"_type": "UMLOperationView",
+											"_id": "R303-OVW-0044-5d7a95d0",
+											"_parent": {
+												"$ref": "F2UjMwMy1DT0MtMTMxNi01="
+											},
+											"model": {
+												"$ref": "R303-OP-0041-7ade3cf9"
+											},
+											"font": "Arial;12;0",
+											"left": 1425,
+											"top": 935,
+											"width": 255,
+											"height": 13,
+											"text": "+ajouterCommande(cmd: Commande): void",
+											"horizontalAlignment": 0
 										}
 									],
 									"font": "Arial;12;0",
 									"left": 1420,
 									"top": 900,
 									"width": 218,
-									"height": 40
+									"height": 55
 								},
 								{
 									"_type": "UMLReceptionCompartmentView",
@@ -29690,8 +29911,8 @@
 							"containerChangeable": true,
 							"left": 1420,
 							"top": 865,
-							"width": 218,
-							"height": 75,
+							"width": 265,
+							"height": 90,
 							"showProperty": false,
 							"nameCompartment": {
 								"$ref": "F2UjMwMy1DTkMtMTMxMC03="
@@ -32158,7 +32379,7 @@
 								"$ref": "F2UjMwMy1DVi0wODIzLWQ1="
 							},
 							"lineStyle": 1,
-							"points": "768:215;765:336;175:336;161:415",
+							"points": "768:275;765:336;175:336;161:415",
 							"showVisibility": true,
 							"showProperty": false,
 							"nameLabel": {
@@ -32440,7 +32661,7 @@
 								"$ref": "F2UjMwMy1DVi0wODIzLWQ1="
 							},
 							"lineStyle": 1,
-							"points": "824:215;820:346;440:346;444:375",
+							"points": "824:275;820:346;440:346;444:375",
 							"showVisibility": true,
 							"showProperty": false,
 							"nameLabel": {
@@ -32722,7 +32943,7 @@
 								"$ref": "F2UjMwMy1DVi0wODIzLWQ1="
 							},
 							"lineStyle": 1,
-							"points": "881:215;875:356;685:356;702:375",
+							"points": "881:275;875:356;685:356;702:375",
 							"showVisibility": true,
 							"showProperty": false,
 							"nameLabel": {
@@ -32845,9 +33066,9 @@
 										"$ref": "F2UjMwMy1BRU4tMTQ5MC1k="
 									},
 									"font": "Arial;12;0",
-									"left": 949,
-									"top": 235,
-									"width": 10,
+									"left": 946,
+									"top": 285,
+									"width": 72,
 									"height": 13,
 									"alpha": 0.5235987755982988,
 									"distance": 20,
@@ -32855,7 +33076,8 @@
 										"$ref": "F2UjMwMy1BU1YtMTQ5Mi1l="
 									},
 									"edgePosition": 2,
-									"visible": false
+									"visible": null,
+									"text": "-commande"
 								},
 								{
 									"_type": "EdgeLabelView",
@@ -32889,9 +33111,9 @@
 										"$ref": "F2UjMwMy1BRU4tMTQ5MC1k="
 									},
 									"font": "Arial;12;0",
-									"left": 921,
-									"top": 224,
-									"width": 10,
+									"left": 905,
+									"top": 285,
+									"width": 31,
 									"height": 13,
 									"alpha": -0.5235987755982988,
 									"distance": 20,
@@ -32900,7 +33122,7 @@
 									},
 									"edgePosition": 2,
 									"visible": null,
-									"text": "1"
+									"text": "0..1"
 								},
 								{
 									"_type": "EdgeLabelView",
@@ -33004,7 +33226,7 @@
 								"$ref": "F2UjMwMy1DVi0wODIzLWQ1="
 							},
 							"lineStyle": 1,
-							"points": "941:215;930:346;936:375",
+							"points": "941:275;930:346;936:375",
 							"showVisibility": true,
 							"showProperty": false,
 							"nameLabel": {
@@ -33455,7 +33677,7 @@
 									"font": "Arial;12;0",
 									"left": 1196,
 									"top": 424,
-									"width": 10,
+									"width": 31,
 									"height": 13,
 									"alpha": -0.5235987755982988,
 									"distance": 20,
@@ -33464,7 +33686,7 @@
 									},
 									"edgePosition": 2,
 									"visible": null,
-									"text": "1"
+									"text": "0..1"
 								},
 								{
 									"_type": "EdgeLabelView",
@@ -38678,6 +38900,291 @@
 							"headQualifiersCompartment": {
 								"$ref": "F2UjMwMy1VUS0xODAzLTM1="
 							}
+						},
+						{
+							"_type": "UMLAssociationView",
+							"_id": "R303-ASV-0048-4b93b430",
+							"_parent": {
+								"$ref": "F2UjMwMy1ESUFfQ0xTLTA3="
+							},
+							"model": {
+								"$ref": "R303-ASC-0045-5ee64fa7"
+							},
+							"subViews": [
+								{
+									"_type": "EdgeLabelView",
+									"_id": "R303-ELV-0049-be062002",
+									"_parent": {
+										"$ref": "R303-ASV-0048-4b93b430"
+									},
+									"model": {
+										"$ref": "R303-ASC-0045-5ee64fa7"
+									},
+									"font": "Arial;12;0",
+									"left": 1140,
+									"top": 300,
+									"width": 10,
+									"height": 13,
+									"alpha": 1.5707963267948966,
+									"distance": 15,
+									"hostEdge": {
+										"$ref": "R303-ASV-0048-4b93b430"
+									},
+									"edgePosition": 1,
+									"visible": false
+								},
+								{
+									"_type": "EdgeLabelView",
+									"_id": "R303-ELV-0050-5f433202",
+									"_parent": {
+										"$ref": "R303-ASV-0048-4b93b430"
+									},
+									"model": {
+										"$ref": "R303-ASC-0045-5ee64fa7"
+									},
+									"font": "Arial;12;0",
+									"left": 1140,
+									"top": 286,
+									"width": 10,
+									"height": 13,
+									"alpha": 1.5707963267948966,
+									"distance": 30,
+									"hostEdge": {
+										"$ref": "R303-ASV-0048-4b93b430"
+									},
+									"edgePosition": 1,
+									"visible": false
+								},
+								{
+									"_type": "EdgeLabelView",
+									"_id": "R303-ELV-0051-499a3924",
+									"_parent": {
+										"$ref": "R303-ASV-0048-4b93b430"
+									},
+									"model": {
+										"$ref": "R303-ASC-0045-5ee64fa7"
+									},
+									"font": "Arial;12;0",
+									"left": 1140,
+									"top": 314,
+									"width": 10,
+									"height": 13,
+									"alpha": -1.5707963267948966,
+									"distance": 15,
+									"hostEdge": {
+										"$ref": "R303-ASV-0048-4b93b430"
+									},
+									"edgePosition": 1,
+									"visible": false
+								},
+								{
+									"_type": "EdgeLabelView",
+									"_id": "R303-ELV-0052-73dfafea",
+									"_parent": {
+										"$ref": "R303-ASV-0048-4b93b430"
+									},
+									"model": {
+										"$ref": "R303-AEN-0046-d448de54"
+									},
+									"font": "Arial;12;0",
+									"left": 975,
+									"top": 285,
+									"width": 10,
+									"height": 13,
+									"alpha": 0.5235987755982988,
+									"distance": 20,
+									"hostEdge": {
+										"$ref": "R303-ASV-0048-4b93b430"
+									},
+									"edgePosition": 2,
+									"visible": false
+								},
+								{
+									"_type": "EdgeLabelView",
+									"_id": "R303-ELV-0053-994ab266",
+									"_parent": {
+										"$ref": "R303-ASV-0048-4b93b430"
+									},
+									"model": {
+										"$ref": "R303-AEN-0046-d448de54"
+									},
+									"font": "Arial;12;0",
+									"left": 975,
+									"top": 273,
+									"width": 10,
+									"height": 13,
+									"alpha": 0.7853981633974483,
+									"distance": 35,
+									"hostEdge": {
+										"$ref": "R303-ASV-0048-4b93b430"
+									},
+									"edgePosition": 2,
+									"visible": false
+								},
+								{
+									"_type": "EdgeLabelView",
+									"_id": "R303-ELV-0054-ce94b7f4",
+									"_parent": {
+										"$ref": "R303-ASV-0048-4b93b430"
+									},
+									"model": {
+										"$ref": "R303-AEN-0046-d448de54"
+									},
+									"font": "Arial;12;0",
+									"left": 986,
+									"top": 285,
+									"width": 14,
+									"height": 13,
+									"alpha": -0.5235987755982988,
+									"distance": 20,
+									"hostEdge": {
+										"$ref": "R303-ASV-0048-4b93b430"
+									},
+									"edgePosition": 2,
+									"visible": null,
+									"text": "1"
+								},
+								{
+									"_type": "EdgeLabelView",
+									"_id": "R303-ELV-0055-173af7ca",
+									"_parent": {
+										"$ref": "R303-ASV-0048-4b93b430"
+									},
+									"model": {
+										"$ref": "R303-AEN-0047-0267fffa"
+									},
+									"font": "Arial;12;0",
+									"left": 1272,
+									"top": 345,
+									"width": 76,
+									"height": 13,
+									"alpha": -0.5235987755982988,
+									"distance": 20,
+									"hostEdge": {
+										"$ref": "R303-ASV-0048-4b93b430"
+									},
+									"edgePosition": 2,
+									"visible": null,
+									"text": "-itineraire"
+								},
+								{
+									"_type": "EdgeLabelView",
+									"_id": "R303-ELV-0056-9f27c460",
+									"_parent": {
+										"$ref": "R303-ASV-0048-4b93b430"
+									},
+									"model": {
+										"$ref": "R303-AEN-0047-0267fffa"
+									},
+									"font": "Arial;12;0",
+									"left": 1320,
+									"top": 333,
+									"width": 10,
+									"height": 13,
+									"alpha": -0.7853981633974483,
+									"distance": 35,
+									"hostEdge": {
+										"$ref": "R303-ASV-0048-4b93b430"
+									},
+									"edgePosition": 2,
+									"visible": false
+								},
+								{
+									"_type": "EdgeLabelView",
+									"_id": "R303-ELV-0057-9b4f6362",
+									"_parent": {
+										"$ref": "R303-ASV-0048-4b93b430"
+									},
+									"model": {
+										"$ref": "R303-AEN-0047-0267fffa"
+									},
+									"font": "Arial;12;0",
+									"left": 1368,
+									"top": 345,
+									"width": 31,
+									"height": 13,
+									"alpha": 0.5235987755982988,
+									"distance": 20,
+									"hostEdge": {
+										"$ref": "R303-ASV-0048-4b93b430"
+									},
+									"edgePosition": 2,
+									"visible": null,
+									"text": "0..1"
+								},
+								{
+									"_type": "UMLQualifierCompartmentView",
+									"_id": "R303-UQ-0058-1c47320b",
+									"_parent": {
+										"$ref": "R303-ASV-0048-4b93b430"
+									},
+									"model": {
+										"$ref": "R303-AEN-0046-d448de54"
+									},
+									"visible": false,
+									"font": "Arial;12;0",
+									"width": 10,
+									"height": 10
+								},
+								{
+									"_type": "UMLQualifierCompartmentView",
+									"_id": "R303-UQ-0059-e5d7ebff",
+									"_parent": {
+										"$ref": "R303-ASV-0048-4b93b430"
+									},
+									"model": {
+										"$ref": "R303-AEN-0047-0267fffa"
+									},
+									"visible": false,
+									"font": "Arial;12;0",
+									"width": 10,
+									"height": 10
+								}
+							],
+							"font": "Arial;12;0",
+							"head": {
+								"$ref": "F2UjMwMy1DVi0xMDM5LTVk="
+							},
+							"tail": {
+								"$ref": "F2UjMwMy1DVi0wODIzLWQ1="
+							},
+							"lineStyle": 1,
+							"points": "978:275;978:315;1360:315;1360:375",
+							"showVisibility": true,
+							"showProperty": false,
+							"nameLabel": {
+								"$ref": "R303-ELV-0049-be062002"
+							},
+							"stereotypeLabel": {
+								"$ref": "R303-ELV-0050-5f433202"
+							},
+							"propertyLabel": {
+								"$ref": "R303-ELV-0051-499a3924"
+							},
+							"tailRoleNameLabel": {
+								"$ref": "R303-ELV-0052-73dfafea"
+							},
+							"tailPropertyLabel": {
+								"$ref": "R303-ELV-0053-994ab266"
+							},
+							"tailMultiplicityLabel": {
+								"$ref": "R303-ELV-0054-ce94b7f4"
+							},
+							"headRoleNameLabel": {
+								"$ref": "R303-ELV-0055-173af7ca"
+							},
+							"headPropertyLabel": {
+								"$ref": "R303-ELV-0056-9f27c460"
+							},
+							"headMultiplicityLabel": {
+								"$ref": "R303-ELV-0057-9b4f6362"
+							},
+							"tailQualifiersCompartment": {
+								"$ref": "R303-UQ-0058-1c47320b"
+							},
+							"headQualifiersCompartment": {
+								"$ref": "R303-UQ-0059-e5d7ebff"
+							}
 						}
 					]
 				},
@@ -39092,6 +39599,104 @@
 									"direction": "return"
 								}
 							]
+						},
+						{
+							"_type": "UMLOperation",
+							"_id": "R303-OP-0001-6627d1b7",
+							"_parent": {
+								"$ref": "F2UjMwMy1DTFMtMDgwNi1l="
+							},
+							"name": "genererBL",
+							"visibility": "public",
+							"parameters": [
+								{
+									"_type": "UMLParameter",
+									"_id": "R303-PRM-0002-831027a5",
+									"_parent": {
+										"$ref": "R303-OP-0001-6627d1b7"
+									},
+									"type": "BonDeLivraison",
+									"direction": "return"
+								}
+							]
+						},
+						{
+							"_type": "UMLOperation",
+							"_id": "R303-OP-0004-4775686f",
+							"_parent": {
+								"$ref": "F2UjMwMy1DTFMtMDgwNi1l="
+							},
+							"name": "associerCaisse",
+							"visibility": "public",
+							"parameters": [
+								{
+									"_type": "UMLParameter",
+									"_id": "R303-PRM-0005-29be08ac",
+									"_parent": {
+										"$ref": "R303-OP-0004-4775686f"
+									},
+									"name": "c",
+									"type": "Caisse"
+								},
+								{
+									"_type": "UMLParameter",
+									"_id": "R303-PRM-0006-3bbbccfa",
+									"_parent": {
+										"$ref": "R303-OP-0004-4775686f"
+									},
+									"type": "void",
+									"direction": "return"
+								}
+							]
+						},
+						{
+							"_type": "UMLOperation",
+							"_id": "R303-OP-0008-6fd4fe05",
+							"_parent": {
+								"$ref": "F2UjMwMy1DTFMtMDgwNi1l="
+							},
+							"name": "extraireLignesAuto",
+							"visibility": "public",
+							"parameters": [
+								{
+									"_type": "UMLParameter",
+									"_id": "R303-PRM-0009-6cf92eb0",
+									"_parent": {
+										"$ref": "R303-OP-0008-6fd4fe05"
+									},
+									"type": "LigneCommande[]",
+									"direction": "return"
+								}
+							]
+						},
+						{
+							"_type": "UMLOperation",
+							"_id": "R303-OP-0011-f0516025",
+							"_parent": {
+								"$ref": "F2UjMwMy1DTFMtMDgwNi1l="
+							},
+							"name": "setEtat",
+							"visibility": "public",
+							"parameters": [
+								{
+									"_type": "UMLParameter",
+									"_id": "R303-PRM-0012-6ccf8e91",
+									"_parent": {
+										"$ref": "R303-OP-0011-f0516025"
+									},
+									"name": "etat",
+									"type": "String"
+								},
+								{
+									"_type": "UMLParameter",
+									"_id": "R303-PRM-0013-c52fb700",
+									"_parent": {
+										"$ref": "R303-OP-0011-f0516025"
+									},
+									"type": "void",
+									"direction": "return"
+								}
+							]
 						}
 					],
 					"ownedElements": [
@@ -39271,7 +39876,10 @@
 								"reference": {
 									"$ref": "F2UjMwMy1DTFMtMDgwNi1l="
 								},
-								"multiplicity": "1"
+								"multiplicity": "0..1",
+								"navigable": "navigable",
+								"name": "commande",
+								"visibility": "private"
 							},
 							"end2": {
 								"_type": "UMLAssociationEnd",
@@ -39286,6 +39894,39 @@
 								"visibility": "private",
 								"multiplicity": "0..1",
 								"navigable": "navigable"
+							}
+						},
+						{
+							"_type": "UMLAssociation",
+							"_id": "R303-ASC-0045-5ee64fa7",
+							"_parent": {
+								"$ref": "F2UjMwMy1DTFMtMDgwNi1l="
+							},
+							"end1": {
+								"_type": "UMLAssociationEnd",
+								"_id": "R303-AEN-0046-d448de54",
+								"_parent": {
+									"$ref": "R303-ASC-0045-5ee64fa7"
+								},
+								"reference": {
+									"$ref": "F2UjMwMy1DTFMtMDgwNi1l="
+								},
+								"aggregation": "composite",
+								"multiplicity": "1"
+							},
+							"end2": {
+								"_type": "UMLAssociationEnd",
+								"_id": "R303-AEN-0047-0267fffa",
+								"_parent": {
+									"$ref": "R303-ASC-0045-5ee64fa7"
+								},
+								"reference": {
+									"$ref": "F2UjMwMy1DTFMtMTAyNy0w="
+								},
+								"name": "itineraire",
+								"visibility": "private",
+								"navigable": "navigable",
+								"multiplicity": "0..1"
 							}
 						}
 					]
@@ -39571,6 +40212,46 @@
 										"$ref": "F2UjMwMy1PUC0wODgxLTA0="
 									},
 									"type": "boolean",
+									"direction": "return"
+								}
+							]
+						},
+						{
+							"_type": "UMLOperation",
+							"_id": "R303-OP-0015-d5a7396a",
+							"_parent": {
+								"$ref": "F2UjMwMy1DTFMtMDg3MC05="
+							},
+							"name": "getCodeGeo",
+							"visibility": "public",
+							"parameters": [
+								{
+									"_type": "UMLParameter",
+									"_id": "R303-PRM-0016-ba6e14f1",
+									"_parent": {
+										"$ref": "R303-OP-0015-d5a7396a"
+									},
+									"type": "String",
+									"direction": "return"
+								}
+							]
+						},
+						{
+							"_type": "UMLOperation",
+							"_id": "R303-OP-0018-4ba366b0",
+							"_parent": {
+								"$ref": "F2UjMwMy1DTFMtMDg3MC05="
+							},
+							"name": "getPrixUnitaire",
+							"visibility": "public",
+							"parameters": [
+								{
+									"_type": "UMLParameter",
+									"_id": "R303-PRM-0019-20124e95",
+									"_parent": {
+										"$ref": "R303-OP-0018-4ba366b0"
+									},
+									"type": "double",
 									"direction": "return"
 								}
 							]
@@ -40219,6 +40900,55 @@
 									"direction": "return"
 								}
 							]
+						},
+						{
+							"_type": "UMLOperation",
+							"_id": "R303-OP-0021-c2e23baf",
+							"_parent": {
+								"$ref": "F2UjMwMy1DTFMtMDk5MC0w="
+							},
+							"name": "getCodeBarre",
+							"visibility": "public",
+							"parameters": [
+								{
+									"_type": "UMLParameter",
+									"_id": "R303-PRM-0022-b267bd83",
+									"_parent": {
+										"$ref": "R303-OP-0021-c2e23baf"
+									},
+									"type": "String",
+									"direction": "return"
+								}
+							]
+						},
+						{
+							"_type": "UMLOperation",
+							"_id": "R303-OP-0024-183d9db5",
+							"_parent": {
+								"$ref": "F2UjMwMy1DTFMtMDk5MC0w="
+							},
+							"name": "setMasseAttendue",
+							"visibility": "public",
+							"parameters": [
+								{
+									"_type": "UMLParameter",
+									"_id": "R303-PRM-0025-bb415e37",
+									"_parent": {
+										"$ref": "R303-OP-0024-183d9db5"
+									},
+									"name": "masse",
+									"type": "double"
+								},
+								{
+									"_type": "UMLParameter",
+									"_id": "R303-PRM-0026-bd9aba6f",
+									"_parent": {
+										"$ref": "R303-OP-0024-183d9db5"
+									},
+									"type": "void",
+									"direction": "return"
+								}
+							]
 						}
 					],
 					"ownedElements": [
@@ -40269,8 +40999,8 @@
 								"reference": {
 									"$ref": "F2UjMwMy1DTFMtMDk5MC0w="
 								},
-								"multiplicity": "1",
-								"aggregation": "composite"
+								"multiplicity": "0..1",
+								"aggregation": "none"
 							},
 							"end2": {
 								"_type": "UMLAssociationEnd",
@@ -40404,6 +41134,35 @@
 										"$ref": "F2UjMwMy1PUC0xMDM2LTU3="
 									},
 									"type": "boolean",
+									"direction": "return"
+								}
+							]
+						},
+						{
+							"_type": "UMLOperation",
+							"_id": "R303-OP-0028-7cfe03f5",
+							"_parent": {
+								"$ref": "F2UjMwMy1DTFMtMTAyNy0w="
+							},
+							"name": "getEtapeParLCB",
+							"visibility": "public",
+							"parameters": [
+								{
+									"_type": "UMLParameter",
+									"_id": "R303-PRM-0029-b63a5440",
+									"_parent": {
+										"$ref": "R303-OP-0028-7cfe03f5"
+									},
+									"name": "numLCB",
+									"type": "int"
+								},
+								{
+									"_type": "UMLParameter",
+									"_id": "R303-PRM-0030-b4a56efe",
+									"_parent": {
+										"$ref": "R303-OP-0028-7cfe03f5"
+									},
+									"type": "EtapeItineraire",
 									"direction": "return"
 								}
 							]
@@ -40577,6 +41336,46 @@
 										"$ref": "F2UjMwMy1PUC0xMDY3LTE2="
 									},
 									"type": "double",
+									"direction": "return"
+								}
+							]
+						},
+						{
+							"_type": "UMLOperation",
+							"_id": "R303-OP-0032-613e3d6f",
+							"_parent": {
+								"$ref": "F2UjMwMy1DTFMtMTA1NS1i="
+							},
+							"name": "getCmdAiguillage",
+							"visibility": "public",
+							"parameters": [
+								{
+									"_type": "UMLParameter",
+									"_id": "R303-PRM-0033-8393f491",
+									"_parent": {
+										"$ref": "R303-OP-0032-613e3d6f"
+									},
+									"type": "String",
+									"direction": "return"
+								}
+							]
+						},
+						{
+							"_type": "UMLOperation",
+							"_id": "R303-OP-0035-28bb942f",
+							"_parent": {
+								"$ref": "F2UjMwMy1DTFMtMTA1NS1i="
+							},
+							"name": "necessitePesee",
+							"visibility": "public",
+							"parameters": [
+								{
+									"_type": "UMLParameter",
+									"_id": "R303-PRM-0036-7d00987b",
+									"_parent": {
+										"$ref": "R303-OP-0035-28bb942f"
+									},
+									"type": "boolean",
 									"direction": "return"
 								}
 							]
@@ -41471,6 +42270,26 @@
 									"direction": "return"
 								}
 							]
+						},
+						{
+							"_type": "UMLOperation",
+							"_id": "R303-OP-0038-e6299d4c",
+							"_parent": {
+								"$ref": "F2UjMwMy1DTFMtMTIzNy0y="
+							},
+							"name": "estDisponible",
+							"visibility": "public",
+							"parameters": [
+								{
+									"_type": "UMLParameter",
+									"_id": "R303-PRM-0039-70374985",
+									"_parent": {
+										"$ref": "R303-OP-0038-e6299d4c"
+									},
+									"type": "boolean",
+									"direction": "return"
+								}
+							]
 						}
 					],
 					"ownedElements": [
@@ -41831,6 +42650,35 @@
 									"direction": "return"
 								}
 							]
+						},
+						{
+							"_type": "UMLOperation",
+							"_id": "R303-OP-0041-7ade3cf9",
+							"_parent": {
+								"$ref": "F2UjMwMy1DTFMtMTMwNC1l="
+							},
+							"name": "ajouterCommande",
+							"visibility": "public",
+							"parameters": [
+								{
+									"_type": "UMLParameter",
+									"_id": "R303-PRM-0042-50baef38",
+									"_parent": {
+										"$ref": "R303-OP-0041-7ade3cf9"
+									},
+									"name": "cmd",
+									"type": "Commande"
+								},
+								{
+									"_type": "UMLParameter",
+									"_id": "R303-PRM-0043-22546576",
+									"_parent": {
+										"$ref": "R303-OP-0041-7ade3cf9"
+									},
+									"type": "void",
+									"direction": "return"
+								}
+							]
 						}
 					],
 					"ownedElements": [
@@ -41917,6 +42765,3782 @@
 							"visibility": "public"
 						}
 					]
+				}
+			]
+		},
+		{
+			"_type": "UMLModel",
+			"_id": "R303-MOD-0060-69e4324e",
+			"_parent": {
+				"$ref": "AAAAAAFF+h6SjaM2Hec="
+			},
+			"name": "4) Séquence haut niveau",
+			"ownedElements": [
+				{
+					"_type": "UMLCollaboration",
+					"_id": "R303-COL-0061-c1bd4a4b",
+					"_parent": {
+						"$ref": "R303-MOD-0060-69e4324e"
+					},
+					"name": "Collaboration - Cycle départ vers MA2",
+					"ownedElements": [
+						{
+							"_type": "UMLInteraction",
+							"_id": "R303-INT-0062-aa597955",
+							"_parent": {
+								"$ref": "R303-COL-0061-c1bd4a4b"
+							},
+							"name": "Interaction - Cycle départ vers MA2",
+							"ownedElements": [
+								{
+									"_type": "UMLSequenceDiagram",
+									"_id": "R303-SQD-0063-4d0fa5a5",
+									"_parent": {
+										"$ref": "R303-INT-0062-aa597955"
+									},
+									"name": "Séquence haut niveau - Cycle départ vers MA2",
+									"showSequenceNumber": false,
+									"ownedViews": [
+										{
+											"_type": "UMLSeqLifelineView",
+											"_id": "R303-LLV-0066-41ae9414",
+											"_parent": {
+												"$ref": "R303-SQD-0063-4d0fa5a5"
+											},
+											"model": {
+												"$ref": "R303-LL-0065-0f15853e"
+											},
+											"subViews": [
+												{
+													"_type": "UMLNameCompartmentView",
+													"_id": "R303-NCV-0067-b77f190e",
+													"_parent": {
+														"$ref": "R303-LLV-0066-41ae9414"
+													},
+													"model": {
+														"$ref": "R303-LL-0065-0f15853e"
+													},
+													"subViews": [
+														{
+															"_type": "LabelView",
+															"_id": "R303-LBL-0069-cc02a8da",
+															"_parent": {
+																"$ref": "R303-NCV-0067-b77f190e"
+															},
+															"visible": false,
+															"font": "Arial;12;0",
+															"left": 0,
+															"height": 13
+														},
+														{
+															"_type": "LabelView",
+															"_id": "R303-LBL-0070-871b7ff5",
+															"_parent": {
+																"$ref": "R303-NCV-0067-b77f190e"
+															},
+															"font": "Arial;12;1",
+															"left": 25,
+															"top": 47,
+															"width": 130,
+															"height": 13,
+															"text": "pharmacien: Pharmacien"
+														},
+														{
+															"_type": "LabelView",
+															"_id": "R303-LBL-0071-05ffbfbf",
+															"_parent": {
+																"$ref": "R303-NCV-0067-b77f190e"
+															},
+															"visible": false,
+															"font": "Arial;12;0",
+															"left": 0,
+															"width": 106,
+															"height": 13,
+															"text": "(from Interaction - Cycle départ vers MA2)"
+														},
+														{
+															"_type": "LabelView",
+															"_id": "R303-LBL-0072-b6c4b081",
+															"_parent": {
+																"$ref": "R303-NCV-0067-b77f190e"
+															},
+															"visible": false,
+															"font": "Arial;12;0",
+															"left": 0,
+															"height": 13,
+															"horizontalAlignment": 1
+														}
+													],
+													"font": "Arial;12;0",
+													"left": 20,
+													"top": 40,
+													"width": 140,
+													"height": 40,
+													"stereotypeLabel": {
+														"$ref": "R303-LBL-0069-cc02a8da"
+													},
+													"nameLabel": {
+														"$ref": "R303-LBL-0070-871b7ff5"
+													},
+													"namespaceLabel": {
+														"$ref": "R303-LBL-0071-05ffbfbf"
+													},
+													"propertyLabel": {
+														"$ref": "R303-LBL-0072-b6c4b081"
+													}
+												},
+												{
+													"_type": "UMLLinePartView",
+													"_id": "R303-LPV-0068-d588e193",
+													"_parent": {
+														"$ref": "R303-LLV-0066-41ae9414"
+													},
+													"model": {
+														"$ref": "R303-LL-0065-0f15853e"
+													},
+													"font": "Arial;12;0",
+													"left": 90,
+													"top": 81,
+													"width": 1,
+													"height": 1020
+												}
+											],
+											"font": "Arial;12;0",
+											"left": 20,
+											"top": 40,
+											"width": 140,
+											"height": 1060,
+											"nameCompartment": {
+												"$ref": "R303-NCV-0067-b77f190e"
+											},
+											"linePart": {
+												"$ref": "R303-LPV-0068-d588e193"
+											},
+											"stereotypeDisplay": "icon"
+										},
+										{
+											"_type": "UMLSeqLifelineView",
+											"_id": "R303-LLV-0076-d79ed817",
+											"_parent": {
+												"$ref": "R303-SQD-0063-4d0fa5a5"
+											},
+											"model": {
+												"$ref": "R303-LL-0075-d2d5ed7e"
+											},
+											"subViews": [
+												{
+													"_type": "UMLNameCompartmentView",
+													"_id": "R303-NCV-0077-b547f133",
+													"_parent": {
+														"$ref": "R303-LLV-0076-d79ed817"
+													},
+													"model": {
+														"$ref": "R303-LL-0075-d2d5ed7e"
+													},
+													"subViews": [
+														{
+															"_type": "LabelView",
+															"_id": "R303-LBL-0079-82e759a4",
+															"_parent": {
+																"$ref": "R303-NCV-0077-b547f133"
+															},
+															"visible": false,
+															"font": "Arial;12;0",
+															"left": 0,
+															"height": 13
+														},
+														{
+															"_type": "LabelView",
+															"_id": "R303-LBL-0080-ce6f73a8",
+															"_parent": {
+																"$ref": "R303-NCV-0077-b547f133"
+															},
+															"font": "Arial;12;1",
+															"left": 215,
+															"top": 47,
+															"width": 155,
+															"height": 13,
+															"text": "srvGestion: Serveur de gestion"
+														},
+														{
+															"_type": "LabelView",
+															"_id": "R303-LBL-0081-5f20fa07",
+															"_parent": {
+																"$ref": "R303-NCV-0077-b547f133"
+															},
+															"visible": false,
+															"font": "Arial;12;0",
+															"left": 0,
+															"width": 106,
+															"height": 13,
+															"text": "(from Interaction - Cycle départ vers MA2)"
+														},
+														{
+															"_type": "LabelView",
+															"_id": "R303-LBL-0082-438f5f21",
+															"_parent": {
+																"$ref": "R303-NCV-0077-b547f133"
+															},
+															"visible": false,
+															"font": "Arial;12;0",
+															"left": 0,
+															"height": 13,
+															"horizontalAlignment": 1
+														}
+													],
+													"font": "Arial;12;0",
+													"left": 210,
+													"top": 40,
+													"width": 165,
+													"height": 40,
+													"stereotypeLabel": {
+														"$ref": "R303-LBL-0079-82e759a4"
+													},
+													"nameLabel": {
+														"$ref": "R303-LBL-0080-ce6f73a8"
+													},
+													"namespaceLabel": {
+														"$ref": "R303-LBL-0081-5f20fa07"
+													},
+													"propertyLabel": {
+														"$ref": "R303-LBL-0082-438f5f21"
+													}
+												},
+												{
+													"_type": "UMLLinePartView",
+													"_id": "R303-LPV-0078-4df400c8",
+													"_parent": {
+														"$ref": "R303-LLV-0076-d79ed817"
+													},
+													"model": {
+														"$ref": "R303-LL-0075-d2d5ed7e"
+													},
+													"font": "Arial;12;0",
+													"left": 292,
+													"top": 81,
+													"width": 1,
+													"height": 1020
+												}
+											],
+											"font": "Arial;12;0",
+											"left": 210,
+											"top": 40,
+											"width": 165,
+											"height": 1060,
+											"nameCompartment": {
+												"$ref": "R303-NCV-0077-b547f133"
+											},
+											"linePart": {
+												"$ref": "R303-LPV-0078-4df400c8"
+											}
+										},
+										{
+											"_type": "UMLSeqLifelineView",
+											"_id": "R303-LLV-0086-fb0a7321",
+											"_parent": {
+												"$ref": "R303-SQD-0063-4d0fa5a5"
+											},
+											"model": {
+												"$ref": "R303-LL-0085-9f1fe1b3"
+											},
+											"subViews": [
+												{
+													"_type": "UMLNameCompartmentView",
+													"_id": "R303-NCV-0087-a2576802",
+													"_parent": {
+														"$ref": "R303-LLV-0086-fb0a7321"
+													},
+													"model": {
+														"$ref": "R303-LL-0085-9f1fe1b3"
+													},
+													"subViews": [
+														{
+															"_type": "LabelView",
+															"_id": "R303-LBL-0089-1dbcdf3c",
+															"_parent": {
+																"$ref": "R303-NCV-0087-a2576802"
+															},
+															"visible": false,
+															"font": "Arial;12;0",
+															"left": 0,
+															"height": 13
+														},
+														{
+															"_type": "LabelView",
+															"_id": "R303-LBL-0090-fbe5ae1e",
+															"_parent": {
+																"$ref": "R303-NCV-0087-a2576802"
+															},
+															"font": "Arial;12;1",
+															"left": 420,
+															"top": 47,
+															"width": 165,
+															"height": 13,
+															"text": "srvProd: Serveur de production"
+														},
+														{
+															"_type": "LabelView",
+															"_id": "R303-LBL-0091-96e4670f",
+															"_parent": {
+																"$ref": "R303-NCV-0087-a2576802"
+															},
+															"visible": false,
+															"font": "Arial;12;0",
+															"left": 0,
+															"width": 106,
+															"height": 13,
+															"text": "(from Interaction - Cycle départ vers MA2)"
+														},
+														{
+															"_type": "LabelView",
+															"_id": "R303-LBL-0092-897b17c2",
+															"_parent": {
+																"$ref": "R303-NCV-0087-a2576802"
+															},
+															"visible": false,
+															"font": "Arial;12;0",
+															"left": 0,
+															"height": 13,
+															"horizontalAlignment": 1
+														}
+													],
+													"font": "Arial;12;0",
+													"left": 415,
+													"top": 40,
+													"width": 175,
+													"height": 40,
+													"stereotypeLabel": {
+														"$ref": "R303-LBL-0089-1dbcdf3c"
+													},
+													"nameLabel": {
+														"$ref": "R303-LBL-0090-fbe5ae1e"
+													},
+													"namespaceLabel": {
+														"$ref": "R303-LBL-0091-96e4670f"
+													},
+													"propertyLabel": {
+														"$ref": "R303-LBL-0092-897b17c2"
+													}
+												},
+												{
+													"_type": "UMLLinePartView",
+													"_id": "R303-LPV-0088-d5babba6",
+													"_parent": {
+														"$ref": "R303-LLV-0086-fb0a7321"
+													},
+													"model": {
+														"$ref": "R303-LL-0085-9f1fe1b3"
+													},
+													"font": "Arial;12;0",
+													"left": 502,
+													"top": 81,
+													"width": 1,
+													"height": 1020
+												}
+											],
+											"font": "Arial;12;0",
+											"left": 415,
+											"top": 40,
+											"width": 175,
+											"height": 1060,
+											"nameCompartment": {
+												"$ref": "R303-NCV-0087-a2576802"
+											},
+											"linePart": {
+												"$ref": "R303-LPV-0088-d5babba6"
+											}
+										},
+										{
+											"_type": "UMLSeqLifelineView",
+											"_id": "R303-LLV-0096-8f5ee8e2",
+											"_parent": {
+												"$ref": "R303-SQD-0063-4d0fa5a5"
+											},
+											"model": {
+												"$ref": "R303-LL-0095-e244718c"
+											},
+											"subViews": [
+												{
+													"_type": "UMLNameCompartmentView",
+													"_id": "R303-NCV-0097-580b5b4b",
+													"_parent": {
+														"$ref": "R303-LLV-0096-8f5ee8e2"
+													},
+													"model": {
+														"$ref": "R303-LL-0095-e244718c"
+													},
+													"subViews": [
+														{
+															"_type": "LabelView",
+															"_id": "R303-LBL-0099-e67da21d",
+															"_parent": {
+																"$ref": "R303-NCV-0097-580b5b4b"
+															},
+															"visible": false,
+															"font": "Arial;12;0",
+															"left": 0,
+															"height": 13
+														},
+														{
+															"_type": "LabelView",
+															"_id": "R303-LBL-0100-a9d07b21",
+															"_parent": {
+																"$ref": "R303-NCV-0097-580b5b4b"
+															},
+															"font": "Arial;12;1",
+															"left": 635,
+															"top": 47,
+															"width": 155,
+															"height": 13,
+															"text": "posteLCT: Poste de lancement"
+														},
+														{
+															"_type": "LabelView",
+															"_id": "R303-LBL-0101-f70e5619",
+															"_parent": {
+																"$ref": "R303-NCV-0097-580b5b4b"
+															},
+															"visible": false,
+															"font": "Arial;12;0",
+															"left": 0,
+															"width": 106,
+															"height": 13,
+															"text": "(from Interaction - Cycle départ vers MA2)"
+														},
+														{
+															"_type": "LabelView",
+															"_id": "R303-LBL-0102-545dfdf8",
+															"_parent": {
+																"$ref": "R303-NCV-0097-580b5b4b"
+															},
+															"visible": false,
+															"font": "Arial;12;0",
+															"left": 0,
+															"height": 13,
+															"horizontalAlignment": 1
+														}
+													],
+													"font": "Arial;12;0",
+													"left": 630,
+													"top": 40,
+													"width": 165,
+													"height": 40,
+													"stereotypeLabel": {
+														"$ref": "R303-LBL-0099-e67da21d"
+													},
+													"nameLabel": {
+														"$ref": "R303-LBL-0100-a9d07b21"
+													},
+													"namespaceLabel": {
+														"$ref": "R303-LBL-0101-f70e5619"
+													},
+													"propertyLabel": {
+														"$ref": "R303-LBL-0102-545dfdf8"
+													}
+												},
+												{
+													"_type": "UMLLinePartView",
+													"_id": "R303-LPV-0098-5d95ba66",
+													"_parent": {
+														"$ref": "R303-LLV-0096-8f5ee8e2"
+													},
+													"model": {
+														"$ref": "R303-LL-0095-e244718c"
+													},
+													"font": "Arial;12;0",
+													"left": 712,
+													"top": 81,
+													"width": 1,
+													"height": 1020
+												}
+											],
+											"font": "Arial;12;0",
+											"left": 630,
+											"top": 40,
+											"width": 165,
+											"height": 1060,
+											"nameCompartment": {
+												"$ref": "R303-NCV-0097-580b5b4b"
+											},
+											"linePart": {
+												"$ref": "R303-LPV-0098-5d95ba66"
+											}
+										},
+										{
+											"_type": "UMLSeqLifelineView",
+											"_id": "R303-LLV-0106-a5a133b2",
+											"_parent": {
+												"$ref": "R303-SQD-0063-4d0fa5a5"
+											},
+											"model": {
+												"$ref": "R303-LL-0105-58b7b2dc"
+											},
+											"subViews": [
+												{
+													"_type": "UMLNameCompartmentView",
+													"_id": "R303-NCV-0107-b55e1e2b",
+													"_parent": {
+														"$ref": "R303-LLV-0106-a5a133b2"
+													},
+													"model": {
+														"$ref": "R303-LL-0105-58b7b2dc"
+													},
+													"subViews": [
+														{
+															"_type": "LabelView",
+															"_id": "R303-LBL-0109-ab556a7a",
+															"_parent": {
+																"$ref": "R303-NCV-0107-b55e1e2b"
+															},
+															"visible": false,
+															"font": "Arial;12;0",
+															"left": 0,
+															"height": 13
+														},
+														{
+															"_type": "LabelView",
+															"_id": "R303-LBL-0110-3f3d2ef2",
+															"_parent": {
+																"$ref": "R303-NCV-0107-b55e1e2b"
+															},
+															"font": "Arial;12;1",
+															"left": 840,
+															"top": 47,
+															"width": 125,
+															"height": 13,
+															"text": "api: API"
+														},
+														{
+															"_type": "LabelView",
+															"_id": "R303-LBL-0111-0c73bd99",
+															"_parent": {
+																"$ref": "R303-NCV-0107-b55e1e2b"
+															},
+															"visible": false,
+															"font": "Arial;12;0",
+															"left": 0,
+															"width": 106,
+															"height": 13,
+															"text": "(from Interaction - Cycle départ vers MA2)"
+														},
+														{
+															"_type": "LabelView",
+															"_id": "R303-LBL-0112-d1fabfa7",
+															"_parent": {
+																"$ref": "R303-NCV-0107-b55e1e2b"
+															},
+															"visible": false,
+															"font": "Arial;12;0",
+															"left": 0,
+															"height": 13,
+															"horizontalAlignment": 1
+														}
+													],
+													"font": "Arial;12;0",
+													"left": 835,
+													"top": 40,
+													"width": 135,
+													"height": 40,
+													"stereotypeLabel": {
+														"$ref": "R303-LBL-0109-ab556a7a"
+													},
+													"nameLabel": {
+														"$ref": "R303-LBL-0110-3f3d2ef2"
+													},
+													"namespaceLabel": {
+														"$ref": "R303-LBL-0111-0c73bd99"
+													},
+													"propertyLabel": {
+														"$ref": "R303-LBL-0112-d1fabfa7"
+													}
+												},
+												{
+													"_type": "UMLLinePartView",
+													"_id": "R303-LPV-0108-7f99413a",
+													"_parent": {
+														"$ref": "R303-LLV-0106-a5a133b2"
+													},
+													"model": {
+														"$ref": "R303-LL-0105-58b7b2dc"
+													},
+													"font": "Arial;12;0",
+													"left": 902,
+													"top": 81,
+													"width": 1,
+													"height": 1020
+												}
+											],
+											"font": "Arial;12;0",
+											"left": 835,
+											"top": 40,
+											"width": 135,
+											"height": 1060,
+											"nameCompartment": {
+												"$ref": "R303-NCV-0107-b55e1e2b"
+											},
+											"linePart": {
+												"$ref": "R303-LPV-0108-7f99413a"
+											}
+										},
+										{
+											"_type": "UMLSeqLifelineView",
+											"_id": "R303-LLV-0116-4ae014d9",
+											"_parent": {
+												"$ref": "R303-SQD-0063-4d0fa5a5"
+											},
+											"model": {
+												"$ref": "R303-LL-0115-e4241ac9"
+											},
+											"subViews": [
+												{
+													"_type": "UMLNameCompartmentView",
+													"_id": "R303-NCV-0117-1cd7675f",
+													"_parent": {
+														"$ref": "R303-LLV-0116-4ae014d9"
+													},
+													"model": {
+														"$ref": "R303-LL-0115-e4241ac9"
+													},
+													"subViews": [
+														{
+															"_type": "LabelView",
+															"_id": "R303-LBL-0119-0c8d5721",
+															"_parent": {
+																"$ref": "R303-NCV-0117-1cd7675f"
+															},
+															"visible": false,
+															"font": "Arial;12;0",
+															"left": 0,
+															"height": 13
+														},
+														{
+															"_type": "LabelView",
+															"_id": "R303-LBL-0120-5b30e799",
+															"_parent": {
+																"$ref": "R303-NCV-0117-1cd7675f"
+															},
+															"font": "Arial;12;1",
+															"left": 1015,
+															"top": 47,
+															"width": 145,
+															"height": 13,
+															"text": "postePesee: Poste de pesée"
+														},
+														{
+															"_type": "LabelView",
+															"_id": "R303-LBL-0121-a34cee01",
+															"_parent": {
+																"$ref": "R303-NCV-0117-1cd7675f"
+															},
+															"visible": false,
+															"font": "Arial;12;0",
+															"left": 0,
+															"width": 106,
+															"height": 13,
+															"text": "(from Interaction - Cycle départ vers MA2)"
+														},
+														{
+															"_type": "LabelView",
+															"_id": "R303-LBL-0122-60b676aa",
+															"_parent": {
+																"$ref": "R303-NCV-0117-1cd7675f"
+															},
+															"visible": false,
+															"font": "Arial;12;0",
+															"left": 0,
+															"height": 13,
+															"horizontalAlignment": 1
+														}
+													],
+													"font": "Arial;12;0",
+													"left": 1010,
+													"top": 40,
+													"width": 155,
+													"height": 40,
+													"stereotypeLabel": {
+														"$ref": "R303-LBL-0119-0c8d5721"
+													},
+													"nameLabel": {
+														"$ref": "R303-LBL-0120-5b30e799"
+													},
+													"namespaceLabel": {
+														"$ref": "R303-LBL-0121-a34cee01"
+													},
+													"propertyLabel": {
+														"$ref": "R303-LBL-0122-60b676aa"
+													}
+												},
+												{
+													"_type": "UMLLinePartView",
+													"_id": "R303-LPV-0118-a6f37047",
+													"_parent": {
+														"$ref": "R303-LLV-0116-4ae014d9"
+													},
+													"model": {
+														"$ref": "R303-LL-0115-e4241ac9"
+													},
+													"font": "Arial;12;0",
+													"left": 1087,
+													"top": 81,
+													"width": 1,
+													"height": 1020
+												}
+											],
+											"font": "Arial;12;0",
+											"left": 1010,
+											"top": 40,
+											"width": 155,
+											"height": 1060,
+											"nameCompartment": {
+												"$ref": "R303-NCV-0117-1cd7675f"
+											},
+											"linePart": {
+												"$ref": "R303-LPV-0118-a6f37047"
+											}
+										},
+										{
+											"_type": "UMLSeqLifelineView",
+											"_id": "R303-LLV-0126-6490994b",
+											"_parent": {
+												"$ref": "R303-SQD-0063-4d0fa5a5"
+											},
+											"model": {
+												"$ref": "R303-LL-0125-3cabe92f"
+											},
+											"subViews": [
+												{
+													"_type": "UMLNameCompartmentView",
+													"_id": "R303-NCV-0127-f188a915",
+													"_parent": {
+														"$ref": "R303-LLV-0126-6490994b"
+													},
+													"model": {
+														"$ref": "R303-LL-0125-3cabe92f"
+													},
+													"subViews": [
+														{
+															"_type": "LabelView",
+															"_id": "R303-LBL-0129-a8845c0c",
+															"_parent": {
+																"$ref": "R303-NCV-0127-f188a915"
+															},
+															"visible": false,
+															"font": "Arial;12;0",
+															"left": 0,
+															"height": 13
+														},
+														{
+															"_type": "LabelView",
+															"_id": "R303-LBL-0130-ace0a246",
+															"_parent": {
+																"$ref": "R303-NCV-0127-f188a915"
+															},
+															"font": "Arial;12;1",
+															"left": 1210,
+															"top": 47,
+															"width": 160,
+															"height": 13,
+															"text": "superviseur: Superviseur (MA2)"
+														},
+														{
+															"_type": "LabelView",
+															"_id": "R303-LBL-0131-fc9ff78d",
+															"_parent": {
+																"$ref": "R303-NCV-0127-f188a915"
+															},
+															"visible": false,
+															"font": "Arial;12;0",
+															"left": 0,
+															"width": 106,
+															"height": 13,
+															"text": "(from Interaction - Cycle départ vers MA2)"
+														},
+														{
+															"_type": "LabelView",
+															"_id": "R303-LBL-0132-8fce2803",
+															"_parent": {
+																"$ref": "R303-NCV-0127-f188a915"
+															},
+															"visible": false,
+															"font": "Arial;12;0",
+															"left": 0,
+															"height": 13,
+															"horizontalAlignment": 1
+														}
+													],
+													"font": "Arial;12;0",
+													"left": 1205,
+													"top": 40,
+													"width": 170,
+													"height": 40,
+													"stereotypeLabel": {
+														"$ref": "R303-LBL-0129-a8845c0c"
+													},
+													"nameLabel": {
+														"$ref": "R303-LBL-0130-ace0a246"
+													},
+													"namespaceLabel": {
+														"$ref": "R303-LBL-0131-fc9ff78d"
+													},
+													"propertyLabel": {
+														"$ref": "R303-LBL-0132-8fce2803"
+													}
+												},
+												{
+													"_type": "UMLLinePartView",
+													"_id": "R303-LPV-0128-d81ac3bc",
+													"_parent": {
+														"$ref": "R303-LLV-0126-6490994b"
+													},
+													"model": {
+														"$ref": "R303-LL-0125-3cabe92f"
+													},
+													"font": "Arial;12;0",
+													"left": 1290,
+													"top": 81,
+													"width": 1,
+													"height": 1020
+												}
+											],
+											"font": "Arial;12;0",
+											"left": 1205,
+											"top": 40,
+											"width": 170,
+											"height": 1060,
+											"nameCompartment": {
+												"$ref": "R303-NCV-0127-f188a915"
+											},
+											"linePart": {
+												"$ref": "R303-LPV-0128-d81ac3bc"
+											}
+										},
+										{
+											"_type": "UMLSeqMessageView",
+											"_id": "R303-SMV-0134-8d99f8e1",
+											"_parent": {
+												"$ref": "R303-SQD-0063-4d0fa5a5"
+											},
+											"model": {
+												"$ref": "R303-MSG-0133-af8267d9"
+											},
+											"subViews": [
+												{
+													"_type": "EdgeLabelView",
+													"_id": "R303-ELV-0135-f0a007f2",
+													"_parent": {
+														"$ref": "R303-SMV-0134-8d99f8e1"
+													},
+													"model": {
+														"$ref": "R303-MSG-0133-af8267d9"
+													},
+													"font": "Arial;12;0",
+													"left": 90,
+													"top": 99,
+													"width": 285,
+													"height": 13,
+													"alpha": 1.5707963267948966,
+													"distance": 10,
+													"hostEdge": {
+														"$ref": "R303-SMV-0134-8d99f8e1"
+													},
+													"edgePosition": 1,
+													"visible": null,
+													"text": "1 : Saisir et valider commande (Web HTTPS)"
+												},
+												{
+													"_type": "EdgeLabelView",
+													"_id": "R303-ELV-0136-afad6e94",
+													"_parent": {
+														"$ref": "R303-SMV-0134-8d99f8e1"
+													},
+													"model": {
+														"$ref": "R303-MSG-0133-af8267d9"
+													},
+													"font": "Arial;12;0",
+													"left": 90,
+													"top": 85,
+													"width": 10,
+													"height": 13,
+													"alpha": 1.5707963267948966,
+													"distance": 25,
+													"hostEdge": {
+														"$ref": "R303-SMV-0134-8d99f8e1"
+													},
+													"edgePosition": 1,
+													"visible": false
+												},
+												{
+													"_type": "EdgeLabelView",
+													"_id": "R303-ELV-0137-e341a711",
+													"_parent": {
+														"$ref": "R303-SMV-0134-8d99f8e1"
+													},
+													"model": {
+														"$ref": "R303-MSG-0133-af8267d9"
+													},
+													"font": "Arial;12;0",
+													"left": 90,
+													"top": 113,
+													"width": 10,
+													"height": 13,
+													"alpha": -1.5707963267948966,
+													"distance": 10,
+													"hostEdge": {
+														"$ref": "R303-SMV-0134-8d99f8e1"
+													},
+													"edgePosition": 1,
+													"visible": false
+												},
+												{
+													"_type": "UMLActivationView",
+													"_id": "R303-ACT-0138-f06bc1ba",
+													"_parent": {
+														"$ref": "R303-SMV-0134-8d99f8e1"
+													},
+													"model": {
+														"$ref": "R303-MSG-0133-af8267d9"
+													},
+													"font": "Arial;12;0",
+													"left": 285,
+													"top": 115,
+													"width": 14,
+													"height": 50
+												}
+											],
+											"font": "Arial;12;0",
+											"head": {
+												"$ref": "R303-LPV-0078-4df400c8"
+											},
+											"tail": {
+												"$ref": "R303-LPV-0068-d588e193"
+											},
+											"points": "97:115;285:115",
+											"nameLabel": {
+												"$ref": "R303-ELV-0135-f0a007f2"
+											},
+											"stereotypeLabel": {
+												"$ref": "R303-ELV-0136-afad6e94"
+											},
+											"propertyLabel": {
+												"$ref": "R303-ELV-0137-e341a711"
+											},
+											"activation": {
+												"$ref": "R303-ACT-0138-f06bc1ba"
+											}
+										},
+										{
+											"_type": "UMLSeqMessageView",
+											"_id": "R303-SMV-0140-7fa9c720",
+											"_parent": {
+												"$ref": "R303-SQD-0063-4d0fa5a5"
+											},
+											"model": {
+												"$ref": "R303-MSG-0139-69549b76"
+											},
+											"subViews": [
+												{
+													"_type": "EdgeLabelView",
+													"_id": "R303-ELV-0141-968e53d4",
+													"_parent": {
+														"$ref": "R303-SMV-0140-7fa9c720"
+													},
+													"model": {
+														"$ref": "R303-MSG-0139-69549b76"
+													},
+													"font": "Arial;12;0",
+													"left": 334,
+													"top": 137,
+													"width": 226,
+													"height": 13,
+													"alpha": 1.5707963267948966,
+													"distance": 10,
+													"hostEdge": {
+														"$ref": "R303-SMV-0140-7fa9c720"
+													},
+													"edgePosition": 1,
+													"visible": null,
+													"text": "2 : Enregistrer dans ACM_Commande"
+												},
+												{
+													"_type": "EdgeLabelView",
+													"_id": "R303-ELV-0142-a59c022b",
+													"_parent": {
+														"$ref": "R303-SMV-0140-7fa9c720"
+													},
+													"model": {
+														"$ref": "R303-MSG-0139-69549b76"
+													},
+													"font": "Arial;12;0",
+													"left": 334,
+													"top": 123,
+													"width": 10,
+													"height": 13,
+													"alpha": 1.5707963267948966,
+													"distance": 25,
+													"hostEdge": {
+														"$ref": "R303-SMV-0140-7fa9c720"
+													},
+													"edgePosition": 1,
+													"visible": false
+												},
+												{
+													"_type": "EdgeLabelView",
+													"_id": "R303-ELV-0143-b073fb60",
+													"_parent": {
+														"$ref": "R303-SMV-0140-7fa9c720"
+													},
+													"model": {
+														"$ref": "R303-MSG-0139-69549b76"
+													},
+													"font": "Arial;12;0",
+													"left": 334,
+													"top": 151,
+													"width": 10,
+													"height": 13,
+													"alpha": -1.5707963267948966,
+													"distance": 10,
+													"hostEdge": {
+														"$ref": "R303-SMV-0140-7fa9c720"
+													},
+													"edgePosition": 1,
+													"visible": false
+												},
+												{
+													"_type": "UMLActivationView",
+													"_id": "R303-ACT-0144-6b5635f2",
+													"_parent": {
+														"$ref": "R303-SMV-0140-7fa9c720"
+													},
+													"model": {
+														"$ref": "R303-MSG-0139-69549b76"
+													},
+													"font": "Arial;12;0",
+													"left": 292,
+													"top": 155,
+													"width": 14,
+													"height": 20
+												}
+											],
+											"font": "Arial;12;0",
+											"head": {
+												"$ref": "R303-LPV-0078-4df400c8"
+											},
+											"tail": {
+												"$ref": "R303-LPV-0078-4df400c8"
+											},
+											"points": "299:135;329:135;329:155;299:155",
+											"nameLabel": {
+												"$ref": "R303-ELV-0141-968e53d4"
+											},
+											"stereotypeLabel": {
+												"$ref": "R303-ELV-0142-a59c022b"
+											},
+											"propertyLabel": {
+												"$ref": "R303-ELV-0143-b073fb60"
+											},
+											"activation": {
+												"$ref": "R303-ACT-0144-6b5635f2"
+											}
+										},
+										{
+											"_type": "UMLSeqMessageView",
+											"_id": "R303-SMV-0146-0395bcf1",
+											"_parent": {
+												"$ref": "R303-SQD-0063-4d0fa5a5"
+											},
+											"model": {
+												"$ref": "R303-MSG-0145-b8cf75bb"
+											},
+											"subViews": [
+												{
+													"_type": "EdgeLabelView",
+													"_id": "R303-ELV-0147-e10d0ddd",
+													"_parent": {
+														"$ref": "R303-SMV-0146-0395bcf1"
+													},
+													"model": {
+														"$ref": "R303-MSG-0145-b8cf75bb"
+													},
+													"font": "Arial;12;0",
+													"left": 292,
+													"top": 189,
+													"width": 343,
+													"height": 13,
+													"alpha": 1.5707963267948966,
+													"distance": 10,
+													"hostEdge": {
+														"$ref": "R303-SMV-0146-0395bcf1"
+													},
+													"edgePosition": 1,
+													"visible": null,
+													"text": "3 : Interroger ACM_Commande (commande en attente ?)"
+												},
+												{
+													"_type": "EdgeLabelView",
+													"_id": "R303-ELV-0148-6b6c4c93",
+													"_parent": {
+														"$ref": "R303-SMV-0146-0395bcf1"
+													},
+													"model": {
+														"$ref": "R303-MSG-0145-b8cf75bb"
+													},
+													"font": "Arial;12;0",
+													"left": 292,
+													"top": 175,
+													"width": 10,
+													"height": 13,
+													"alpha": 1.5707963267948966,
+													"distance": 25,
+													"hostEdge": {
+														"$ref": "R303-SMV-0146-0395bcf1"
+													},
+													"edgePosition": 1,
+													"visible": false
+												},
+												{
+													"_type": "EdgeLabelView",
+													"_id": "R303-ELV-0149-38014fec",
+													"_parent": {
+														"$ref": "R303-SMV-0146-0395bcf1"
+													},
+													"model": {
+														"$ref": "R303-MSG-0145-b8cf75bb"
+													},
+													"font": "Arial;12;0",
+													"left": 292,
+													"top": 203,
+													"width": 10,
+													"height": 13,
+													"alpha": -1.5707963267948966,
+													"distance": 10,
+													"hostEdge": {
+														"$ref": "R303-SMV-0146-0395bcf1"
+													},
+													"edgePosition": 1,
+													"visible": false
+												},
+												{
+													"_type": "UMLActivationView",
+													"_id": "R303-ACT-0150-b456f52a",
+													"_parent": {
+														"$ref": "R303-SMV-0146-0395bcf1"
+													},
+													"model": {
+														"$ref": "R303-MSG-0145-b8cf75bb"
+													},
+													"font": "Arial;12;0",
+													"left": 285,
+													"top": 205,
+													"width": 14,
+													"height": 35
+												}
+											],
+											"font": "Arial;12;0",
+											"head": {
+												"$ref": "R303-LPV-0078-4df400c8"
+											},
+											"tail": {
+												"$ref": "R303-LPV-0088-d5babba6"
+											},
+											"points": "495:205;299:205",
+											"nameLabel": {
+												"$ref": "R303-ELV-0147-e10d0ddd"
+											},
+											"stereotypeLabel": {
+												"$ref": "R303-ELV-0148-6b6c4c93"
+											},
+											"propertyLabel": {
+												"$ref": "R303-ELV-0149-38014fec"
+											},
+											"activation": {
+												"$ref": "R303-ACT-0150-b456f52a"
+											}
+										},
+										{
+											"_type": "UMLSeqMessageView",
+											"_id": "R303-SMV-0152-f228c109",
+											"_parent": {
+												"$ref": "R303-SQD-0063-4d0fa5a5"
+											},
+											"model": {
+												"$ref": "R303-MSG-0151-9c4b3347"
+											},
+											"subViews": [
+												{
+													"_type": "EdgeLabelView",
+													"_id": "R303-ELV-0153-8f594678",
+													"_parent": {
+														"$ref": "R303-SMV-0152-f228c109"
+													},
+													"model": {
+														"$ref": "R303-MSG-0151-9c4b3347"
+													},
+													"font": "Arial;12;0",
+													"left": 292,
+													"top": 244,
+													"width": 304,
+													"height": 13,
+													"alpha": 1.5707963267948966,
+													"distance": 10,
+													"hostEdge": {
+														"$ref": "R303-SMV-0152-f228c109"
+													},
+													"edgePosition": 1,
+													"visible": null,
+													"text": "4 : Commande à traiter (liste CIP, quantités)"
+												},
+												{
+													"_type": "EdgeLabelView",
+													"_id": "R303-ELV-0154-5f8d6bab",
+													"_parent": {
+														"$ref": "R303-SMV-0152-f228c109"
+													},
+													"model": {
+														"$ref": "R303-MSG-0151-9c4b3347"
+													},
+													"font": "Arial;12;0",
+													"left": 292,
+													"top": 230,
+													"width": 10,
+													"height": 13,
+													"alpha": 1.5707963267948966,
+													"distance": 25,
+													"hostEdge": {
+														"$ref": "R303-SMV-0152-f228c109"
+													},
+													"edgePosition": 1,
+													"visible": false
+												},
+												{
+													"_type": "EdgeLabelView",
+													"_id": "R303-ELV-0155-a3e9d398",
+													"_parent": {
+														"$ref": "R303-SMV-0152-f228c109"
+													},
+													"model": {
+														"$ref": "R303-MSG-0151-9c4b3347"
+													},
+													"font": "Arial;12;0",
+													"left": 292,
+													"top": 258,
+													"width": 10,
+													"height": 13,
+													"alpha": -1.5707963267948966,
+													"distance": 10,
+													"hostEdge": {
+														"$ref": "R303-SMV-0152-f228c109"
+													},
+													"edgePosition": 1,
+													"visible": false
+												}
+											],
+											"font": "Arial;12;0",
+											"head": {
+												"$ref": "R303-LPV-0088-d5babba6"
+											},
+											"tail": {
+												"$ref": "R303-LPV-0078-4df400c8"
+											},
+											"points": "299:240;495:240",
+											"nameLabel": {
+												"$ref": "R303-ELV-0153-8f594678"
+											},
+											"stereotypeLabel": {
+												"$ref": "R303-ELV-0154-5f8d6bab"
+											},
+											"propertyLabel": {
+												"$ref": "R303-ELV-0155-a3e9d398"
+											}
+										},
+										{
+											"_type": "UMLSeqMessageView",
+											"_id": "R303-SMV-0157-c9663c25",
+											"_parent": {
+												"$ref": "R303-SQD-0063-4d0fa5a5"
+											},
+											"model": {
+												"$ref": "R303-MSG-0156-1aced8a9"
+											},
+											"subViews": [
+												{
+													"_type": "EdgeLabelView",
+													"_id": "R303-ELV-0158-afc12849",
+													"_parent": {
+														"$ref": "R303-SMV-0157-c9663c25"
+													},
+													"model": {
+														"$ref": "R303-MSG-0156-1aced8a9"
+													},
+													"font": "Arial;12;0",
+													"left": 292,
+													"top": 259,
+													"width": 343,
+													"height": 13,
+													"alpha": 1.5707963267948966,
+													"distance": 10,
+													"hostEdge": {
+														"$ref": "R303-SMV-0157-c9663c25"
+													},
+													"edgePosition": 1,
+													"visible": null,
+													"text": "5 : Lire fiches médicaments (ACM_MedicamentAtelier)"
+												},
+												{
+													"_type": "EdgeLabelView",
+													"_id": "R303-ELV-0159-152a7496",
+													"_parent": {
+														"$ref": "R303-SMV-0157-c9663c25"
+													},
+													"model": {
+														"$ref": "R303-MSG-0156-1aced8a9"
+													},
+													"font": "Arial;12;0",
+													"left": 292,
+													"top": 245,
+													"width": 10,
+													"height": 13,
+													"alpha": 1.5707963267948966,
+													"distance": 25,
+													"hostEdge": {
+														"$ref": "R303-SMV-0157-c9663c25"
+													},
+													"edgePosition": 1,
+													"visible": false
+												},
+												{
+													"_type": "EdgeLabelView",
+													"_id": "R303-ELV-0160-b983f717",
+													"_parent": {
+														"$ref": "R303-SMV-0157-c9663c25"
+													},
+													"model": {
+														"$ref": "R303-MSG-0156-1aced8a9"
+													},
+													"font": "Arial;12;0",
+													"left": 292,
+													"top": 273,
+													"width": 10,
+													"height": 13,
+													"alpha": -1.5707963267948966,
+													"distance": 10,
+													"hostEdge": {
+														"$ref": "R303-SMV-0157-c9663c25"
+													},
+													"edgePosition": 1,
+													"visible": false
+												},
+												{
+													"_type": "UMLActivationView",
+													"_id": "R303-ACT-0161-2761ec26",
+													"_parent": {
+														"$ref": "R303-SMV-0157-c9663c25"
+													},
+													"model": {
+														"$ref": "R303-MSG-0156-1aced8a9"
+													},
+													"font": "Arial;12;0",
+													"left": 285,
+													"top": 275,
+													"width": 14,
+													"height": 35
+												}
+											],
+											"font": "Arial;12;0",
+											"head": {
+												"$ref": "R303-LPV-0078-4df400c8"
+											},
+											"tail": {
+												"$ref": "R303-LPV-0088-d5babba6"
+											},
+											"points": "495:275;299:275",
+											"nameLabel": {
+												"$ref": "R303-ELV-0158-afc12849"
+											},
+											"stereotypeLabel": {
+												"$ref": "R303-ELV-0159-152a7496"
+											},
+											"propertyLabel": {
+												"$ref": "R303-ELV-0160-b983f717"
+											},
+											"activation": {
+												"$ref": "R303-ACT-0161-2761ec26"
+											}
+										},
+										{
+											"_type": "UMLSeqMessageView",
+											"_id": "R303-SMV-0163-85c59dde",
+											"_parent": {
+												"$ref": "R303-SQD-0063-4d0fa5a5"
+											},
+											"model": {
+												"$ref": "R303-MSG-0162-8b3f254a"
+											},
+											"subViews": [
+												{
+													"_type": "EdgeLabelView",
+													"_id": "R303-ELV-0164-b351c6f7",
+													"_parent": {
+														"$ref": "R303-SMV-0163-85c59dde"
+													},
+													"model": {
+														"$ref": "R303-MSG-0162-8b3f254a"
+													},
+													"font": "Arial;12;0",
+													"left": 292,
+													"top": 314,
+													"width": 304,
+													"height": 13,
+													"alpha": 1.5707963267948966,
+													"distance": 10,
+													"hostEdge": {
+														"$ref": "R303-SMV-0163-85c59dde"
+													},
+													"edgePosition": 1,
+													"visible": null,
+													"text": "6 : Infos produits (codes géo., masses, prix)"
+												},
+												{
+													"_type": "EdgeLabelView",
+													"_id": "R303-ELV-0165-325dde15",
+													"_parent": {
+														"$ref": "R303-SMV-0163-85c59dde"
+													},
+													"model": {
+														"$ref": "R303-MSG-0162-8b3f254a"
+													},
+													"font": "Arial;12;0",
+													"left": 292,
+													"top": 300,
+													"width": 10,
+													"height": 13,
+													"alpha": 1.5707963267948966,
+													"distance": 25,
+													"hostEdge": {
+														"$ref": "R303-SMV-0163-85c59dde"
+													},
+													"edgePosition": 1,
+													"visible": false
+												},
+												{
+													"_type": "EdgeLabelView",
+													"_id": "R303-ELV-0166-1a97e754",
+													"_parent": {
+														"$ref": "R303-SMV-0163-85c59dde"
+													},
+													"model": {
+														"$ref": "R303-MSG-0162-8b3f254a"
+													},
+													"font": "Arial;12;0",
+													"left": 292,
+													"top": 328,
+													"width": 10,
+													"height": 13,
+													"alpha": -1.5707963267948966,
+													"distance": 10,
+													"hostEdge": {
+														"$ref": "R303-SMV-0163-85c59dde"
+													},
+													"edgePosition": 1,
+													"visible": false
+												}
+											],
+											"font": "Arial;12;0",
+											"head": {
+												"$ref": "R303-LPV-0088-d5babba6"
+											},
+											"tail": {
+												"$ref": "R303-LPV-0078-4df400c8"
+											},
+											"points": "299:310;495:310",
+											"nameLabel": {
+												"$ref": "R303-ELV-0164-b351c6f7"
+											},
+											"stereotypeLabel": {
+												"$ref": "R303-ELV-0165-325dde15"
+											},
+											"propertyLabel": {
+												"$ref": "R303-ELV-0166-1a97e754"
+											}
+										},
+										{
+											"_type": "UMLSeqMessageView",
+											"_id": "R303-SMV-0168-c4774b0c",
+											"_parent": {
+												"$ref": "R303-SQD-0063-4d0fa5a5"
+											},
+											"model": {
+												"$ref": "R303-MSG-0167-2ce00d71"
+											},
+											"subViews": [
+												{
+													"_type": "EdgeLabelView",
+													"_id": "R303-ELV-0169-758be06e",
+													"_parent": {
+														"$ref": "R303-SMV-0168-c4774b0c"
+													},
+													"model": {
+														"$ref": "R303-MSG-0167-2ce00d71"
+													},
+													"font": "Arial;12;0",
+													"left": 544,
+													"top": 347,
+													"width": 298,
+													"height": 13,
+													"alpha": 1.5707963267948966,
+													"distance": 10,
+													"hostEdge": {
+														"$ref": "R303-SMV-0168-c4774b0c"
+													},
+													"edgePosition": 1,
+													"visible": null,
+													"text": "7 : Créer BL et calculer itinéraire vers MA2"
+												},
+												{
+													"_type": "EdgeLabelView",
+													"_id": "R303-ELV-0170-1dcd2161",
+													"_parent": {
+														"$ref": "R303-SMV-0168-c4774b0c"
+													},
+													"model": {
+														"$ref": "R303-MSG-0167-2ce00d71"
+													},
+													"font": "Arial;12;0",
+													"left": 544,
+													"top": 333,
+													"width": 10,
+													"height": 13,
+													"alpha": 1.5707963267948966,
+													"distance": 25,
+													"hostEdge": {
+														"$ref": "R303-SMV-0168-c4774b0c"
+													},
+													"edgePosition": 1,
+													"visible": false
+												},
+												{
+													"_type": "EdgeLabelView",
+													"_id": "R303-ELV-0171-c57b4d20",
+													"_parent": {
+														"$ref": "R303-SMV-0168-c4774b0c"
+													},
+													"model": {
+														"$ref": "R303-MSG-0167-2ce00d71"
+													},
+													"font": "Arial;12;0",
+													"left": 544,
+													"top": 361,
+													"width": 10,
+													"height": 13,
+													"alpha": -1.5707963267948966,
+													"distance": 10,
+													"hostEdge": {
+														"$ref": "R303-SMV-0168-c4774b0c"
+													},
+													"edgePosition": 1,
+													"visible": false
+												},
+												{
+													"_type": "UMLActivationView",
+													"_id": "R303-ACT-0172-d2c86107",
+													"_parent": {
+														"$ref": "R303-SMV-0168-c4774b0c"
+													},
+													"model": {
+														"$ref": "R303-MSG-0167-2ce00d71"
+													},
+													"font": "Arial;12;0",
+													"left": 502,
+													"top": 365,
+													"width": 14,
+													"height": 20
+												}
+											],
+											"font": "Arial;12;0",
+											"head": {
+												"$ref": "R303-LPV-0088-d5babba6"
+											},
+											"tail": {
+												"$ref": "R303-LPV-0088-d5babba6"
+											},
+											"points": "509:345;539:345;539:365;509:365",
+											"nameLabel": {
+												"$ref": "R303-ELV-0169-758be06e"
+											},
+											"stereotypeLabel": {
+												"$ref": "R303-ELV-0170-1dcd2161"
+											},
+											"propertyLabel": {
+												"$ref": "R303-ELV-0171-c57b4d20"
+											},
+											"activation": {
+												"$ref": "R303-ACT-0172-d2c86107"
+											}
+										},
+										{
+											"_type": "UMLSeqMessageView",
+											"_id": "R303-SMV-0174-0b4a6993",
+											"_parent": {
+												"$ref": "R303-SQD-0063-4d0fa5a5"
+											},
+											"model": {
+												"$ref": "R303-MSG-0173-37f4be26"
+											},
+											"subViews": [
+												{
+													"_type": "EdgeLabelView",
+													"_id": "R303-ELV-0175-58e5d448",
+													"_parent": {
+														"$ref": "R303-SMV-0174-0b4a6993"
+													},
+													"model": {
+														"$ref": "R303-MSG-0173-37f4be26"
+													},
+													"font": "Arial;12;0",
+													"left": 292,
+													"top": 399,
+													"width": 239,
+													"height": 13,
+													"alpha": 1.5707963267948966,
+													"distance": 10,
+													"hostEdge": {
+														"$ref": "R303-SMV-0174-0b4a6993"
+													},
+													"edgePosition": 1,
+													"visible": null,
+													"text": "8 : Stocker itinéraire (volume NFS)"
+												},
+												{
+													"_type": "EdgeLabelView",
+													"_id": "R303-ELV-0176-8286a157",
+													"_parent": {
+														"$ref": "R303-SMV-0174-0b4a6993"
+													},
+													"model": {
+														"$ref": "R303-MSG-0173-37f4be26"
+													},
+													"font": "Arial;12;0",
+													"left": 292,
+													"top": 385,
+													"width": 10,
+													"height": 13,
+													"alpha": 1.5707963267948966,
+													"distance": 25,
+													"hostEdge": {
+														"$ref": "R303-SMV-0174-0b4a6993"
+													},
+													"edgePosition": 1,
+													"visible": false
+												},
+												{
+													"_type": "EdgeLabelView",
+													"_id": "R303-ELV-0177-73d6dfcc",
+													"_parent": {
+														"$ref": "R303-SMV-0174-0b4a6993"
+													},
+													"model": {
+														"$ref": "R303-MSG-0173-37f4be26"
+													},
+													"font": "Arial;12;0",
+													"left": 292,
+													"top": 413,
+													"width": 10,
+													"height": 13,
+													"alpha": -1.5707963267948966,
+													"distance": 10,
+													"hostEdge": {
+														"$ref": "R303-SMV-0174-0b4a6993"
+													},
+													"edgePosition": 1,
+													"visible": false
+												},
+												{
+													"_type": "UMLActivationView",
+													"_id": "R303-ACT-0178-48accdb6",
+													"_parent": {
+														"$ref": "R303-SMV-0174-0b4a6993"
+													},
+													"model": {
+														"$ref": "R303-MSG-0173-37f4be26"
+													},
+													"font": "Arial;12;0",
+													"left": 285,
+													"top": 415,
+													"width": 14,
+													"height": 25
+												}
+											],
+											"font": "Arial;12;0",
+											"head": {
+												"$ref": "R303-LPV-0078-4df400c8"
+											},
+											"tail": {
+												"$ref": "R303-LPV-0088-d5babba6"
+											},
+											"points": "495:415;299:415",
+											"nameLabel": {
+												"$ref": "R303-ELV-0175-58e5d448"
+											},
+											"stereotypeLabel": {
+												"$ref": "R303-ELV-0176-8286a157"
+											},
+											"propertyLabel": {
+												"$ref": "R303-ELV-0177-73d6dfcc"
+											},
+											"activation": {
+												"$ref": "R303-ACT-0178-48accdb6"
+											}
+										},
+										{
+											"_type": "UMLSeqMessageView",
+											"_id": "R303-SMV-0180-ab479eea",
+											"_parent": {
+												"$ref": "R303-SQD-0063-4d0fa5a5"
+											},
+											"model": {
+												"$ref": "R303-MSG-0179-17c6d7fb"
+											},
+											"subViews": [
+												{
+													"_type": "EdgeLabelView",
+													"_id": "R303-ELV-0181-a1e2795b",
+													"_parent": {
+														"$ref": "R303-SMV-0180-ab479eea"
+													},
+													"model": {
+														"$ref": "R303-MSG-0179-17c6d7fb"
+													},
+													"font": "Arial;12;0",
+													"left": 502,
+													"top": 444,
+													"width": 317,
+													"height": 13,
+													"alpha": 1.5707963267948966,
+													"distance": 10,
+													"hostEdge": {
+														"$ref": "R303-SMV-0180-ab479eea"
+													},
+													"edgePosition": 1,
+													"visible": null,
+													"text": "9 : Préparer nouvelle commande + transmettre BL"
+												},
+												{
+													"_type": "EdgeLabelView",
+													"_id": "R303-ELV-0182-2d47936a",
+													"_parent": {
+														"$ref": "R303-SMV-0180-ab479eea"
+													},
+													"model": {
+														"$ref": "R303-MSG-0179-17c6d7fb"
+													},
+													"font": "Arial;12;0",
+													"left": 502,
+													"top": 430,
+													"width": 10,
+													"height": 13,
+													"alpha": 1.5707963267948966,
+													"distance": 25,
+													"hostEdge": {
+														"$ref": "R303-SMV-0180-ab479eea"
+													},
+													"edgePosition": 1,
+													"visible": false
+												},
+												{
+													"_type": "EdgeLabelView",
+													"_id": "R303-ELV-0183-5179dc37",
+													"_parent": {
+														"$ref": "R303-SMV-0180-ab479eea"
+													},
+													"model": {
+														"$ref": "R303-MSG-0179-17c6d7fb"
+													},
+													"font": "Arial;12;0",
+													"left": 502,
+													"top": 458,
+													"width": 10,
+													"height": 13,
+													"alpha": -1.5707963267948966,
+													"distance": 10,
+													"hostEdge": {
+														"$ref": "R303-SMV-0180-ab479eea"
+													},
+													"edgePosition": 1,
+													"visible": false
+												},
+												{
+													"_type": "UMLActivationView",
+													"_id": "R303-ACT-0184-f7b4621c",
+													"_parent": {
+														"$ref": "R303-SMV-0180-ab479eea"
+													},
+													"model": {
+														"$ref": "R303-MSG-0179-17c6d7fb"
+													},
+													"font": "Arial;12;0",
+													"left": 705,
+													"top": 460,
+													"width": 14,
+													"height": 80
+												}
+											],
+											"font": "Arial;12;0",
+											"head": {
+												"$ref": "R303-LPV-0098-5d95ba66"
+											},
+											"tail": {
+												"$ref": "R303-LPV-0088-d5babba6"
+											},
+											"points": "509:460;705:460",
+											"nameLabel": {
+												"$ref": "R303-ELV-0181-a1e2795b"
+											},
+											"stereotypeLabel": {
+												"$ref": "R303-ELV-0182-2d47936a"
+											},
+											"propertyLabel": {
+												"$ref": "R303-ELV-0183-5179dc37"
+											},
+											"activation": {
+												"$ref": "R303-ACT-0184-f7b4621c"
+											}
+										},
+										{
+											"_type": "UMLSeqMessageView",
+											"_id": "R303-SMV-0186-27c2f9e2",
+											"_parent": {
+												"$ref": "R303-SQD-0063-4d0fa5a5"
+											},
+											"model": {
+												"$ref": "R303-MSG-0185-b02bdd6f"
+											},
+											"subViews": [
+												{
+													"_type": "EdgeLabelView",
+													"_id": "R303-ELV-0187-cbb16133",
+													"_parent": {
+														"$ref": "R303-SMV-0186-27c2f9e2"
+													},
+													"model": {
+														"$ref": "R303-MSG-0185-b02bdd6f"
+													},
+													"font": "Arial;12;0",
+													"left": 754,
+													"top": 487,
+													"width": 408,
+													"height": 13,
+													"alpha": 1.5707963267948966,
+													"distance": 10,
+													"hostEdge": {
+														"$ref": "R303-SMV-0186-27c2f9e2"
+													},
+													"edgePosition": 1,
+													"visible": null,
+													"text": "10 : Acheminer caisse vide, lire LCB1, imprimer et déposer BL"
+												},
+												{
+													"_type": "EdgeLabelView",
+													"_id": "R303-ELV-0188-74e2f06d",
+													"_parent": {
+														"$ref": "R303-SMV-0186-27c2f9e2"
+													},
+													"model": {
+														"$ref": "R303-MSG-0185-b02bdd6f"
+													},
+													"font": "Arial;12;0",
+													"left": 754,
+													"top": 473,
+													"width": 10,
+													"height": 13,
+													"alpha": 1.5707963267948966,
+													"distance": 25,
+													"hostEdge": {
+														"$ref": "R303-SMV-0186-27c2f9e2"
+													},
+													"edgePosition": 1,
+													"visible": false
+												},
+												{
+													"_type": "EdgeLabelView",
+													"_id": "R303-ELV-0189-f2588ce4",
+													"_parent": {
+														"$ref": "R303-SMV-0186-27c2f9e2"
+													},
+													"model": {
+														"$ref": "R303-MSG-0185-b02bdd6f"
+													},
+													"font": "Arial;12;0",
+													"left": 754,
+													"top": 501,
+													"width": 10,
+													"height": 13,
+													"alpha": -1.5707963267948966,
+													"distance": 10,
+													"hostEdge": {
+														"$ref": "R303-SMV-0186-27c2f9e2"
+													},
+													"edgePosition": 1,
+													"visible": false
+												},
+												{
+													"_type": "UMLActivationView",
+													"_id": "R303-ACT-0190-b996a83e",
+													"_parent": {
+														"$ref": "R303-SMV-0186-27c2f9e2"
+													},
+													"model": {
+														"$ref": "R303-MSG-0185-b02bdd6f"
+													},
+													"font": "Arial;12;0",
+													"left": 712,
+													"top": 505,
+													"width": 14,
+													"height": 20
+												}
+											],
+											"font": "Arial;12;0",
+											"head": {
+												"$ref": "R303-LPV-0098-5d95ba66"
+											},
+											"tail": {
+												"$ref": "R303-LPV-0098-5d95ba66"
+											},
+											"points": "719:485;749:485;749:505;719:505",
+											"nameLabel": {
+												"$ref": "R303-ELV-0187-cbb16133"
+											},
+											"stereotypeLabel": {
+												"$ref": "R303-ELV-0188-74e2f06d"
+											},
+											"propertyLabel": {
+												"$ref": "R303-ELV-0189-f2588ce4"
+											},
+											"activation": {
+												"$ref": "R303-ACT-0190-b996a83e"
+											}
+										},
+										{
+											"_type": "UMLSeqMessageView",
+											"_id": "R303-SMV-0192-f307b3d9",
+											"_parent": {
+												"$ref": "R303-SQD-0063-4d0fa5a5"
+											},
+											"model": {
+												"$ref": "R303-MSG-0191-0a2395ca"
+											},
+											"subViews": [
+												{
+													"_type": "EdgeLabelView",
+													"_id": "R303-ELV-0193-76c772cd",
+													"_parent": {
+														"$ref": "R303-SMV-0192-f307b3d9"
+													},
+													"model": {
+														"$ref": "R303-MSG-0191-0a2395ca"
+													},
+													"font": "Arial;12;0",
+													"left": 502,
+													"top": 534,
+													"width": 350,
+													"height": 13,
+													"alpha": 1.5707963267948966,
+													"distance": 10,
+													"hostEdge": {
+														"$ref": "R303-SMV-0192-f307b3d9"
+													},
+													"edgePosition": 1,
+													"visible": null,
+													"text": "11 : Associer code-barre caisse (LCB1) à la commande"
+												},
+												{
+													"_type": "EdgeLabelView",
+													"_id": "R303-ELV-0194-82c65449",
+													"_parent": {
+														"$ref": "R303-SMV-0192-f307b3d9"
+													},
+													"model": {
+														"$ref": "R303-MSG-0191-0a2395ca"
+													},
+													"font": "Arial;12;0",
+													"left": 502,
+													"top": 520,
+													"width": 10,
+													"height": 13,
+													"alpha": 1.5707963267948966,
+													"distance": 25,
+													"hostEdge": {
+														"$ref": "R303-SMV-0192-f307b3d9"
+													},
+													"edgePosition": 1,
+													"visible": false
+												},
+												{
+													"_type": "EdgeLabelView",
+													"_id": "R303-ELV-0195-94e31dea",
+													"_parent": {
+														"$ref": "R303-SMV-0192-f307b3d9"
+													},
+													"model": {
+														"$ref": "R303-MSG-0191-0a2395ca"
+													},
+													"font": "Arial;12;0",
+													"left": 502,
+													"top": 548,
+													"width": 10,
+													"height": 13,
+													"alpha": -1.5707963267948966,
+													"distance": 10,
+													"hostEdge": {
+														"$ref": "R303-SMV-0192-f307b3d9"
+													},
+													"edgePosition": 1,
+													"visible": false
+												},
+												{
+													"_type": "UMLActivationView",
+													"_id": "R303-ACT-0196-94660ef1",
+													"_parent": {
+														"$ref": "R303-SMV-0192-f307b3d9"
+													},
+													"model": {
+														"$ref": "R303-MSG-0191-0a2395ca"
+													},
+													"font": "Arial;12;0",
+													"left": 495,
+													"top": 550,
+													"width": 14,
+													"height": 25
+												}
+											],
+											"font": "Arial;12;0",
+											"head": {
+												"$ref": "R303-LPV-0088-d5babba6"
+											},
+											"tail": {
+												"$ref": "R303-LPV-0098-5d95ba66"
+											},
+											"points": "705:550;509:550",
+											"nameLabel": {
+												"$ref": "R303-ELV-0193-76c772cd"
+											},
+											"stereotypeLabel": {
+												"$ref": "R303-ELV-0194-82c65449"
+											},
+											"propertyLabel": {
+												"$ref": "R303-ELV-0195-94e31dea"
+											},
+											"activation": {
+												"$ref": "R303-ACT-0196-94660ef1"
+											}
+										},
+										{
+											"_type": "UMLSeqMessageView",
+											"_id": "R303-SMV-0198-a78aad9b",
+											"_parent": {
+												"$ref": "R303-SQD-0063-4d0fa5a5"
+											},
+											"model": {
+												"$ref": "R303-MSG-0197-e93312d7"
+											},
+											"subViews": [
+												{
+													"_type": "EdgeLabelView",
+													"_id": "R303-ELV-0199-5ee261e3",
+													"_parent": {
+														"$ref": "R303-SMV-0198-a78aad9b"
+													},
+													"model": {
+														"$ref": "R303-MSG-0197-e93312d7"
+													},
+													"font": "Arial;12;0",
+													"left": 557,
+													"top": 589,
+													"width": 291,
+													"height": 13,
+													"alpha": 1.5707963267948966,
+													"distance": 10,
+													"hostEdge": {
+														"$ref": "R303-SMV-0198-a78aad9b"
+													},
+													"edgePosition": 1,
+													"visible": null,
+													"text": "12 : Détection caisse sur LCB2 (code-barre)"
+												},
+												{
+													"_type": "EdgeLabelView",
+													"_id": "R303-ELV-0200-aabac7dd",
+													"_parent": {
+														"$ref": "R303-SMV-0198-a78aad9b"
+													},
+													"model": {
+														"$ref": "R303-MSG-0197-e93312d7"
+													},
+													"font": "Arial;12;0",
+													"left": 557,
+													"top": 575,
+													"width": 10,
+													"height": 13,
+													"alpha": 1.5707963267948966,
+													"distance": 25,
+													"hostEdge": {
+														"$ref": "R303-SMV-0198-a78aad9b"
+													},
+													"edgePosition": 1,
+													"visible": false
+												},
+												{
+													"_type": "EdgeLabelView",
+													"_id": "R303-ELV-0201-85c1b755",
+													"_parent": {
+														"$ref": "R303-SMV-0198-a78aad9b"
+													},
+													"model": {
+														"$ref": "R303-MSG-0197-e93312d7"
+													},
+													"font": "Arial;12;0",
+													"left": 557,
+													"top": 603,
+													"width": 10,
+													"height": 13,
+													"alpha": -1.5707963267948966,
+													"distance": 10,
+													"hostEdge": {
+														"$ref": "R303-SMV-0198-a78aad9b"
+													},
+													"edgePosition": 1,
+													"visible": false
+												},
+												{
+													"_type": "UMLActivationView",
+													"_id": "R303-ACT-0202-4bfb8799",
+													"_parent": {
+														"$ref": "R303-SMV-0198-a78aad9b"
+													},
+													"model": {
+														"$ref": "R303-MSG-0197-e93312d7"
+													},
+													"font": "Arial;12;0",
+													"left": 495,
+													"top": 605,
+													"width": 14,
+													"height": 30
+												}
+											],
+											"font": "Arial;12;0",
+											"head": {
+												"$ref": "R303-LPV-0088-d5babba6"
+											},
+											"tail": {
+												"$ref": "R303-LPV-0108-7f99413a"
+											},
+											"points": "895:605;509:605",
+											"nameLabel": {
+												"$ref": "R303-ELV-0199-5ee261e3"
+											},
+											"stereotypeLabel": {
+												"$ref": "R303-ELV-0200-aabac7dd"
+											},
+											"propertyLabel": {
+												"$ref": "R303-ELV-0201-85c1b755"
+											},
+											"activation": {
+												"$ref": "R303-ACT-0202-4bfb8799"
+											}
+										},
+										{
+											"_type": "UMLSeqMessageView",
+											"_id": "R303-SMV-0204-201f8519",
+											"_parent": {
+												"$ref": "R303-SQD-0063-4d0fa5a5"
+											},
+											"model": {
+												"$ref": "R303-MSG-0203-c4dfc087"
+											},
+											"subViews": [
+												{
+													"_type": "EdgeLabelView",
+													"_id": "R303-ELV-0205-7a898dfe",
+													"_parent": {
+														"$ref": "R303-SMV-0204-201f8519"
+													},
+													"model": {
+														"$ref": "R303-MSG-0203-c4dfc087"
+													},
+													"font": "Arial;12;0",
+													"left": 563,
+													"top": 629,
+													"width": 278,
+													"height": 13,
+													"alpha": 1.5707963267948966,
+													"distance": 10,
+													"hostEdge": {
+														"$ref": "R303-SMV-0204-201f8519"
+													},
+													"edgePosition": 1,
+													"visible": null,
+													"text": "13 : Orienter A1 vers branche MA (pos. 1)"
+												},
+												{
+													"_type": "EdgeLabelView",
+													"_id": "R303-ELV-0206-3dc2fb4e",
+													"_parent": {
+														"$ref": "R303-SMV-0204-201f8519"
+													},
+													"model": {
+														"$ref": "R303-MSG-0203-c4dfc087"
+													},
+													"font": "Arial;12;0",
+													"left": 563,
+													"top": 615,
+													"width": 10,
+													"height": 13,
+													"alpha": 1.5707963267948966,
+													"distance": 25,
+													"hostEdge": {
+														"$ref": "R303-SMV-0204-201f8519"
+													},
+													"edgePosition": 1,
+													"visible": false
+												},
+												{
+													"_type": "EdgeLabelView",
+													"_id": "R303-ELV-0207-fd1fc148",
+													"_parent": {
+														"$ref": "R303-SMV-0204-201f8519"
+													},
+													"model": {
+														"$ref": "R303-MSG-0203-c4dfc087"
+													},
+													"font": "Arial;12;0",
+													"left": 563,
+													"top": 643,
+													"width": 10,
+													"height": 13,
+													"alpha": -1.5707963267948966,
+													"distance": 10,
+													"hostEdge": {
+														"$ref": "R303-SMV-0204-201f8519"
+													},
+													"edgePosition": 1,
+													"visible": false
+												},
+												{
+													"_type": "UMLActivationView",
+													"_id": "R303-ACT-0208-9cd10c18",
+													"_parent": {
+														"$ref": "R303-SMV-0204-201f8519"
+													},
+													"model": {
+														"$ref": "R303-MSG-0203-c4dfc087"
+													},
+													"font": "Arial;12;0",
+													"left": 895,
+													"top": 645,
+													"width": 14,
+													"height": 25
+												}
+											],
+											"font": "Arial;12;0",
+											"head": {
+												"$ref": "R303-LPV-0108-7f99413a"
+											},
+											"tail": {
+												"$ref": "R303-LPV-0088-d5babba6"
+											},
+											"points": "509:645;895:645",
+											"nameLabel": {
+												"$ref": "R303-ELV-0205-7a898dfe"
+											},
+											"stereotypeLabel": {
+												"$ref": "R303-ELV-0206-3dc2fb4e"
+											},
+											"propertyLabel": {
+												"$ref": "R303-ELV-0207-fd1fc148"
+											},
+											"activation": {
+												"$ref": "R303-ACT-0208-9cd10c18"
+											}
+										},
+										{
+											"_type": "UMLSeqMessageView",
+											"_id": "R303-SMV-0210-fa870fb3",
+											"_parent": {
+												"$ref": "R303-SQD-0063-4d0fa5a5"
+											},
+											"model": {
+												"$ref": "R303-MSG-0209-beea5c31"
+											},
+											"subViews": [
+												{
+													"_type": "EdgeLabelView",
+													"_id": "R303-ELV-0211-70c51dd4",
+													"_parent": {
+														"$ref": "R303-SMV-0210-fa870fb3"
+													},
+													"model": {
+														"$ref": "R303-MSG-0209-beea5c31"
+													},
+													"font": "Arial;12;0",
+													"left": 652,
+													"top": 679,
+													"width": 285,
+													"height": 13,
+													"alpha": 1.5707963267948966,
+													"distance": 10,
+													"hostEdge": {
+														"$ref": "R303-SMV-0210-fa870fb3"
+													},
+													"edgePosition": 1,
+													"visible": null,
+													"text": "14 : Demander tarage caisse sur balance B1"
+												},
+												{
+													"_type": "EdgeLabelView",
+													"_id": "R303-ELV-0212-9e764fc2",
+													"_parent": {
+														"$ref": "R303-SMV-0210-fa870fb3"
+													},
+													"model": {
+														"$ref": "R303-MSG-0209-beea5c31"
+													},
+													"font": "Arial;12;0",
+													"left": 652,
+													"top": 665,
+													"width": 10,
+													"height": 13,
+													"alpha": 1.5707963267948966,
+													"distance": 25,
+													"hostEdge": {
+														"$ref": "R303-SMV-0210-fa870fb3"
+													},
+													"edgePosition": 1,
+													"visible": false
+												},
+												{
+													"_type": "EdgeLabelView",
+													"_id": "R303-ELV-0213-88dac12e",
+													"_parent": {
+														"$ref": "R303-SMV-0210-fa870fb3"
+													},
+													"model": {
+														"$ref": "R303-MSG-0209-beea5c31"
+													},
+													"font": "Arial;12;0",
+													"left": 652,
+													"top": 693,
+													"width": 10,
+													"height": 13,
+													"alpha": -1.5707963267948966,
+													"distance": 10,
+													"hostEdge": {
+														"$ref": "R303-SMV-0210-fa870fb3"
+													},
+													"edgePosition": 1,
+													"visible": false
+												},
+												{
+													"_type": "UMLActivationView",
+													"_id": "R303-ACT-0214-5254f892",
+													"_parent": {
+														"$ref": "R303-SMV-0210-fa870fb3"
+													},
+													"model": {
+														"$ref": "R303-MSG-0209-beea5c31"
+													},
+													"font": "Arial;12;0",
+													"left": 1080,
+													"top": 695,
+													"width": 14,
+													"height": 40
+												}
+											],
+											"font": "Arial;12;0",
+											"head": {
+												"$ref": "R303-LPV-0118-a6f37047"
+											},
+											"tail": {
+												"$ref": "R303-LPV-0088-d5babba6"
+											},
+											"points": "509:695;1080:695",
+											"nameLabel": {
+												"$ref": "R303-ELV-0211-70c51dd4"
+											},
+											"stereotypeLabel": {
+												"$ref": "R303-ELV-0212-9e764fc2"
+											},
+											"propertyLabel": {
+												"$ref": "R303-ELV-0213-88dac12e"
+											},
+											"activation": {
+												"$ref": "R303-ACT-0214-5254f892"
+											}
+										},
+										{
+											"_type": "UMLSeqMessageView",
+											"_id": "R303-SMV-0216-ebe97f41",
+											"_parent": {
+												"$ref": "R303-SQD-0063-4d0fa5a5"
+											},
+											"model": {
+												"$ref": "R303-MSG-0215-35d3a5a8"
+											},
+											"subViews": [
+												{
+													"_type": "EdgeLabelView",
+													"_id": "R303-ELV-0217-38a45b5e",
+													"_parent": {
+														"$ref": "R303-SMV-0216-ebe97f41"
+													},
+													"model": {
+														"$ref": "R303-MSG-0215-35d3a5a8"
+													},
+													"font": "Arial;12;0",
+													"left": 613,
+													"top": 739,
+													"width": 363,
+													"height": 13,
+													"alpha": 1.5707963267948966,
+													"distance": 10,
+													"hostEdge": {
+														"$ref": "R303-SMV-0216-ebe97f41"
+													},
+													"edgePosition": 1,
+													"visible": null,
+													"text": "15 : Tare mesurée (caisse vide + BL, via RS485/Modbus)"
+												},
+												{
+													"_type": "EdgeLabelView",
+													"_id": "R303-ELV-0218-d4414e54",
+													"_parent": {
+														"$ref": "R303-SMV-0216-ebe97f41"
+													},
+													"model": {
+														"$ref": "R303-MSG-0215-35d3a5a8"
+													},
+													"font": "Arial;12;0",
+													"left": 613,
+													"top": 725,
+													"width": 10,
+													"height": 13,
+													"alpha": 1.5707963267948966,
+													"distance": 25,
+													"hostEdge": {
+														"$ref": "R303-SMV-0216-ebe97f41"
+													},
+													"edgePosition": 1,
+													"visible": false
+												},
+												{
+													"_type": "EdgeLabelView",
+													"_id": "R303-ELV-0219-06ede3bc",
+													"_parent": {
+														"$ref": "R303-SMV-0216-ebe97f41"
+													},
+													"model": {
+														"$ref": "R303-MSG-0215-35d3a5a8"
+													},
+													"font": "Arial;12;0",
+													"left": 613,
+													"top": 753,
+													"width": 10,
+													"height": 13,
+													"alpha": -1.5707963267948966,
+													"distance": 10,
+													"hostEdge": {
+														"$ref": "R303-SMV-0216-ebe97f41"
+													},
+													"edgePosition": 1,
+													"visible": false
+												}
+											],
+											"font": "Arial;12;0",
+											"head": {
+												"$ref": "R303-LPV-0088-d5babba6"
+											},
+											"tail": {
+												"$ref": "R303-LPV-0118-a6f37047"
+											},
+											"points": "1080:735;509:735",
+											"nameLabel": {
+												"$ref": "R303-ELV-0217-38a45b5e"
+											},
+											"stereotypeLabel": {
+												"$ref": "R303-ELV-0218-d4414e54"
+											},
+											"propertyLabel": {
+												"$ref": "R303-ELV-0219-06ede3bc"
+											}
+										},
+										{
+											"_type": "UMLSeqMessageView",
+											"_id": "R303-SMV-0221-51123c51",
+											"_parent": {
+												"$ref": "R303-SQD-0063-4d0fa5a5"
+											},
+											"model": {
+												"$ref": "R303-MSG-0220-7e628262"
+											},
+											"subViews": [
+												{
+													"_type": "EdgeLabelView",
+													"_id": "R303-ELV-0222-d552b01b",
+													"_parent": {
+														"$ref": "R303-SMV-0221-51123c51"
+													},
+													"model": {
+														"$ref": "R303-MSG-0220-7e628262"
+													},
+													"font": "Arial;12;0",
+													"left": 544,
+													"top": 767,
+													"width": 324,
+													"height": 13,
+													"alpha": 1.5707963267948966,
+													"distance": 10,
+													"hostEdge": {
+														"$ref": "R303-SMV-0221-51123c51"
+													},
+													"edgePosition": 1,
+													"visible": null,
+													"text": "16 : Enregistrer tare et calculer masse attendue"
+												},
+												{
+													"_type": "EdgeLabelView",
+													"_id": "R303-ELV-0223-7f2bfe55",
+													"_parent": {
+														"$ref": "R303-SMV-0221-51123c51"
+													},
+													"model": {
+														"$ref": "R303-MSG-0220-7e628262"
+													},
+													"font": "Arial;12;0",
+													"left": 544,
+													"top": 753,
+													"width": 10,
+													"height": 13,
+													"alpha": 1.5707963267948966,
+													"distance": 25,
+													"hostEdge": {
+														"$ref": "R303-SMV-0221-51123c51"
+													},
+													"edgePosition": 1,
+													"visible": false
+												},
+												{
+													"_type": "EdgeLabelView",
+													"_id": "R303-ELV-0224-22c96804",
+													"_parent": {
+														"$ref": "R303-SMV-0221-51123c51"
+													},
+													"model": {
+														"$ref": "R303-MSG-0220-7e628262"
+													},
+													"font": "Arial;12;0",
+													"left": 544,
+													"top": 781,
+													"width": 10,
+													"height": 13,
+													"alpha": -1.5707963267948966,
+													"distance": 10,
+													"hostEdge": {
+														"$ref": "R303-SMV-0221-51123c51"
+													},
+													"edgePosition": 1,
+													"visible": false
+												},
+												{
+													"_type": "UMLActivationView",
+													"_id": "R303-ACT-0225-23f70255",
+													"_parent": {
+														"$ref": "R303-SMV-0221-51123c51"
+													},
+													"model": {
+														"$ref": "R303-MSG-0220-7e628262"
+													},
+													"font": "Arial;12;0",
+													"left": 502,
+													"top": 785,
+													"width": 14,
+													"height": 20
+												}
+											],
+											"font": "Arial;12;0",
+											"head": {
+												"$ref": "R303-LPV-0088-d5babba6"
+											},
+											"tail": {
+												"$ref": "R303-LPV-0088-d5babba6"
+											},
+											"points": "509:765;539:765;539:785;509:785",
+											"nameLabel": {
+												"$ref": "R303-ELV-0222-d552b01b"
+											},
+											"stereotypeLabel": {
+												"$ref": "R303-ELV-0223-7f2bfe55"
+											},
+											"propertyLabel": {
+												"$ref": "R303-ELV-0224-22c96804"
+											},
+											"activation": {
+												"$ref": "R303-ACT-0225-23f70255"
+											}
+										},
+										{
+											"_type": "UMLSeqMessageView",
+											"_id": "R303-SMV-0227-2425e3e6",
+											"_parent": {
+												"$ref": "R303-SQD-0063-4d0fa5a5"
+											},
+											"model": {
+												"$ref": "R303-MSG-0226-d5d94eb1"
+											},
+											"subViews": [
+												{
+													"_type": "EdgeLabelView",
+													"_id": "R303-ELV-0228-46b8cdd8",
+													"_parent": {
+														"$ref": "R303-SMV-0227-2425e3e6"
+													},
+													"model": {
+														"$ref": "R303-MSG-0226-d5d94eb1"
+													},
+													"font": "Arial;12;0",
+													"left": 540,
+													"top": 814,
+													"width": 324,
+													"height": 13,
+													"alpha": 1.5707963267948966,
+													"distance": 10,
+													"hostEdge": {
+														"$ref": "R303-SMV-0227-2425e3e6"
+													},
+													"edgePosition": 1,
+													"visible": null,
+													"text": "17 : Maintenir A2 tout droit (contournement MA1)"
+												},
+												{
+													"_type": "EdgeLabelView",
+													"_id": "R303-ELV-0229-b70b31b3",
+													"_parent": {
+														"$ref": "R303-SMV-0227-2425e3e6"
+													},
+													"model": {
+														"$ref": "R303-MSG-0226-d5d94eb1"
+													},
+													"font": "Arial;12;0",
+													"left": 540,
+													"top": 800,
+													"width": 10,
+													"height": 13,
+													"alpha": 1.5707963267948966,
+													"distance": 25,
+													"hostEdge": {
+														"$ref": "R303-SMV-0227-2425e3e6"
+													},
+													"edgePosition": 1,
+													"visible": false
+												},
+												{
+													"_type": "EdgeLabelView",
+													"_id": "R303-ELV-0230-a1902f06",
+													"_parent": {
+														"$ref": "R303-SMV-0227-2425e3e6"
+													},
+													"model": {
+														"$ref": "R303-MSG-0226-d5d94eb1"
+													},
+													"font": "Arial;12;0",
+													"left": 540,
+													"top": 828,
+													"width": 10,
+													"height": 13,
+													"alpha": -1.5707963267948966,
+													"distance": 10,
+													"hostEdge": {
+														"$ref": "R303-SMV-0227-2425e3e6"
+													},
+													"edgePosition": 1,
+													"visible": false
+												},
+												{
+													"_type": "UMLActivationView",
+													"_id": "R303-ACT-0231-df1c2e1f",
+													"_parent": {
+														"$ref": "R303-SMV-0227-2425e3e6"
+													},
+													"model": {
+														"$ref": "R303-MSG-0226-d5d94eb1"
+													},
+													"font": "Arial;12;0",
+													"left": 895,
+													"top": 830,
+													"width": 14,
+													"height": 25
+												}
+											],
+											"font": "Arial;12;0",
+											"head": {
+												"$ref": "R303-LPV-0108-7f99413a"
+											},
+											"tail": {
+												"$ref": "R303-LPV-0088-d5babba6"
+											},
+											"points": "509:830;895:830",
+											"nameLabel": {
+												"$ref": "R303-ELV-0228-46b8cdd8"
+											},
+											"stereotypeLabel": {
+												"$ref": "R303-ELV-0229-b70b31b3"
+											},
+											"propertyLabel": {
+												"$ref": "R303-ELV-0230-a1902f06"
+											},
+											"activation": {
+												"$ref": "R303-ACT-0231-df1c2e1f"
+											}
+										},
+										{
+											"_type": "UMLSeqMessageView",
+											"_id": "R303-SMV-0233-b02c2584",
+											"_parent": {
+												"$ref": "R303-SQD-0063-4d0fa5a5"
+											},
+											"model": {
+												"$ref": "R303-MSG-0232-5a388024"
+											},
+											"subViews": [
+												{
+													"_type": "EdgeLabelView",
+													"_id": "R303-ELV-0234-d037d3e9",
+													"_parent": {
+														"$ref": "R303-SMV-0233-b02c2584"
+													},
+													"model": {
+														"$ref": "R303-MSG-0232-5a388024"
+													},
+													"font": "Arial;12;0",
+													"left": 557,
+													"top": 869,
+													"width": 291,
+													"height": 13,
+													"alpha": 1.5707963267948966,
+													"distance": 10,
+													"hostEdge": {
+														"$ref": "R303-SMV-0233-b02c2584"
+													},
+													"edgePosition": 1,
+													"visible": null,
+													"text": "18 : Détection caisse sur LCB4 (code-barre)"
+												},
+												{
+													"_type": "EdgeLabelView",
+													"_id": "R303-ELV-0235-4ba2b19f",
+													"_parent": {
+														"$ref": "R303-SMV-0233-b02c2584"
+													},
+													"model": {
+														"$ref": "R303-MSG-0232-5a388024"
+													},
+													"font": "Arial;12;0",
+													"left": 557,
+													"top": 855,
+													"width": 10,
+													"height": 13,
+													"alpha": 1.5707963267948966,
+													"distance": 25,
+													"hostEdge": {
+														"$ref": "R303-SMV-0233-b02c2584"
+													},
+													"edgePosition": 1,
+													"visible": false
+												},
+												{
+													"_type": "EdgeLabelView",
+													"_id": "R303-ELV-0236-348fcbba",
+													"_parent": {
+														"$ref": "R303-SMV-0233-b02c2584"
+													},
+													"model": {
+														"$ref": "R303-MSG-0232-5a388024"
+													},
+													"font": "Arial;12;0",
+													"left": 557,
+													"top": 883,
+													"width": 10,
+													"height": 13,
+													"alpha": -1.5707963267948966,
+													"distance": 10,
+													"hostEdge": {
+														"$ref": "R303-SMV-0233-b02c2584"
+													},
+													"edgePosition": 1,
+													"visible": false
+												},
+												{
+													"_type": "UMLActivationView",
+													"_id": "R303-ACT-0237-b0cb96fd",
+													"_parent": {
+														"$ref": "R303-SMV-0233-b02c2584"
+													},
+													"model": {
+														"$ref": "R303-MSG-0232-5a388024"
+													},
+													"font": "Arial;12;0",
+													"left": 495,
+													"top": 885,
+													"width": 14,
+													"height": 30
+												}
+											],
+											"font": "Arial;12;0",
+											"head": {
+												"$ref": "R303-LPV-0088-d5babba6"
+											},
+											"tail": {
+												"$ref": "R303-LPV-0108-7f99413a"
+											},
+											"points": "895:885;509:885",
+											"nameLabel": {
+												"$ref": "R303-ELV-0234-d037d3e9"
+											},
+											"stereotypeLabel": {
+												"$ref": "R303-ELV-0235-4ba2b19f"
+											},
+											"propertyLabel": {
+												"$ref": "R303-ELV-0236-348fcbba"
+											},
+											"activation": {
+												"$ref": "R303-ACT-0237-b0cb96fd"
+											}
+										},
+										{
+											"_type": "UMLSeqMessageView",
+											"_id": "R303-SMV-0239-b6c94ad5",
+											"_parent": {
+												"$ref": "R303-SQD-0063-4d0fa5a5"
+											},
+											"model": {
+												"$ref": "R303-MSG-0238-f0967e22"
+											},
+											"subViews": [
+												{
+													"_type": "EdgeLabelView",
+													"_id": "R303-ELV-0240-6da208a9",
+													"_parent": {
+														"$ref": "R303-SMV-0239-b6c94ad5"
+													},
+													"model": {
+														"$ref": "R303-MSG-0238-f0967e22"
+													},
+													"font": "Arial;12;0",
+													"left": 527,
+													"top": 909,
+													"width": 350,
+													"height": 13,
+													"alpha": 1.5707963267948966,
+													"distance": 10,
+													"hostEdge": {
+														"$ref": "R303-SMV-0239-b6c94ad5"
+													},
+													"edgePosition": 1,
+													"visible": null,
+													"text": "19 : Maintenir A3 tout droit et orienter A4 vers MA2"
+												},
+												{
+													"_type": "EdgeLabelView",
+													"_id": "R303-ELV-0241-daf6f758",
+													"_parent": {
+														"$ref": "R303-SMV-0239-b6c94ad5"
+													},
+													"model": {
+														"$ref": "R303-MSG-0238-f0967e22"
+													},
+													"font": "Arial;12;0",
+													"left": 527,
+													"top": 895,
+													"width": 10,
+													"height": 13,
+													"alpha": 1.5707963267948966,
+													"distance": 25,
+													"hostEdge": {
+														"$ref": "R303-SMV-0239-b6c94ad5"
+													},
+													"edgePosition": 1,
+													"visible": false
+												},
+												{
+													"_type": "EdgeLabelView",
+													"_id": "R303-ELV-0242-00ea9e5a",
+													"_parent": {
+														"$ref": "R303-SMV-0239-b6c94ad5"
+													},
+													"model": {
+														"$ref": "R303-MSG-0238-f0967e22"
+													},
+													"font": "Arial;12;0",
+													"left": 527,
+													"top": 923,
+													"width": 10,
+													"height": 13,
+													"alpha": -1.5707963267948966,
+													"distance": 10,
+													"hostEdge": {
+														"$ref": "R303-SMV-0239-b6c94ad5"
+													},
+													"edgePosition": 1,
+													"visible": false
+												},
+												{
+													"_type": "UMLActivationView",
+													"_id": "R303-ACT-0243-65dc5779",
+													"_parent": {
+														"$ref": "R303-SMV-0239-b6c94ad5"
+													},
+													"model": {
+														"$ref": "R303-MSG-0238-f0967e22"
+													},
+													"font": "Arial;12;0",
+													"left": 895,
+													"top": 925,
+													"width": 14,
+													"height": 30
+												}
+											],
+											"font": "Arial;12;0",
+											"head": {
+												"$ref": "R303-LPV-0108-7f99413a"
+											},
+											"tail": {
+												"$ref": "R303-LPV-0088-d5babba6"
+											},
+											"points": "509:925;895:925",
+											"nameLabel": {
+												"$ref": "R303-ELV-0240-6da208a9"
+											},
+											"stereotypeLabel": {
+												"$ref": "R303-ELV-0241-daf6f758"
+											},
+											"propertyLabel": {
+												"$ref": "R303-ELV-0242-00ea9e5a"
+											},
+											"activation": {
+												"$ref": "R303-ACT-0243-65dc5779"
+											}
+										},
+										{
+											"_type": "UMLSeqMessageView",
+											"_id": "R303-SMV-0245-82025de0",
+											"_parent": {
+												"$ref": "R303-SQD-0063-4d0fa5a5"
+											},
+											"model": {
+												"$ref": "R303-MSG-0244-446a6b03"
+											},
+											"subViews": [
+												{
+													"_type": "EdgeLabelView",
+													"_id": "R303-ELV-0246-96046906",
+													"_parent": {
+														"$ref": "R303-SMV-0245-82025de0"
+													},
+													"model": {
+														"$ref": "R303-MSG-0244-446a6b03"
+													},
+													"font": "Arial;12;0",
+													"left": 699,
+													"top": 964,
+													"width": 395,
+													"height": 13,
+													"alpha": 1.5707963267948966,
+													"distance": 10,
+													"hostEdge": {
+														"$ref": "R303-SMV-0245-82025de0"
+													},
+													"edgePosition": 1,
+													"visible": null,
+													"text": "20 : Transmettre sous-commande MA2 (liste médicaments auto)"
+												},
+												{
+													"_type": "EdgeLabelView",
+													"_id": "R303-ELV-0247-a2337229",
+													"_parent": {
+														"$ref": "R303-SMV-0245-82025de0"
+													},
+													"model": {
+														"$ref": "R303-MSG-0244-446a6b03"
+													},
+													"font": "Arial;12;0",
+													"left": 699,
+													"top": 950,
+													"width": 10,
+													"height": 13,
+													"alpha": 1.5707963267948966,
+													"distance": 25,
+													"hostEdge": {
+														"$ref": "R303-SMV-0245-82025de0"
+													},
+													"edgePosition": 1,
+													"visible": false
+												},
+												{
+													"_type": "EdgeLabelView",
+													"_id": "R303-ELV-0248-dbce038c",
+													"_parent": {
+														"$ref": "R303-SMV-0245-82025de0"
+													},
+													"model": {
+														"$ref": "R303-MSG-0244-446a6b03"
+													},
+													"font": "Arial;12;0",
+													"left": 699,
+													"top": 978,
+													"width": 10,
+													"height": 13,
+													"alpha": -1.5707963267948966,
+													"distance": 10,
+													"hostEdge": {
+														"$ref": "R303-SMV-0245-82025de0"
+													},
+													"edgePosition": 1,
+													"visible": false
+												},
+												{
+													"_type": "UMLActivationView",
+													"_id": "R303-ACT-0249-b7986bd3",
+													"_parent": {
+														"$ref": "R303-SMV-0245-82025de0"
+													},
+													"model": {
+														"$ref": "R303-MSG-0244-446a6b03"
+													},
+													"font": "Arial;12;0",
+													"left": 1283,
+													"top": 980,
+													"width": 14,
+													"height": 75
+												}
+											],
+											"font": "Arial;12;0",
+											"head": {
+												"$ref": "R303-LPV-0128-d81ac3bc"
+											},
+											"tail": {
+												"$ref": "R303-LPV-0088-d5babba6"
+											},
+											"points": "509:980;1283:980",
+											"nameLabel": {
+												"$ref": "R303-ELV-0246-96046906"
+											},
+											"stereotypeLabel": {
+												"$ref": "R303-ELV-0247-a2337229"
+											},
+											"propertyLabel": {
+												"$ref": "R303-ELV-0248-dbce038c"
+											},
+											"activation": {
+												"$ref": "R303-ACT-0249-b7986bd3"
+											}
+										},
+										{
+											"_type": "UMLSeqMessageView",
+											"_id": "R303-SMV-0251-de84cc43",
+											"_parent": {
+												"$ref": "R303-SQD-0063-4d0fa5a5"
+											},
+											"model": {
+												"$ref": "R303-MSG-0250-45d5642d"
+											},
+											"subViews": [
+												{
+													"_type": "EdgeLabelView",
+													"_id": "R303-ELV-0252-8e590084",
+													"_parent": {
+														"$ref": "R303-SMV-0251-de84cc43"
+													},
+													"model": {
+														"$ref": "R303-MSG-0250-45d5642d"
+													},
+													"font": "Arial;12;0",
+													"left": 1332,
+													"top": 1007,
+													"width": 408,
+													"height": 13,
+													"alpha": 1.5707963267948966,
+													"distance": 10,
+													"hostEdge": {
+														"$ref": "R303-SMV-0251-de84cc43"
+													},
+													"edgePosition": 1,
+													"visible": null,
+													"text": "21 : Enfiler dans FileDeCommande (MA2) pour constituer le tas"
+												},
+												{
+													"_type": "EdgeLabelView",
+													"_id": "R303-ELV-0253-96fddc48",
+													"_parent": {
+														"$ref": "R303-SMV-0251-de84cc43"
+													},
+													"model": {
+														"$ref": "R303-MSG-0250-45d5642d"
+													},
+													"font": "Arial;12;0",
+													"left": 1332,
+													"top": 993,
+													"width": 10,
+													"height": 13,
+													"alpha": 1.5707963267948966,
+													"distance": 25,
+													"hostEdge": {
+														"$ref": "R303-SMV-0251-de84cc43"
+													},
+													"edgePosition": 1,
+													"visible": false
+												},
+												{
+													"_type": "EdgeLabelView",
+													"_id": "R303-ELV-0254-280abb67",
+													"_parent": {
+														"$ref": "R303-SMV-0251-de84cc43"
+													},
+													"model": {
+														"$ref": "R303-MSG-0250-45d5642d"
+													},
+													"font": "Arial;12;0",
+													"left": 1332,
+													"top": 1021,
+													"width": 10,
+													"height": 13,
+													"alpha": -1.5707963267948966,
+													"distance": 10,
+													"hostEdge": {
+														"$ref": "R303-SMV-0251-de84cc43"
+													},
+													"edgePosition": 1,
+													"visible": false
+												},
+												{
+													"_type": "UMLActivationView",
+													"_id": "R303-ACT-0255-c0136d67",
+													"_parent": {
+														"$ref": "R303-SMV-0251-de84cc43"
+													},
+													"model": {
+														"$ref": "R303-MSG-0250-45d5642d"
+													},
+													"font": "Arial;12;0",
+													"left": 1290,
+													"top": 1025,
+													"width": 14,
+													"height": 20
+												}
+											],
+											"font": "Arial;12;0",
+											"head": {
+												"$ref": "R303-LPV-0128-d81ac3bc"
+											},
+											"tail": {
+												"$ref": "R303-LPV-0128-d81ac3bc"
+											},
+											"points": "1297:1005;1327:1005;1327:1025;1297:1025",
+											"nameLabel": {
+												"$ref": "R303-ELV-0252-8e590084"
+											},
+											"stereotypeLabel": {
+												"$ref": "R303-ELV-0253-96fddc48"
+											},
+											"propertyLabel": {
+												"$ref": "R303-ELV-0254-280abb67"
+											},
+											"activation": {
+												"$ref": "R303-ACT-0255-c0136d67"
+											}
+										},
+										{
+											"_type": "UMLNoteView",
+											"_id": "R303-NOTE-0256-fdf7bbe9",
+											"_parent": {
+												"$ref": "R303-SQD-0063-4d0fa5a5"
+											},
+											"font": "Arial;12;0",
+											"left": 1470,
+											"top": 110,
+											"width": 300,
+											"height": 180,
+											"text": "Phase 1 — Réception & scrutation BDD (1–6)\nLe pharmacien saisit sa commande sur le serveur Web (HTTPS). Le serveur de gestion l'enregistre dans ACM_Commande. Le serveur de production scrute périodiquement la BDD puis lit les fiches produits dans ACM_MedicamentAtelier (codes géo., masses, prix)."
+										},
+										{
+											"_type": "UMLNoteView",
+											"_id": "R303-NOTE-0257-6302cfe8",
+											"_parent": {
+												"$ref": "R303-SQD-0063-4d0fa5a5"
+											},
+											"font": "Arial;12;0",
+											"left": 1470,
+											"top": 340,
+											"width": 300,
+											"height": 210,
+											"text": "Phase 2 — BL, itinéraire NFS & lancement (7–11)\nLe serveur de production crée le BL, calcule l'itinéraire vers MA2, le sauvegarde sur le volume NFS et ordonne au poste LCT d'imprimer/déposer le BL dans une caisse vide identifiée par LCB1."
+										},
+										{
+											"_type": "UMLNoteView",
+											"_id": "R303-NOTE-0258-f2c480fe",
+											"_parent": {
+												"$ref": "R303-SQD-0063-4d0fa5a5"
+											},
+											"font": "Arial;12;0",
+											"left": 1470,
+											"top": 600,
+											"width": 300,
+											"height": 195,
+											"text": "Phase 3 — Convoyage LCB2/A1 & tarage B1 (12–16)\nL'API lit LCB2 et oriente A1 (branche MA). Le poste de pesée interroge la balance B1 en Modbus RTU sur RS485 pour tarer la caisse avec son BL et fixer la masse attendue."
+										},
+										{
+											"_type": "UMLNoteView",
+											"_id": "R303-NOTE-0259-a1fb9800",
+											"_parent": {
+												"$ref": "R303-SQD-0063-4d0fa5a5"
+											},
+											"font": "Arial;12;0",
+											"left": 1470,
+											"top": 825,
+											"width": 300,
+											"height": 225,
+											"text": "Phase 4 — Contournement MA1 & entrée MA2 (17–21)\nA2 maintient tout droit ; la caisse passe devant LCB3/B2 sans pesée (B2 contrôle la sortie de MA1), est détectée en LCB4, puis A3 (tout droit) et A4 la placent en attente devant MA2. Le serveur transmet les produits auto au Superviseur (FileDeCommande) — suite en 5-9."
+										}
+									]
+								}
+							],
+							"participants": [
+								{
+									"_type": "UMLLifeline",
+									"_id": "R303-LL-0065-0f15853e",
+									"_parent": {
+										"$ref": "R303-INT-0062-aa597955"
+									},
+									"name": "pharmacien",
+									"represent": {
+										"$ref": "R303-ATT-0064-f3f6dc2f"
+									},
+									"isMultiInstance": false
+								},
+								{
+									"_type": "UMLLifeline",
+									"_id": "R303-LL-0075-d2d5ed7e",
+									"_parent": {
+										"$ref": "R303-INT-0062-aa597955"
+									},
+									"name": "srvGestion",
+									"represent": {
+										"$ref": "R303-ATT-0074-39fd4999"
+									},
+									"isMultiInstance": false
+								},
+								{
+									"_type": "UMLLifeline",
+									"_id": "R303-LL-0085-9f1fe1b3",
+									"_parent": {
+										"$ref": "R303-INT-0062-aa597955"
+									},
+									"name": "srvProd",
+									"represent": {
+										"$ref": "R303-ATT-0084-d875f986"
+									},
+									"isMultiInstance": false
+								},
+								{
+									"_type": "UMLLifeline",
+									"_id": "R303-LL-0095-e244718c",
+									"_parent": {
+										"$ref": "R303-INT-0062-aa597955"
+									},
+									"name": "posteLCT",
+									"represent": {
+										"$ref": "R303-ATT-0094-e07217a5"
+									},
+									"isMultiInstance": false
+								},
+								{
+									"_type": "UMLLifeline",
+									"_id": "R303-LL-0105-58b7b2dc",
+									"_parent": {
+										"$ref": "R303-INT-0062-aa597955"
+									},
+									"name": "api",
+									"represent": {
+										"$ref": "R303-ATT-0104-c4f7d8fe"
+									},
+									"isMultiInstance": false
+								},
+								{
+									"_type": "UMLLifeline",
+									"_id": "R303-LL-0115-e4241ac9",
+									"_parent": {
+										"$ref": "R303-INT-0062-aa597955"
+									},
+									"name": "postePesee",
+									"represent": {
+										"$ref": "R303-ATT-0114-4b664586"
+									},
+									"isMultiInstance": false
+								},
+								{
+									"_type": "UMLLifeline",
+									"_id": "R303-LL-0125-3cabe92f",
+									"_parent": {
+										"$ref": "R303-INT-0062-aa597955"
+									},
+									"name": "superviseur",
+									"represent": {
+										"$ref": "R303-ATT-0124-7be36cc6"
+									},
+									"isMultiInstance": false
+								}
+							],
+							"messages": [
+								{
+									"_type": "UMLMessage",
+									"_id": "R303-MSG-0133-af8267d9",
+									"_parent": {
+										"$ref": "R303-INT-0062-aa597955"
+									},
+									"name": "Saisir et valider commande (Web HTTPS)",
+									"source": {
+										"$ref": "R303-LL-0065-0f15853e"
+									},
+									"target": {
+										"$ref": "R303-LL-0075-d2d5ed7e"
+									},
+									"messageSort": "asynchCall"
+								},
+								{
+									"_type": "UMLMessage",
+									"_id": "R303-MSG-0139-69549b76",
+									"_parent": {
+										"$ref": "R303-INT-0062-aa597955"
+									},
+									"name": "Enregistrer dans ACM_Commande",
+									"source": {
+										"$ref": "R303-LL-0075-d2d5ed7e"
+									},
+									"target": {
+										"$ref": "R303-LL-0075-d2d5ed7e"
+									},
+									"messageSort": "synchCall"
+								},
+								{
+									"_type": "UMLMessage",
+									"_id": "R303-MSG-0145-b8cf75bb",
+									"_parent": {
+										"$ref": "R303-INT-0062-aa597955"
+									},
+									"name": "Interroger ACM_Commande (commande en attente ?)",
+									"source": {
+										"$ref": "R303-LL-0085-9f1fe1b3"
+									},
+									"target": {
+										"$ref": "R303-LL-0075-d2d5ed7e"
+									},
+									"messageSort": "synchCall"
+								},
+								{
+									"_type": "UMLMessage",
+									"_id": "R303-MSG-0151-9c4b3347",
+									"_parent": {
+										"$ref": "R303-INT-0062-aa597955"
+									},
+									"name": "Commande à traiter (liste CIP, quantités)",
+									"source": {
+										"$ref": "R303-LL-0075-d2d5ed7e"
+									},
+									"target": {
+										"$ref": "R303-LL-0085-9f1fe1b3"
+									},
+									"messageSort": "reply"
+								},
+								{
+									"_type": "UMLMessage",
+									"_id": "R303-MSG-0156-1aced8a9",
+									"_parent": {
+										"$ref": "R303-INT-0062-aa597955"
+									},
+									"name": "Lire fiches médicaments (ACM_MedicamentAtelier)",
+									"source": {
+										"$ref": "R303-LL-0085-9f1fe1b3"
+									},
+									"target": {
+										"$ref": "R303-LL-0075-d2d5ed7e"
+									},
+									"messageSort": "synchCall"
+								},
+								{
+									"_type": "UMLMessage",
+									"_id": "R303-MSG-0162-8b3f254a",
+									"_parent": {
+										"$ref": "R303-INT-0062-aa597955"
+									},
+									"name": "Infos produits (codes géo., masses, prix)",
+									"source": {
+										"$ref": "R303-LL-0075-d2d5ed7e"
+									},
+									"target": {
+										"$ref": "R303-LL-0085-9f1fe1b3"
+									},
+									"messageSort": "reply"
+								},
+								{
+									"_type": "UMLMessage",
+									"_id": "R303-MSG-0167-2ce00d71",
+									"_parent": {
+										"$ref": "R303-INT-0062-aa597955"
+									},
+									"name": "Créer BL et calculer itinéraire vers MA2",
+									"source": {
+										"$ref": "R303-LL-0085-9f1fe1b3"
+									},
+									"target": {
+										"$ref": "R303-LL-0085-9f1fe1b3"
+									},
+									"messageSort": "synchCall"
+								},
+								{
+									"_type": "UMLMessage",
+									"_id": "R303-MSG-0173-37f4be26",
+									"_parent": {
+										"$ref": "R303-INT-0062-aa597955"
+									},
+									"name": "Stocker itinéraire (volume NFS)",
+									"source": {
+										"$ref": "R303-LL-0085-9f1fe1b3"
+									},
+									"target": {
+										"$ref": "R303-LL-0075-d2d5ed7e"
+									},
+									"messageSort": "asynchCall"
+								},
+								{
+									"_type": "UMLMessage",
+									"_id": "R303-MSG-0179-17c6d7fb",
+									"_parent": {
+										"$ref": "R303-INT-0062-aa597955"
+									},
+									"name": "Préparer nouvelle commande + transmettre BL",
+									"source": {
+										"$ref": "R303-LL-0085-9f1fe1b3"
+									},
+									"target": {
+										"$ref": "R303-LL-0095-e244718c"
+									},
+									"messageSort": "asynchCall"
+								},
+								{
+									"_type": "UMLMessage",
+									"_id": "R303-MSG-0185-b02bdd6f",
+									"_parent": {
+										"$ref": "R303-INT-0062-aa597955"
+									},
+									"name": "Acheminer caisse vide, lire LCB1, imprimer et déposer BL",
+									"source": {
+										"$ref": "R303-LL-0095-e244718c"
+									},
+									"target": {
+										"$ref": "R303-LL-0095-e244718c"
+									},
+									"messageSort": "synchCall"
+								},
+								{
+									"_type": "UMLMessage",
+									"_id": "R303-MSG-0191-0a2395ca",
+									"_parent": {
+										"$ref": "R303-INT-0062-aa597955"
+									},
+									"name": "Associer code-barre caisse (LCB1) à la commande",
+									"source": {
+										"$ref": "R303-LL-0095-e244718c"
+									},
+									"target": {
+										"$ref": "R303-LL-0085-9f1fe1b3"
+									},
+									"messageSort": "asynchCall"
+								},
+								{
+									"_type": "UMLMessage",
+									"_id": "R303-MSG-0197-e93312d7",
+									"_parent": {
+										"$ref": "R303-INT-0062-aa597955"
+									},
+									"name": "Détection caisse sur LCB2 (code-barre)",
+									"source": {
+										"$ref": "R303-LL-0105-58b7b2dc"
+									},
+									"target": {
+										"$ref": "R303-LL-0085-9f1fe1b3"
+									},
+									"messageSort": "asynchCall"
+								},
+								{
+									"_type": "UMLMessage",
+									"_id": "R303-MSG-0203-c4dfc087",
+									"_parent": {
+										"$ref": "R303-INT-0062-aa597955"
+									},
+									"name": "Orienter A1 vers branche MA (pos. 1)",
+									"source": {
+										"$ref": "R303-LL-0085-9f1fe1b3"
+									},
+									"target": {
+										"$ref": "R303-LL-0105-58b7b2dc"
+									},
+									"messageSort": "asynchCall"
+								},
+								{
+									"_type": "UMLMessage",
+									"_id": "R303-MSG-0209-beea5c31",
+									"_parent": {
+										"$ref": "R303-INT-0062-aa597955"
+									},
+									"name": "Demander tarage caisse sur balance B1",
+									"source": {
+										"$ref": "R303-LL-0085-9f1fe1b3"
+									},
+									"target": {
+										"$ref": "R303-LL-0115-e4241ac9"
+									},
+									"messageSort": "synchCall"
+								},
+								{
+									"_type": "UMLMessage",
+									"_id": "R303-MSG-0215-35d3a5a8",
+									"_parent": {
+										"$ref": "R303-INT-0062-aa597955"
+									},
+									"name": "Tare mesurée (caisse vide + BL, via RS485/Modbus)",
+									"source": {
+										"$ref": "R303-LL-0115-e4241ac9"
+									},
+									"target": {
+										"$ref": "R303-LL-0085-9f1fe1b3"
+									},
+									"messageSort": "reply"
+								},
+								{
+									"_type": "UMLMessage",
+									"_id": "R303-MSG-0220-7e628262",
+									"_parent": {
+										"$ref": "R303-INT-0062-aa597955"
+									},
+									"name": "Enregistrer tare et calculer masse attendue",
+									"source": {
+										"$ref": "R303-LL-0085-9f1fe1b3"
+									},
+									"target": {
+										"$ref": "R303-LL-0085-9f1fe1b3"
+									},
+									"messageSort": "synchCall"
+								},
+								{
+									"_type": "UMLMessage",
+									"_id": "R303-MSG-0226-d5d94eb1",
+									"_parent": {
+										"$ref": "R303-INT-0062-aa597955"
+									},
+									"name": "Maintenir A2 tout droit (contournement MA1)",
+									"source": {
+										"$ref": "R303-LL-0085-9f1fe1b3"
+									},
+									"target": {
+										"$ref": "R303-LL-0105-58b7b2dc"
+									},
+									"messageSort": "asynchCall"
+								},
+								{
+									"_type": "UMLMessage",
+									"_id": "R303-MSG-0232-5a388024",
+									"_parent": {
+										"$ref": "R303-INT-0062-aa597955"
+									},
+									"name": "Détection caisse sur LCB4 (code-barre)",
+									"source": {
+										"$ref": "R303-LL-0105-58b7b2dc"
+									},
+									"target": {
+										"$ref": "R303-LL-0085-9f1fe1b3"
+									},
+									"messageSort": "asynchCall"
+								},
+								{
+									"_type": "UMLMessage",
+									"_id": "R303-MSG-0238-f0967e22",
+									"_parent": {
+										"$ref": "R303-INT-0062-aa597955"
+									},
+									"name": "Maintenir A3 tout droit et orienter A4 vers MA2",
+									"source": {
+										"$ref": "R303-LL-0085-9f1fe1b3"
+									},
+									"target": {
+										"$ref": "R303-LL-0105-58b7b2dc"
+									},
+									"messageSort": "asynchCall"
+								},
+								{
+									"_type": "UMLMessage",
+									"_id": "R303-MSG-0244-446a6b03",
+									"_parent": {
+										"$ref": "R303-INT-0062-aa597955"
+									},
+									"name": "Transmettre sous-commande MA2 (liste médicaments auto)",
+									"source": {
+										"$ref": "R303-LL-0085-9f1fe1b3"
+									},
+									"target": {
+										"$ref": "R303-LL-0125-3cabe92f"
+									},
+									"messageSort": "asynchCall"
+								},
+								{
+									"_type": "UMLMessage",
+									"_id": "R303-MSG-0250-45d5642d",
+									"_parent": {
+										"$ref": "R303-INT-0062-aa597955"
+									},
+									"name": "Enfiler dans FileDeCommande (MA2) pour constituer le tas",
+									"source": {
+										"$ref": "R303-LL-0125-3cabe92f"
+									},
+									"target": {
+										"$ref": "R303-LL-0125-3cabe92f"
+									},
+									"messageSort": "synchCall"
+								}
+							]
+						}
+					],
+					"attributes": [
+						{
+							"_type": "UMLAttribute",
+							"_id": "R303-ATT-0064-f3f6dc2f",
+							"_parent": {
+								"$ref": "R303-COL-0061-c1bd4a4b"
+							},
+							"name": "pharmacien",
+							"type": {
+								"$ref": "QUNNX0ZVU0lPTl9TMV8wMDIwMTA="
+							}
+						},
+						{
+							"_type": "UMLAttribute",
+							"_id": "R303-ATT-0074-39fd4999",
+							"_parent": {
+								"$ref": "R303-COL-0061-c1bd4a4b"
+							},
+							"name": "srvGestion",
+							"type": {
+								"$ref": "R303-CLS-0073-626e5a0a"
+							}
+						},
+						{
+							"_type": "UMLAttribute",
+							"_id": "R303-ATT-0084-d875f986",
+							"_parent": {
+								"$ref": "R303-COL-0061-c1bd4a4b"
+							},
+							"name": "srvProd",
+							"type": {
+								"$ref": "R303-CLS-0083-66514b17"
+							}
+						},
+						{
+							"_type": "UMLAttribute",
+							"_id": "R303-ATT-0094-e07217a5",
+							"_parent": {
+								"$ref": "R303-COL-0061-c1bd4a4b"
+							},
+							"name": "posteLCT",
+							"type": {
+								"$ref": "R303-CLS-0093-55c66890"
+							}
+						},
+						{
+							"_type": "UMLAttribute",
+							"_id": "R303-ATT-0104-c4f7d8fe",
+							"_parent": {
+								"$ref": "R303-COL-0061-c1bd4a4b"
+							},
+							"name": "api",
+							"type": {
+								"$ref": "R303-CLS-0103-7e22f922"
+							}
+						},
+						{
+							"_type": "UMLAttribute",
+							"_id": "R303-ATT-0114-4b664586",
+							"_parent": {
+								"$ref": "R303-COL-0061-c1bd4a4b"
+							},
+							"name": "postePesee",
+							"type": {
+								"$ref": "R303-CLS-0113-f7de70cb"
+							}
+						},
+						{
+							"_type": "UMLAttribute",
+							"_id": "R303-ATT-0124-7be36cc6",
+							"_parent": {
+								"$ref": "R303-COL-0061-c1bd4a4b"
+							},
+							"name": "superviseur",
+							"type": {
+								"$ref": "R303-CLS-0123-984d5ad3"
+							}
+						}
+					]
+				},
+				{
+					"_type": "UMLClass",
+					"_id": "R303-CLS-0073-626e5a0a",
+					"_parent": {
+						"$ref": "R303-MOD-0060-69e4324e"
+					},
+					"name": "Serveur de gestion"
+				},
+				{
+					"_type": "UMLClass",
+					"_id": "R303-CLS-0083-66514b17",
+					"_parent": {
+						"$ref": "R303-MOD-0060-69e4324e"
+					},
+					"name": "Serveur de production"
+				},
+				{
+					"_type": "UMLClass",
+					"_id": "R303-CLS-0093-55c66890",
+					"_parent": {
+						"$ref": "R303-MOD-0060-69e4324e"
+					},
+					"name": "Poste de lancement"
+				},
+				{
+					"_type": "UMLClass",
+					"_id": "R303-CLS-0103-7e22f922",
+					"_parent": {
+						"$ref": "R303-MOD-0060-69e4324e"
+					},
+					"name": "API"
+				},
+				{
+					"_type": "UMLClass",
+					"_id": "R303-CLS-0113-f7de70cb",
+					"_parent": {
+						"$ref": "R303-MOD-0060-69e4324e"
+					},
+					"name": "Poste de pesée"
+				},
+				{
+					"_type": "UMLClass",
+					"_id": "R303-CLS-0123-984d5ad3",
+					"_parent": {
+						"$ref": "R303-MOD-0060-69e4324e"
+					},
+					"name": "Superviseur (MA2)"
 				}
 			]
 		}
