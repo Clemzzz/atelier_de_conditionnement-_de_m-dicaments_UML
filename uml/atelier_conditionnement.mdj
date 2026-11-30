@@ -23552,7 +23552,6 @@
 							"model": {
 								"$ref": "RU5VTS0wMjAwMw=="
 							},
-							"fillColor": "#ecfdf5",
 							"subViews": [
 								{
 									"_type": "UMLNameCompartmentView",
@@ -23810,7 +23809,6 @@
 							"model": {
 								"$ref": "RU5VTS0wMjAyMw=="
 							},
-							"fillColor": "#ecfdf5",
 							"subViews": [
 								{
 									"_type": "UMLNameCompartmentView",
@@ -24051,7 +24049,6 @@
 							"model": {
 								"$ref": "RU5VTS0wMjA0MQ=="
 							},
-							"fillColor": "#ecfdf5",
 							"subViews": [
 								{
 									"_type": "UMLNameCompartmentView",
@@ -24343,7 +24340,6 @@
 							"model": {
 								"$ref": "Q0xTLTAyMDY1"
 							},
-							"fillColor": "#f0f7ff",
 							"subViews": [
 								{
 									"_type": "UMLNameCompartmentView",
@@ -24590,7 +24586,6 @@
 							"model": {
 								"$ref": "Q0xTLTAyMDkx"
 							},
-							"fillColor": "#f0f7ff",
 							"subViews": [
 								{
 									"_type": "UMLNameCompartmentView",
@@ -24871,7 +24866,6 @@
 							"model": {
 								"$ref": "Q0xTLTAyMTE2"
 							},
-							"fillColor": "#f0f7ff",
 							"subViews": [
 								{
 									"_type": "UMLNameCompartmentView",
@@ -25254,7 +25248,6 @@
 							"model": {
 								"$ref": "Q0xTLTAyMTUz"
 							},
-							"fillColor": "#f0f7ff",
 							"subViews": [
 								{
 									"_type": "UMLNameCompartmentView",
@@ -25535,7 +25528,6 @@
 							"model": {
 								"$ref": "Q0xTLTAyMTgx"
 							},
-							"fillColor": "#f0f7ff",
 							"subViews": [
 								{
 									"_type": "UMLNameCompartmentView",
@@ -25884,7 +25876,6 @@
 							"model": {
 								"$ref": "Q0xTLTAyMjE0"
 							},
-							"fillColor": "#f0f7ff",
 							"subViews": [
 								{
 									"_type": "UMLNameCompartmentView",
@@ -26165,7 +26156,6 @@
 							"model": {
 								"$ref": "Q0xTLTAyMjQw"
 							},
-							"fillColor": "#ede9fe",
 							"subViews": [
 								{
 									"_type": "UMLNameCompartmentView",
@@ -26412,7 +26402,6 @@
 							"model": {
 								"$ref": "Q0xTLTAyMjYx"
 							},
-							"fillColor": "#f5f3ff",
 							"subViews": [
 								{
 									"_type": "UMLNameCompartmentView",
@@ -26624,7 +26613,6 @@
 							"model": {
 								"$ref": "Q0xTLTAyMjc5"
 							},
-							"fillColor": "#f5f3ff",
 							"subViews": [
 								{
 									"_type": "UMLNameCompartmentView",
@@ -26871,7 +26859,6 @@
 							"model": {
 								"$ref": "Q0xTLTAyMzAz"
 							},
-							"fillColor": "#f5f3ff",
 							"subViews": [
 								{
 									"_type": "UMLNameCompartmentView",
@@ -27083,7 +27070,6 @@
 							"model": {
 								"$ref": "Q0xTLTAyMzIx"
 							},
-							"fillColor": "#f5f3ff",
 							"subViews": [
 								{
 									"_type": "UMLNameCompartmentView",
@@ -27313,7 +27299,6 @@
 							"model": {
 								"$ref": "Q0xTLTAyMzQw"
 							},
-							"fillColor": "#e0f2fe",
 							"subViews": [
 								{
 									"_type": "UMLNameCompartmentView",
@@ -27611,7 +27596,6 @@
 							"model": {
 								"$ref": "Q0xTLTAyMzgx"
 							},
-							"fillColor": "#f0fdfa",
 							"subViews": [
 								{
 									"_type": "UMLNameCompartmentView",
@@ -27994,7 +27978,6 @@
 							"model": {
 								"$ref": "Q0xTLTAyNDE2"
 							},
-							"fillColor": "#f0fdfa",
 							"subViews": [
 								{
 									"_type": "UMLNameCompartmentView",
@@ -28292,7 +28275,6 @@
 							"model": {
 								"$ref": "Q0xTLTAyNDQ1"
 							},
-							"fillColor": "#f0fdfa",
 							"subViews": [
 								{
 									"_type": "UMLNameCompartmentView",
@@ -28607,7 +28589,6 @@
 							"model": {
 								"$ref": "Q0xTLTAyNDcx"
 							},
-							"fillColor": "#f0fdfa",
 							"subViews": [
 								{
 									"_type": "UMLNameCompartmentView",
@@ -28854,7 +28835,6 @@
 							"model": {
 								"$ref": "Q0xTLTAyNDkz"
 							},
-							"fillColor": "#f8fafc",
 							"subViews": [
 								{
 									"_type": "UMLNameCompartmentView",
@@ -29084,7 +29064,6 @@
 							"model": {
 								"$ref": "Q0xTLTAyNTEx"
 							},
-							"fillColor": "#f8fafc",
 							"subViews": [
 								{
 									"_type": "UMLNameCompartmentView",
@@ -29331,7 +29310,6 @@
 							"model": {
 								"$ref": "Q0xTLTAyNTMx"
 							},
-							"fillColor": "#f8fafc",
 							"subViews": [
 								{
 									"_type": "UMLNameCompartmentView",
@@ -29578,7 +29556,6 @@
 							"model": {
 								"$ref": "Q0xTLTAyNTUz"
 							},
-							"fillColor": "#f8fafc",
 							"subViews": [
 								{
 									"_type": "UMLNameCompartmentView",
@@ -29859,7 +29836,6 @@
 							"model": {
 								"$ref": "Q0xTLTAyNTc5"
 							},
-							"fillColor": "#fefce8",
 							"subViews": [
 								{
 									"_type": "UMLNameCompartmentView",
@@ -30123,7 +30099,6 @@
 							"model": {
 								"$ref": "Q0xTLTAyNjAz"
 							},
-							"fillColor": "#fefce8",
 							"subViews": [
 								{
 									"_type": "UMLNameCompartmentView",
@@ -30387,7 +30362,6 @@
 							"model": {
 								"$ref": "Q0xTLTAyNjI3"
 							},
-							"fillColor": "#fefce8",
 							"subViews": [
 								{
 									"_type": "UMLNameCompartmentView",
@@ -30668,7 +30642,6 @@
 							"model": {
 								"$ref": "Q0xTLTAyNjUz"
 							},
-							"fillColor": "#fefce8",
 							"subViews": [
 								{
 									"_type": "UMLNameCompartmentView",
@@ -30897,7 +30870,6 @@
 							"model": {
 								"$ref": "Q0xTLTAyNjcw"
 							},
-							"fillColor": "#fefce8",
 							"subViews": [
 								{
 									"_type": "UMLNameCompartmentView",
@@ -31126,7 +31098,6 @@
 							"model": {
 								"$ref": "Q0xTLTAyNjg3"
 							},
-							"fillColor": "#fefce8",
 							"subViews": [
 								{
 									"_type": "UMLNameCompartmentView",
@@ -41182,7 +41153,6 @@
 							"model": {
 								"$ref": "R303-ENUM-0001-991c3ea7"
 							},
-							"fillColor": "#ecfdf5",
 							"subViews": [
 								{
 									"_type": "UMLNameCompartmentView",
