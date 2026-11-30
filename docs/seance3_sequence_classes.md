@@ -10,7 +10,7 @@
 
 ## 5-8) Diagramme de séquence de haut niveau commenté — Cycle départ vers `MA2`
 
-Le diagramme de séquence complet (7 lignes de vie, 21 messages, 4 notes de phase) se trouve dans [`uml/atelier_conditionnement.mdj`](../uml/atelier_conditionnement.mdj) (modèle **`4) Séquence haut niveau`** → **`Séquence haut niveau - Cycle départ vers MA2`**).
+Le diagramme de séquence complet (7 lignes de vie, **22 messages numérotés**, bandes d'activité conformes à `R303_UML8.pdf`, 4 notes de phase) se trouve dans [`uml/atelier_conditionnement.mdj`](../uml/atelier_conditionnement.mdj) (modèle **`4) Séquence haut niveau`** → **`Séquence haut niveau - Cycle départ vers MA2`**).
 
 ### Choix du scénario et périmètre
 
@@ -47,63 +47,69 @@ sequenceDiagram
     participant postePesee as postePesee: Poste de pesée
     participant superviseur as superviseur: Superviseur (MA2)
 
-    Note right of superviseur: Phase 1 — Réception & scrutation BDD (1–6)
+    Note right of superviseur: Phase 1 — Réception & scrutation BDD (1–7)
     pharmacien-)srvGestion: Saisir et valider commande (Web HTTPS)
     activate srvGestion
     srvGestion->>srvGestion: Enregistrer dans ACM_Commande
     deactivate srvGestion
 
-    srvProd->>srvGestion: Interroger ACM_Commande (commande en attente ?)
+    srvProd->>srvProd: Lancer cycle de conditionnement
+    activate srvProd
+    srvProd->>srvGestion: Interroger ACM_Commande
     activate srvGestion
-    srvGestion-->>srvProd: Commande à traiter (liste CIP, quantités)
+    srvGestion-->>srvProd: Commande en attente (CIP, qtés)
     deactivate srvGestion
 
-    srvProd->>srvGestion: Lire fiches médicaments (ACM_MedicamentAtelier)
+    srvProd->>srvGestion: Lire fiches (ACM_MedicamentAtelier)
     activate srvGestion
     srvGestion-->>srvProd: Infos produits (codes géo., masses, prix)
     deactivate srvGestion
 
-    Note right of superviseur: Phase 2 — BL, itinéraire NFS & lancement (7–11)
-    srvProd->>srvProd: Créer BL et calculer itinéraire vers MA2
+    Note right of superviseur: Phase 2 — BL, itinéraire NFS & lancement (8–12)
+    srvProd->>srvProd: Créer BL et calculer itinéraire MA2
     srvProd-)srvGestion: Stocker itinéraire (volume NFS)
-    srvProd-)posteLCT: Préparer nouvelle commande + transmettre BL
+    srvProd-)posteLCT: Préparer commande + transmettre BL
+    deactivate srvProd
     activate posteLCT
-    posteLCT->>posteLCT: Acheminer caisse vide, lire LCB1, imprimer et déposer BL
-    posteLCT-)srvProd: Associer code-barre caisse (LCB1) à la commande
+    posteLCT->>posteLCT: Acheminer caisse, lire LCB1, imprimer BL
+    posteLCT-)srvProd: Associer code-barre (LCB1) à commande
     deactivate posteLCT
 
-    Note right of superviseur: Phase 3 — Convoyage LCB2/A1 & tarage B1 (12–16)
+    Note right of superviseur: Phase 3 — Convoyage LCB2/A1 & tarage B1 (13–18)
     api-)srvProd: Détection caisse sur LCB2 (code-barre)
+    activate srvProd
     srvProd-)api: Orienter A1 vers branche MA (pos. 1)
-    srvProd->>postePesee: Demander tarage caisse sur balance B1
+    srvProd->>postePesee: Demander tarage caisse (balance B1)
     activate postePesee
-    postePesee-->>srvProd: Tare mesurée (caisse vide + BL, via RS485/Modbus)
+    postePesee-->>srvProd: Tare mesurée (RS485 / Modbus)
     deactivate postePesee
-    srvProd->>srvProd: Enregistrer tare et calculer masse attendue
+    srvProd->>srvProd: Enregistrer tare et masse attendue
+    srvProd-)api: Maintenir A2 tout droit (évite MA1)
+    deactivate srvProd
 
-    Note right of superviseur: Phase 4 — Contournement MA1 & entrée MA2 (17–21)
-    srvProd-)api: Maintenir A2 tout droit (contournement MA1)
+    Note right of superviseur: Phase 4 — Détection LCB4, entrée MA2 & Superviseur (19–22)
     api-)srvProd: Détection caisse sur LCB4 (code-barre)
-    srvProd-)api: Maintenir A3 tout droit et orienter A4 vers MA2
-    srvProd-)superviseur: Transmettre sous-commande MA2 (liste médicaments auto)
+    activate srvProd
+    srvProd-)api: Maintenir A3 droit et orienter A4 → MA2
+    srvProd-)superviseur: Transmettre sous-commande MA2 (auto)
+    deactivate srvProd
     activate superviseur
-    superviseur->>superviseur: Enfiler dans FileDeCommande (MA2) pour constituer le tas
+    superviseur->>superviseur: Enfiler dans FileDeCommande (MA2)
     deactivate superviseur
 ```
 
 ### Commentaire détaillé par phase
 
-1. **Phase 1 — Réception et scrutation en base de données (messages 1 à 6)** :
+1. **Phase 1 — Réception et scrutation en base de données (messages 1 à 7)** :
    - Le `Pharmacien` saisit et valide sa commande sur l'application Web (`HTTPS`). Le `Serveur de gestion` l'enregistre dans `ACM_Commande` (message asynchrone côté acteur, conformément au cours `R303_UML8.pdf` p. 24).
-   - Le `Serveur de production` interroge `ACM_Commande` (requêtes `SQL` sur le LAN virtualisé), récupère la commande à traiter, puis consulte `ACM_MedicamentAtelier` pour obtenir les codes géographiques, les masses unitaires et les prix unitaires de chaque référence.
-2. **Phase 2 — Préparation du BL, calcul de l'itinéraire et lancement en caisse (messages 7 à 11)** :
+   - Le `Serveur de production` lance un cycle de conditionnement (garantissant qu'il est actif lors de ses appels, conformément à `R303_UML8.pdf` p. 35), interroge `ACM_Commande` (requêtes `SQL` synchrones avec retours), récupère la commande à traiter, puis consulte `ACM_MedicamentAtelier` pour obtenir les codes géographiques, les masses unitaires et les prix unitaires de chaque référence.
+2. **Phase 2 — Préparation du BL, calcul de l'itinéraire et lancement en caisse (messages 8 à 12)** :
    - Le `Serveur de production` construit le `BonDeLivraison` (BL) et calcule l'itinéraire complet vers `MA2` (le magasin le plus adapté / disponible), puis sauvegarde cet itinéraire sur le volume `NFS` du `Serveur de gestion`.
-   - Il envoie ensuite au `Poste de lancement` l'ordre de préparation accompagné du BL. Le poste `LCT` commande l'acheminement d'une caisse vide, lit son code-barre unique sur **`LCB1`** (le seul lecteur raccordé directement au poste `LCT`, hors `API`), imprime le BL, le dépose dans la caisse et remonte l'association `(caisse, commande)` au `Serveur de production`.
-3. **Phase 3 — Entrée sur la branche magasins et tarage en `B1` (messages 12 à 16)** :
+   - Il envoie ensuite au `Poste de lancement` l'ordre de préparation accompagné du BL. Le poste `LCT` commande l'acheminement d'une caisse vide, lit son code-barre unique sur **`LCB1`** (le seul lecteur raccordé directement au poste `LCT`, hors `API`), imprime le BL, le dépose dans la caisse et remonte l'association `(caisse, commande)` au `Serveur de production` avant de clore son activation.
+3. **Phase 3 — Entrée sur la branche magasins et tarage en `B1` (messages 13 à 18)** :
    - La caisse quitte `LCT` et atteint **`LCB2`** sur le convoyeur principal. L'`API` remonte le code-barre lu au `Serveur de production`, qui lui ordonne d'orienter l'aiguillage **`A1`** en position 1 (vers la branche des magasins automatiques).
-   - La caisse passe sur la balance **`B1`**. Le `Serveur de production` sollicite le `Poste de pesée` (Ethernet), qui interroge `B1` en **`Modbus RTU` sur bus `RS485`** et retourne la **tare** (masse de la caisse vide + BL imprimé). Le `Serveur de production` enregistre cette tare et calcule la **masse attendue** après passage en `MA2` (`tare + ∑ masseUnitaire × quantité`).
-4. **Phase 4 — Contournement de `MA1` et mise en attente devant `MA2` (messages 17 à 21)** :
-   - L'aiguillage **`A2`** est maintenu tout droit afin que la caisse contourne `MA1`.
+   - La caisse passe sur la balance **`B1`**. Le `Serveur de production` sollicite le `Poste de pesée` (appel synchrone sur Ethernet), qui interroge `B1` en **`Modbus RTU` sur bus `RS485`** et retourne la **tare** (masse de la caisse vide + BL imprimé). Le `Serveur de production` enregistre cette tare, calcule la **masse attendue** après passage en `MA2` (`tare + ∑ masseUnitaire × quantité`) et ordonne à l'`API` de maintenir **`A2`** tout droit afin de contourner `MA1`.
+4. **Phase 4 — Détection `LCB4`, entrée en `MA2` et enfilage Superviseur (messages 19 à 22)** :
    - *Point clé d'exactitude (Annexe 1 p. 8)* : entre `A2` et `LCB4`, la caisse longe le tronc principal devant **`LCB3` / `B2`** **sans subir de pesée**, car `B2` sert uniquement à contrôler le poids des caisses sortant de `MA1`.
    - Détectée sur **`LCB4`** par l'`API`, la caisse est dirigée tout droit devant **`A3`** (qui ne dévie pas vers `A7`/MSA) puis déviée par **`A4`** vers le quai d'attente de **`MA2`**.
    - Simultanément, le `Serveur de production` transmet au **`Superviseur (MA2)`** la sous-commande des médicaments automatisés ; celui-ci l'ajoute dans la **`FileDeCommande`** de `MA2`, point de départ exact de l'étude bas niveau **`5-9`**.
