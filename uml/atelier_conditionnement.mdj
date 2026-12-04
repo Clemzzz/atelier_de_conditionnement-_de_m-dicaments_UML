@@ -8200,101 +8200,6 @@
 							}
 						},
 						{
-							"_type": "UMLIncludeView",
-							"_id": "QUNNX0ZVU0lPTl9TMV8wMDI0ODI=",
-							"_parent": {
-								"$ref": "QUNNX0ZVU0lPTl9TMV8wMDIwMDI="
-							},
-							"model": {
-								"$ref": "QUNNX0ZVU0lPTl9TMV8wMDI0ODE="
-							},
-							"subViews": [
-								{
-									"_type": "EdgeLabelView",
-									"_id": "QUNNX0ZVU0lPTl9TMV8wMDI0ODM=",
-									"_parent": {
-										"$ref": "QUNNX0ZVU0lPTl9TMV8wMDI0ODI="
-									},
-									"model": {
-										"$ref": "QUNNX0ZVU0lPTl9TMV8wMDI0ODE="
-									},
-									"visible": false,
-									"font": "Arial;13;0",
-									"left": 831,
-									"top": 1028,
-									"height": 13,
-									"alpha": 1.5707963,
-									"distance": 15,
-									"hostEdge": {
-										"$ref": "QUNNX0ZVU0lPTl9TMV8wMDI0ODI="
-									},
-									"edgePosition": 1
-								},
-								{
-									"_type": "EdgeLabelView",
-									"_id": "QUNNX0ZVU0lPTl9TMV8wMDI0ODQ=",
-									"_parent": {
-										"$ref": "QUNNX0ZVU0lPTl9TMV8wMDI0ODI="
-									},
-									"model": {
-										"$ref": "QUNNX0ZVU0lPTl9TMV8wMDI0ODE="
-									},
-									"font": "Arial;13;0",
-									"left": 803,
-									"top": 1028,
-									"width": 56,
-									"height": 13,
-									"alpha": 1.5707963,
-									"distance": 15,
-									"hostEdge": {
-										"$ref": "QUNNX0ZVU0lPTl9TMV8wMDI0ODI="
-									},
-									"edgePosition": 1,
-									"text": "«include»"
-								},
-								{
-									"_type": "EdgeLabelView",
-									"_id": "QUNNX0ZVU0lPTl9TMV8wMDI0ODU=",
-									"_parent": {
-										"$ref": "QUNNX0ZVU0lPTl9TMV8wMDI0ODI="
-									},
-									"model": {
-										"$ref": "QUNNX0ZVU0lPTl9TMV8wMDI0ODE="
-									},
-									"visible": false,
-									"font": "Arial;13;0",
-									"left": 832,
-									"top": 999,
-									"height": 13,
-									"alpha": -1.5707963,
-									"distance": 15,
-									"hostEdge": {
-										"$ref": "QUNNX0ZVU0lPTl9TMV8wMDI0ODI="
-									},
-									"edgePosition": 1
-								}
-							],
-							"font": "Arial;13;0",
-							"head": {
-								"$ref": "QUNNX0ZVU0lPTl9TMV8wMDIyNDY="
-							},
-							"tail": {
-								"$ref": "QUNNX0ZVU0lPTl9TMV8wMDIyNTg="
-							},
-							"lineStyle": 1,
-							"points": "1127:1037;537:1003",
-							"showVisibility": true,
-							"nameLabel": {
-								"$ref": "QUNNX0ZVU0lPTl9TMV8wMDI0ODM="
-							},
-							"stereotypeLabel": {
-								"$ref": "QUNNX0ZVU0lPTl9TMV8wMDI0ODQ="
-							},
-							"propertyLabel": {
-								"$ref": "QUNNX0ZVU0lPTl9TMV8wMDI0ODU="
-							}
-						},
-						{
 							"_type": "UMLExtendView",
 							"_id": "QUNNX0ZVU0lPTl9TMV8wMDI0ODc=",
 							"_parent": {
@@ -8795,22 +8700,7 @@
 					"_parent": {
 						"$ref": "QUNNX0ZVU0lPTl9TMV8wMDIwMDE="
 					},
-					"name": "Fermer et étiqueter la caisse",
-					"ownedElements": [
-						{
-							"_type": "UMLInclude",
-							"_id": "QUNNX0ZVU0lPTl9TMV8wMDI0ODE=",
-							"_parent": {
-								"$ref": "QUNNX0ZVU0lPTl9TMV8wMDIyNTc="
-							},
-							"source": {
-								"$ref": "QUNNX0ZVU0lPTl9TMV8wMDIyNTc="
-							},
-							"target": {
-								"$ref": "QUNNX0ZVU0lPTl9TMV8wMDIyNDU="
-							}
-						}
-					]
+					"name": "Fermer et étiqueter la caisse"
 				},
 				{
 					"_type": "UMLUseCase",
@@ -12022,7 +11912,7 @@
 											"top": 379,
 											"width": 230,
 											"height": 13,
-											"text": "itineraire.ods / rapports"
+											"text": "itinéraires / rapports"
 										},
 										{
 											"_type": "LabelView",
@@ -22752,7 +22642,7 @@
 													"_parent": {
 														"$ref": "F2UjMwMy1OT0RFLTAxNDYt="
 													},
-													"name": "itineraire.ods / rapports",
+													"name": "itinéraires / rapports",
 													"stereotype": "file"
 												}
 											]

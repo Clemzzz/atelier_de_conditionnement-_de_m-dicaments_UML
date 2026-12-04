@@ -2,7 +2,7 @@
 
 ## Séance 1 : Analyse du système
 
-- **Équipe** : Nathan Chaignon, Clément Bazin *(compléter avec les autres membres du groupe)*
+- **Équipe** : Nathan Chaignon, Clément Bazin, Paul Maillard (`NUM = TD1` · `GP = 1C`)
 - **Fichier StarUML associé** : [`uml/atelier_conditionnement.mdj`](../uml/atelier_conditionnement.mdj)
 - **Référence** : Dossier Technique *Atelier de conditionnement de médicaments* (E. Porcq, V2.4)
 
@@ -25,11 +25,11 @@ Le diagramme complet au format StarUML se trouve dans [`uml/atelier_conditionnem
 - **18 cas d'utilisation (≥ 10 requis)** : tous nommés avec un **verbe d'action à l'infinitif + complément** (test : *« L'acteur peut \<cas\> »*).
 - **Relations utilisées** :
   - **Généralisations (`generalize`, ×4)** : les 4 modes de commande (`Passer une commande manuelle`, `Programmer une commande récurrente`, `Saisir une commande urgente`, `Envoyer une commande automatique`) spécialisent `Passer une commande`.
-  - **Inclusions (`«include»`, ×10 — nécessité obligatoire)** :
+  - **Inclusions (`«include»`, ×9 — nécessité obligatoire)** :
     - `Passer une commande manuelle` et `Programmer une commande récurrente` ──`«include»`──▶ `S'authentifier` *(commandes Web uniquement)*
     - `Conditionner une commande` ──`«include»`──▶ `Générer le bon de livraison`, `Calculer l'itinéraire`, `Éditer la facture`, `Imprimer le ticket d'adresse`, `Fermer et étiqueter la caisse`
     - `Conditionner en magasin automatique (MA)` et `Compléter en magasin semi-automatique (MSA)` ──`«include»`──▶ `Contrôler le poids de la caisse` *(non inclus sur `MM`, où il n'y a pas de contrôle automatisé)*
-    - `Fermer et étiqueter la caisse` ──`«include»`──▶ `Imprimer le ticket d'adresse` *(l'opérateur pose le ticket sur le couvercle avant fermeture)*
+    - *Note* : `Imprimer le ticket d'adresse` est inclus directement par `Conditionner une commande` (poste `ADR`, en amont de `FAC` et `COU`) et non par `Fermer et étiqueter la caisse`, afin d'éviter toute redondance transitive.
   - **Extensions (`«extend»`, ×4 — enrichissement optionnel)** :
     - `Conditionner en magasin automatique (MA)` ──`«extend»`──▶ `Conditionner une commande`
     - `Compléter en magasin semi-automatique (MSA)` ──`«extend»`──▶ `Conditionner une commande` *(si produits spécifiques ou erreur de pesée en MA)*
@@ -88,7 +88,6 @@ flowchart LR
 
         MA -. "«include»" .-> PESER
         MSA -. "«include»" .-> PESER
-        CERCL -. "«include»" .-> ADR
     end
 
     OP["Opérateur"]
@@ -203,7 +202,6 @@ Les objets physiques regroupent l'ensemble des éléments **matériels** et **in
 - Hôte·sses (saisie des commandes urgentes par téléphone)
 - Opérateurs de magasin semi-automatique (MSA), de magasin manuel (MM), du poste d'erreur et du poste de cerclage (COU)
 - Chauffeurs / Livreurs
-- Responsable d'atelier
 
 ---
 
@@ -253,7 +251,7 @@ Les objets physiques regroupent l'ensemble des éléments **matériels** et **in
 | --- | --- | --- |
 | **`PosteSemiAuto`** (`MSA`) | `MSA1` à `MSA8` | Représente un poste semi-automatique (identifiant, disponibilité, association à son LCB, sa balance et son convoyeur parallèle) |
 | **`Imprimante`** | Imprimantes LCT, ADR et FAC | Interface logicielle d'impression (BL, ticket d'adresse, facture) |
-| **`IHM`** *(Web / Poste)* | Application Web & écrans de saisie/supervision | Interface permettant aux pharmaciens, hôtesses et responsables d'interagir avec le système |
+| **`IHM`** *(Web / Poste)* | Application Web & écrans de saisie/supervision | Interface permettant aux pharmaciens et hôtesses d'interagir avec le système |
 
 ### Objets physiques volontairement exclus de la liste informatique (justifications)
 

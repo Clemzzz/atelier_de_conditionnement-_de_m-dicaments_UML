@@ -104,30 +104,30 @@ sequenceDiagram
    - La caisse passe sur la balance **`B1`**. Le `Serveur de production` sollicite le `Poste de pesée` (Ethernet), qui interroge `B1` en **`Modbus RTU` sur bus `RS485`** et retourne la **tare** (masse de la caisse vide + BL imprimé). Le `Serveur de production` enregistre cette tare et calcule la **masse attendue** après passage en `MA2` (`tare + ∑ masseUnitaire × quantité`).
 4. **Phase 4 — Contournement de `MA1` et mise en attente devant `MA2` (messages 17 à 21)** :
    - L'aiguillage **`A2`** est maintenu tout droit afin que la caisse contourne `MA1`.
-   - *Point clé d'exactitude (Annexe 1 p. 8)* : entre `A2` et `LCB4`, la caisse longe le tronc principal devant **`LCB3` / `B2`** **sans subir de pesée**, car `B2` sert uniquement à contrôler le poids des caisses sortant de `MA1`.
+   - *Point clé d'exactitude (Annexe 1 p. 8)* : entre `A2` et `LCB4`, la caisse longe le tronc principal devant **`LCB3` / `B2`** **sans subir de pesée**, car `B2` sert uniquement à contrôler le poids des caisses sortant de `MA1` (toute détection éventuelle sur `LCB3` est ignorée par le `Serveur de production`, car `LCB3` ne figure pas comme étape active de l'itinéraire vers `MA2`).
    - Détectée sur **`LCB4`** par l'`API`, la caisse est dirigée tout droit devant **`A3`** (qui ne dévie pas vers `A7`/MSA) puis déviée par **`A4`** vers le quai d'attente de **`MA2`**.
    - Simultanément, le `Serveur de production` transmet au **`Superviseur (MA2)`** la sous-commande des médicaments automatisés ; celui-ci l'ajoute dans la **`FileDeCommande`** de `MA2`, point de départ exact de l'étude bas niveau **`5-9`**.
 
 ---
 
-## 5-5) Affinage final du diagramme de classes (retour des séquences & fusion V3)
+## 5-5) Affinage final du diagramme de classes (retour des séquences — version finale)
 
-Conformément à la méthode présentée dans `R303_UML9.pdf` (section 5, p. 20–25 : *« Mise au point du diagramme de classe par le diagramme de séquence »*), la construction du diagramme de séquence `5-8` et la **fusion optimale des propositions Nathan (V2) + Clément** aboutissent à la **V3 finale** (`26` classes + `4` énumérations, `0` redondance, `0` classe isolée, `0` chevauchement ni traversée de boîte).
+Conformément à la méthode présentée dans `R303_UML9.pdf` (section 5, p. 20–25 : *« Mise au point du diagramme de classe par le diagramme de séquence »*), la construction du diagramme de séquence `5-8` a permis d'affiner le diagramme de classes jusqu'à sa **version finale** (`26` classes + `4` énumérations, `0` redondance, `0` classe isolée, `0` chevauchement ni traversée de boîte).
 
-### Comparatif et synthèse de la fusion V3
+### Synthèse des choix d'affinage (conception finale)
 
-| Aspect UML | Notre V2 *(Séance 3)* | Proposition Clément | Fusion V3 finale *(20/20)* |
-| --- | --- | --- | --- |
-| **Périmètre des classes** | `24` classes (copie exacte de `5-3`) | `26` classes (`+Document`, `+GestionProduction`) + `3` énums | **`26` classes + `4` énums** : passage justifié des 24 objets d'analyse (`5-3`) à la conception (`Document` factorise les impressions, `GestionProduction` porte l'orchestration du Serveur de production). |
-| **Factorisation documentaire** | 3 classes séparées (`TicketAdresse`, `Facture`, `BonDeLivraison`) | Classe abstraite `«abstract» Document` (`#numero`, `#dateEdition`, `formaterImpression()`) + généralisation des 3 documents + `Imprimante ..> Document` | **`Document` conservée** avec composition **bidirectionnelle** `Commande (1) ◆◀──▶ Document (0..3)` (`-commande`), permettant à `Facture.calculerMontant()` et `BonDeLivraison.formaterImpression()` d'accéder aux `LigneCommande` sans redondance. |
-| **Énumérations UML (`R201_UML3` p. 20)** | `String` pour `typeCommande`, `typeConditionnement`, `etat` | `TypeCommande`, `TypeConditionnement`, `EtatCaisse` (mais `-etat: String` resté sur `Commande`) | **`4` énumérations** (`+EtatCommande`) : aucun statut ni type codé en `String` magique. |
-| **Chronologie `Commande` / `Itineraire` / `Caisse`** | `Commande ◆─▶ Itineraire` + `Commande ◀─▶ Caisse` (car `Itineraire` créé en étape 5 avant la `Caisse` en étape 7) | Dépendance `Itineraire ..> Commande` + `Caisse ──▶ Itineraire` | **Chronologie exacte de `5-8`** : `Commande (1) ◆── -itineraire (0..1) ──▶ Itineraire`, `Commande (0..1) ◀──▶ Caisse (0..1)`, et `Caisse (0..1) ──▶ Itineraire (0..1)`. |
-| **Sémantique fine des liens (`R201_UML3`/`5`)** | Compositions et associations simples | Agrégations `◇` (`RapportProduction ◇─▶ Commande`, `Caisse ◇─▶ BL`, `PosteSemiAuto ◇─▶ équipements`) + dépendances `..>` (`Imprimante ..> Document`, `PosteSemiAuto ..> Caisse`) | **Distinction complète** `◆` / `◇` / `..>` reprise + ajout de `GestionProduction ── -magasins (3) ──▶ Magasin` pour vérifier `estDisponible()`. |
-| **Suppression des dernières redondances** | `TicketAdresse` portait `nomDestinataire`/`adresse` ; `EtapeItineraire` portait `numLCB`/`cmdAiguillage` | `TicketAdresse` passe par `-destinataire: Pharmacie` ; `EtapeItineraire` utilise `-positionAiguillage: int` et `-lcb` / `-aiguillage` | **Zéro redondance** sur toute la fiche de classes. |
-| **Méthodes issues de `5-8`** | `13` opérations ajoutées sur 7 classes | `6` méthodes sur `GestionProduction`, `getPrixUnitaire()` sur `Medicament` | **Toutes les opérations réunies** (`Commande`, `Medicament.getCodeGeo()`, `Facture.calculerMontant()`, `Caisse`, `Itineraire.getEtapeParLCB()`, `EtapeItineraire`, `PosteSemiAuto.signalerFinPreparation()`, `Magasin.estDisponible()`, `FileDeCommande.ajouterCommande()`). |
-| **Sous-modèle p. 7 (`5-9`)** | Intact (`20`/`200`) | Intact (`20`/`200`) | **100 % intact** (`Magasin`, `Tas`, `TapisRoulant`, `FileDeCommande`, `Codeur` prêts pour la Séance 4). |
+| Aspect UML | Évolution appliquée (Analyse → Conception finale) |
+| --- | --- |
+| **Périmètre des classes** | **`26` classes + `4` énums** : passage justifié des 24 objets d'analyse (`5-3`) à la conception (`Document` factorise les impressions, `GestionProduction` porte l'orchestration du Serveur de production). |
+| **Factorisation documentaire** | Classe abstraite `«abstract» Document` (`#numero`, `#dateEdition`, `formaterImpression()`) + généralisation de `BonDeLivraison`, `Facture` et `TicketAdresse`, reliée en composition **bidirectionnelle** `Commande (1) ◆◀──▶ Document (0..3)` (`-commande`), permettant à `Facture.calculerMontant()` et `BonDeLivraison.formaterImpression()` d'accéder aux `LigneCommande` sans redondance. `Imprimante ..> Document`. |
+| **Énumérations UML (`R201_UML3` p. 20)** | **`4` énumérations** (`TypeCommande`, `TypeConditionnement`, `EtatCaisse`, `EtatCommande`) : aucun statut ni type codé en `String` libre. |
+| **Chronologie `Commande` / `Itineraire` / `Caisse`** | **Chronologie exacte de `5-8`** : `Commande (1) ◆── -itineraire (0..1) ──▶ Itineraire` (créé avant la caisse), `Commande (0..1) ◀──▶ Caisse (0..1)`, et `Caisse (0..1) ──▶ Itineraire (0..1)`. |
+| **Sémantique fine des liens (`R201_UML3`/`5`)** | Distinction complète entre compositions (`◆`), agrégations (`◇` : `RapportProduction ◇─▶ Commande`, `Caisse ◇─▶ BL`, `PosteSemiAuto ◇─▶ équipements`) et dépendances (`..>` : `Imprimante ..> Document`, `PosteSemiAuto ..> Caisse`), avec `GestionProduction ── -magasins (3) ──▶ Magasin` pour vérifier `estDisponible()`. |
+| **Suppression des redondances** | `TicketAdresse` accède à l'adresse via `-destinataire: Pharmacie` ; `EtapeItineraire` utilise `-positionAiguillage: int` et les références `-lcb` / `-aiguillage` au lieu de dupliquer leurs identifiants. |
+| **Méthodes issues de `5-8`** | Ajout des opérations identifiées dans le cycle départ : `GestionProduction` (`lancerCycle`, `traiterPassageLCB`, `controlerPesee`, `orienterCaisse`, `transmettreMA`, `finaliserCommande`), `Medicament.getCodeGeo()` / `getPrixUnitaire()`, `Itineraire.getEtapeParLCB()`, `PosteSemiAuto.signalerFinPreparation()`, `Magasin.estDisponible()`, `FileDeCommande.ajouterCommande()`. |
+| **Sous-modèle p. 7 (`5-9`)** | **100 % intact** (`Magasin`, `Tas`, `TapisRoulant`, `FileDeCommande`, `Codeur` avec signatures et multiplicités `20`/`200` conservées à l'identique). |
 
-### Aperçu schématique V3 finale (Mermaid)
+### Aperçu schématique final (Mermaid)
 
 ```mermaid
 classDiagram
